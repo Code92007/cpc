@@ -195,10 +195,6 @@ th{font-weight:550;color:var(--muted);background:var(--soft)}
 .tableBox td:nth-child(4){max-width:315px}
 .tableBox td:nth-child(4) a{display:block;overflow:hidden;text-overflow:ellipsis}
 .tableBox tr:hover{background:var(--pale)}
-iframe{width:100%;display:block;height:calc(100dvh - 190px);min-height:500px}
-.expanded{position:fixed;inset:0;z-index:50;background:var(--paper);padding:12px}
-.expanded .sectionTitle{margin:0 0 12px}
-.expanded iframe{height:calc(100dvh - 74px);min-height:0}
 .bar{flex-wrap:wrap}
 @media(max-width:1100px){
  .wrap{width:calc(100% - 54px)}.top{gap:29px}nav{gap:19px}.quick span,.quick kbd{display:none}
@@ -249,12 +245,10 @@ iframe{width:100%;display:block;height:calc(100dvh - 190px);min-height:500px}
  .skillBanner{padding:17px}.skillBanner .muted{font-size:12px}
  .codehead{font-size:12px;gap:10px}.codebox code{font-size:12px}.codeline:before{width:29px;margin-right:13px}
  .contest>b{width:100%}.contest{gap:6px}.contest span{padding:5px 7px}.templateGrid{gap:14px}
- iframe{min-height:470px}.expanded .sectionTitle h1{font-size:18px}
 }
 
 .hero{width:100%;max-width:100%}
 .listtabs{margin-bottom:18px}
-.expanded .listtabs{display:none}
 .pathitem .between>div{font-size:16px;font-weight:620;overflow-wrap:anywhere}
 .pathitem .between>div svg{display:inline-block;vertical-align:middle;color:var(--accent);margin-right:7px}
 .pathitem .between>div a{display:inline}

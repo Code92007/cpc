@@ -39,7 +39,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 
 打开 [本地预览](http://127.0.0.1:8000/)。构建会重建 `_site/`，仅此目录作为静态站点发布。检查变更后推送至 `master` 即会触发 Pages 发布。
 
-- `blog/web/` 存放前端和题径题单快照 `paths.json`。“题径原站”可直接嵌入 [题径](https://tijing.wannafly.cn/)，原站的可用性与快照独立。
+- `blog/web/` 存放前端和题径题单快照 `paths.json`。点击“打开题径原站”即可在新标签页访问[题径](https://tijing.wannafly.cn/)。
 - `blog/templates/` 和 `blog/csp-cpp-style/` 存放竞赛模板和码风 Skill。构建时生成 [可下载的压缩包](https://code92007.github.io/cpc/csp-cpp-style.zip)。
 - `blog/tools/activity.py` 同步 [Codeforces Yzm007](https://codeforces.com/profile/Yzm007) 和 [AtCoder SSDUT_Yzm007](https://atcoder.jp/users/SSDUT_Yzm007) 的公开记录。数据取自 Codeforces API、AtCoder Problems 和 AtCoder 参赛历史。按北京时间首次 AC 去重统计解题和活跃天数。比赛统计含 Codeforces 虚拟参赛。
 - GitHub Actions 每 4 小时尝试刷新，接口异常时保留上次可用数据。默认本地构建使用仓库快照，加入 `--refresh` 会联网更新本地 `blog/data/activity.json`。

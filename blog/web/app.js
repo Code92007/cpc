@@ -35,7 +35,6 @@ document.addEventListener('keydown',e=>{
  if((e.key.toLowerCase()==='k'&&(e.ctrlKey||e.metaKey))||(e.key==='/'&&!e.target.matches('input,textarea,select'))){
   e.preventDefault();if(location.hash.startsWith('#/search')&&$('#query'))$('#query').select();else location.hash='/search';
  }
- if(e.key==='Escape'&&document.querySelector('.expanded'))$('#expand').click();
 });
 function platform(src){return src?.includes('zhihu.com')?'知乎':src?.includes('csdn.net')?'CSDN':'本站'}
 function problemURL(p){
@@ -323,20 +322,24 @@ async function templates(id,token){
  $('#snippet').innerHTML=codeBox(t.code,t.id+'.cpp');wireCode($('#snippet'),t.code,t.id+'.cpp')
 }
 async function lists(token){
- const groups=await request('paths.json').then(r=>r.json());
+ const openSite=url(tijing,'打开题径原站 '+ico('arrow-up-right',16),'btn');
+ main.innerHTML=section('题径题单','',openSite);
+ let groups;
+ try{groups=await request('paths.json').then(r=>r.json())}
+ catch{
+  if(token===routeToken)main.innerHTML+=empty('题单暂时无法加载，可以直接打开题径原站。');
+  return
+ }
  if(token!==routeToken)return;
+ const labels=Object.fromEntries(Object.entries(groups).map(([k,rows])=>[k,k+' '+rows.length]));
+ const intro=`题径公开题单 · ${Object.values(groups).flat().length} 条收录 · 绿色对勾表示我已在 CF 或 AtCoder 通过`;
  let group=Object.keys(groups)[0],q='',page=1;
  const solved=new Set(submissions.filter(s=>s.row[5]==='AC').map(s=>s.row[2]));
  function body(){
-  const embedded=group==='题径原站';
-  main.innerHTML=`<section id="listframe">${section('题径题单',embedded?'':`题径公开题单 · ${Object.values(groups).flat().length} 条收录 · 绿色对勾表示我已在 CF 或 AtCoder 通过`,`<div class="actions">${embedded?`<button class="btn" id="expand">${ico('maximize-2',15)}展开</button>`:''}${url(tijing,'独立打开 '+ico('arrow-up-right',16),'btn')}</div>`)}
-  <div class="listtabs">${tabs({...Object.fromEntries(Object.keys(groups).map(k=>[k,k+' '+groups[k].length])),'题径原站':'题径原站'},group)}</div>
-  ${embedded?`<iframe class="card" title="题径 · 算法竞赛题单" src="${tijing}" referrerpolicy="no-referrer" allowfullscreen></iframe>`:`<section class="card pad">${field('在当前题单中搜索题号、题名或知识点',q)}<div id="problems"></div></section>`}</section>`;
+  main.innerHTML=section('题径题单',intro,openSite)+`
+  <div class="listtabs">${tabs(labels,group)}</div>
+  <section class="card pad">${field('在当前题单中搜索题号、题名或知识点',q)}<div id="problems"></div></section>`;
   bind('[data-tab]',el=>{group=el.dataset.tab;q='';page=1;body()});
-  if(embedded){
-   $('#expand').onclick=()=>{let full=$('#listframe').classList.toggle('expanded');$('#expand').innerHTML=full?ico('minimize-2')+'收起':ico('maximize-2')+'展开'};
-   return
-  }
   function show(){
    let data=groups[group].filter(x=>norm([x.id,x.title,...x.tags,x.note].join(' ')).includes(norm(q)));
    $('#problems').innerHTML=data.slice((page-1)*12,page*12).map(x=>{
