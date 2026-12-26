@@ -195,7 +195,7 @@ def import_history(paths, dry_run=False):
             doc = (body.rstrip() + '\n\n---\n\n' + credit + '\n').encode('utf-8')
             article.update(format='richtext', imported='richtext', mdHash=sha256(doc).hexdigest(),
                            summary='原文存档')
-            code = None if row.get("multi") else program(body)
+            code = None if row.get('multi') or row.get('standalone') else program(body)
             if code:
                 suffix, text = code
                 rel = Path(folder) / 'solutions' / (key + '__post.' + suffix)

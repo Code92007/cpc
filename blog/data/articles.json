@@ -3752,5 +3752,3032 @@
     "summary": "原文存档",
     "file": "codeforces/solutions/CF105386F__post.cpp",
     "codeHash": "bf38eedd0bc9d1dcfb2cabafb9ee6c0c8e766ca62d98873e0d8b7d381def17a2"
+  },
+  "CSDN-142447528": {
+    "title": "The 2024 ICPC Asia East Continent Online Contest (II) （6/9/12)",
+    "source": "https://blog.csdn.net/Code92007/article/details/142447528",
+    "author": "小衣同学",
+    "date": "2025-02-10",
+    "oj": "ICPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "969f898d564e213158b37d32ea4a971da7972b34695abbe08478cb07df43c809",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CSDN-142734471": {
+    "title": "Codeforces Round 977 (Div. 2, based on COMPFEST 16 - Final Round) （A-E3）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142734471",
+    "author": "小衣同学",
+    "date": "2024-10-07",
+    "oj": "Codeforces",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5505766a3953c61b776325a561658633d3642788071849ebd946a8888f993c05",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CSDN-142734416": {
+    "title": "Codeforces Round 977 (Div. 2) E. Digital Village（树形背包 kruskal重构树 凸函数 闵可夫斯基和(min,+)差分优化）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142734416",
+    "author": "小衣同学",
+    "date": "2024-10-07",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "图论",
+      "前缀和"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0a92bd19a73a1500901eef5a0732cbfe0e2703254c45f79285956cbd7b8ce80d",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF2021D": {
+    "title": "Codeforces Round 977 (Div. 2, based on COMPFEST 16 - Final Round) D. Boss, Thirsty（前缀后缀max dp优化）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142734368",
+    "author": "小衣同学",
+    "date": "2024-10-07",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/2021/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1787fb5e8309ed471cc8ddbfa59279ba35a96860e49cde03a7ba0aeee8380769",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2021D__post.cpp",
+    "codeHash": "00651e83f0449d1d725ed37d64d9f1b7d21875258735d7832a47ac1e89bdc2f6"
+  },
+  "CSDN-142693526": {
+    "title": "The 2024 ICPC Asia East Continent Online Contest (II) C. Prefix of Suffixes（kmp border性质）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142693526",
+    "author": "小衣同学",
+    "date": "2024-10-03",
+    "oj": "ICPC",
+    "tags": [
+      "字符串"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "00d5b30cf927032a81e039f5970a32cefa68b1e3e5aa43d20a6d8e14d12cd2ab",
+    "summary": "原文存档",
+    "file": "icpc/solutions/CSDN-142693526__post.cpp",
+    "codeHash": "1054b07a118cb3514479f92269a773ca316841d50b3cede4e372bb0faae344ed"
+  },
+  "CSDN-142692940": {
+    "title": "The 2019 ICPC China Shaanxi Provincial Programming Contest A. Digit Mode（数位dp 计数 指数型生成函数 暴力dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142692940",
+    "author": "小衣同学",
+    "date": "2024-10-03",
+    "oj": "ICPC",
+    "tags": [
+      "动态规划"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a71355c5cb03bee471441aa6acdfb6515ba7733ce42e585d76ea63d390dfdb90",
+    "summary": "原文存档",
+    "file": "icpc/solutions/CSDN-142692940__post.cpp",
+    "codeHash": "ed92306d2862c6c25b0d9b15422ffb0d6d1f623056cca9f0ee1b14db1558b606"
+  },
+  "CSDN-142625238": {
+    "title": "The 2024 ICPC Asia East Continent Online Contest (II) K. Match（图计数dp 二分图匹配方案）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142625238",
+    "author": "小衣同学",
+    "date": "2024-09-29",
+    "oj": "ICPC",
+    "tags": [
+      "动态规划",
+      "图论"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b032fbf9f08395a0a698a677fa929159243673bb05d807e735dd7666d8f8bfe5",
+    "summary": "原文存档",
+    "file": "icpc/solutions/CSDN-142625238__post.cpp",
+    "codeHash": "5e32fd8a0af21d9b1457acf18610d3eb97c5545968071d1efdc8a0d4746bfa20"
+  },
+  "CF2018D": {
+    "title": "Codeforces Round 975 (Div. 1) D. Max Plus Min Plus Size（思维题 并查集/动态dp 线段树维护状态合并）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142620455",
+    "author": "小衣同学",
+    "date": "2024-09-28",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "数据结构",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/2018/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "beee15a5e723ee3056d7b236b0a1e32c3943a6630244390c8f7e760064d06f98",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2018D__post.cpp",
+    "codeHash": "b0eae66c625cd15ed5d19dcdc6f2b0edd0a9e7fe9cc042063bcb304d14f46f0e"
+  },
+  "ABC371G": {
+    "title": "AtCoder Beginner Contest 371 G. Lexicographically Smallest Permutation（数论 枚举 扩展CRT思想）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142447472",
+    "author": "小衣同学",
+    "date": "2024-09-23",
+    "oj": "AtCoder",
+    "tags": [
+      "数学",
+      "搜索"
+    ],
+    "url": "https://atcoder.jp/contests/abc371/tasks/abc371_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1de933d5bde4a0b870497eecf71c5e5eae23b3e14e19d2f77045ca930393fd87",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC371G__post.cpp",
+    "codeHash": "f8b5f24aee6f3374eeb67d834077868c59fde7f1abd73c628ad7ce81995bc653"
+  },
+  "CF2006C": {
+    "title": "Codeforces Round 969 (Div. 1) C. Eri and Expanded Sets（线段树维护差分数组gcd+双指针+尺取）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142447386",
+    "author": "小衣同学",
+    "date": "2024-09-23",
+    "oj": "Codeforces",
+    "tags": [
+      "数据结构",
+      "数学",
+      "双指针",
+      "前缀和"
+    ],
+    "url": "https://codeforces.com/contest/2006/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "99bddf5ada9a44c5dd46d4522751d8fc71baac44522ff0c50928b7e39ce1453d",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2006C__post.cpp",
+    "codeHash": "01afd24c6a5c65b56b7027803a96a12b1b581e1201329595072dc2efd55c7a1c"
+  },
+  "CSDN-142447337": {
+    "title": "2013-2014 Northeastern European Regional Contest (NEERC 13) I. Interactive Interception（思维题 二分好题 交互）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142447337",
+    "author": "小衣同学",
+    "date": "2024-09-23",
+    "oj": "XCPC",
+    "tags": [
+      "二分",
+      "交互",
+      "思维"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3f94f247adee1ce68e685ac6330b25a35cca625e2edcf178857d1208bd85ea26",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CSDN-142447337__post.cpp",
+    "codeHash": "03702042fcebf1e8963051190b7f183e1263d5b1fd279bb83cfd497d076afeb7"
+  },
+  "ARC156C": {
+    "title": "AtCoder Regular Contest 156 C. Tree and LCS（思维题 构造 数学归纳法）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142446861",
+    "author": "小衣同学",
+    "date": "2024-09-23",
+    "oj": "AtCoder",
+    "tags": [
+      "数学",
+      "构造",
+      "思维"
+    ],
+    "url": "https://atcoder.jp/contests/arc156/tasks/arc156_c",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5d5e5f0742ae5ab3ea011028a968923d39970284a25683f1551f5cebd5eefea4",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC156C__post.cpp",
+    "codeHash": "4598f5307d76309ba4b4f08cc5f86331a26f9ca91a8617c9ce0875b444e78846"
+  },
+  "CF2005E2": {
+    "title": "Codeforces Round 972 (Div. 2) E2. Subtangle Game (Hard Version)（博弈+双指针 sg函数思想）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142310086",
+    "author": "小衣同学",
+    "date": "2024-09-23",
+    "oj": "Codeforces",
+    "tags": [
+      "博弈",
+      "双指针"
+    ],
+    "url": "https://codeforces.com/contest/2005/problem/E2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2e1a30199ccaa0670f33353ce421f17f01e276f88341ffc4ebaa8a3a192f5b3c",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2005E2__post.cpp",
+    "codeHash": "c393a3e012fd05090f54881f8706b7eec1577aaabbd3b179dc6714f035f9e1f4"
+  },
+  "CF2013F1": {
+    "title": "Codeforces Round 973 (Div. 2) F1. Game in Tree (Easy Version)（思维题 博弈）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142408646",
+    "author": "小衣同学",
+    "date": "2024-09-21",
+    "oj": "Codeforces",
+    "tags": [
+      "博弈",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/2013/problem/F1",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "73f436414e8da76a9d34a8d541432afa90609e8a715a7cd8d19c4589a5555d6c",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2013F1__post.cpp",
+    "codeHash": "124d10ad9d0a9899573f740df434d320fe84af39eaf9cfba8291376969bb89df"
+  },
+  "CF2013E": {
+    "title": "Codeforces Round 973 (Div. 2) E. Prefix GCD（n个数重排使得gcd前缀和最小 补写法）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142408636",
+    "author": "小衣同学",
+    "date": "2024-09-21",
+    "oj": "Codeforces",
+    "tags": [
+      "数学",
+      "前缀和"
+    ],
+    "url": "https://codeforces.com/contest/2013/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f8a9b301be36ddedee9e88331f4033c54421c7473bfa5da51b96c56807e4c727",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2013E__post.cpp",
+    "codeHash": "5660eafc6a8b384aa5981192aabbc463731c5c4d2941ea936d9848df1b6e7202"
+  },
+  "CF2005D": {
+    "title": "Codeforces Round 972 (Div. 2) D. Alter the GCD（二分+gcd性质）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142309638",
+    "author": "小衣同学",
+    "date": "2024-09-17",
+    "oj": "Codeforces",
+    "tags": [
+      "数学",
+      "二分"
+    ],
+    "url": "https://codeforces.com/contest/2005/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "68ea00a210a8bd767a622c03a823ddadd4d2510d8593ecdf37563b236c450398",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2005D__post.cpp",
+    "codeHash": "1a1b884e6ef7b803caaa1c730592cc0b1892007f1feb113fda4a752bf488a1c9"
+  },
+  "CSDN-142309508": {
+    "title": "The 2024 ICPC Asia East Continent Online Contest (I) L. Bull Farm（性质题+有向图可达性/最短路）",
+    "source": "https://blog.csdn.net/Code92007/article/details/142309508",
+    "author": "小衣同学",
+    "date": "2024-09-17",
+    "oj": "ICPC",
+    "tags": [
+      "图论"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "51e0f1672a633e6029f3c046732ee87776ca411c96afa9f1212552c72eb2bb5d",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "HDU7529": {
+    "title": "2024“钉耙编程”中国大学生算法设计超级联赛（9）hdu7529 树异或价值（树形dp+贪心）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141290061",
+    "author": "小衣同学",
+    "date": "2024-08-18",
+    "oj": "HDU",
+    "tags": [
+      "动态规划",
+      "贪心"
+    ],
+    "url": "https://vjudge.net/problem/HDU-7529",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b14dff37806106a17d11e736f4d62799c6f134999a2d93c43043c548cd30023b",
+    "summary": "原文存档",
+    "file": "hdu/solutions/HDU7529__post.cpp",
+    "codeHash": "d1481f218393199fd3616b23fdbc056eed51296e678d0ebdba5d96314603582b"
+  },
+  "CSDN-141289997": {
+    "title": "2024牛客暑期多校训练营10 J. Doremy‘s Starch Trees（预处理 换根dp/树上差分）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141289997",
+    "author": "小衣同学",
+    "date": "2024-08-18",
+    "oj": "牛客",
+    "tags": [
+      "动态规划",
+      "前缀和"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f2f3e9d59a88ed21474f5847f50ae99a2042ec395cd5fc71a2b841197320d87b",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/CSDN-141289997__post.cpp",
+    "codeHash": "294e4a52891bdb69f0b6fb275fd4316762624c3d54a900bc438f18e65691f2ed"
+  },
+  "CSDN-141289964": {
+    "title": "2024牛客暑期多校训练营10 D. Is it rated?（01背包 用误差减少dp状态）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141289964",
+    "author": "小衣同学",
+    "date": "2024-08-18",
+    "oj": "牛客",
+    "tags": [
+      "动态规划"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5a3b8453a642ac3f3f9f7a662220b90cbeaf3ed77686c0e5d1c2971ad0ccfbb8",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/CSDN-141289964__post.cpp",
+    "codeHash": "251e67a8dbb78a08973101c0b379f630901e2380cb9c4bac2b3a64c879892f7c"
+  },
+  "HDU7471": {
+    "title": "hdu7471 最优K子段（口胡题解 二分+贪心+随机化）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141116415",
+    "author": "小衣同学",
+    "date": "2024-08-12",
+    "oj": "HDU",
+    "tags": [
+      "贪心",
+      "二分"
+    ],
+    "url": "https://vjudge.net/problem/HDU-7471",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "446b2004cab86e34e77091d04df11518a1d19dedd68a1d712a61f35c1d05ac95",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "HDU7511": {
+    "title": "hdu7511 创作乐曲（口胡题解 线段树预处理+dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141116243",
+    "author": "小衣同学",
+    "date": "2024-08-12",
+    "oj": "HDU",
+    "tags": [
+      "动态规划",
+      "数据结构"
+    ],
+    "url": "https://vjudge.net/problem/HDU-7511",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ae1f25d056ac0ee6d8787878450249a9cb864283c1cc2df9c152a664f26bbfc5",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF1997F": {
+    "title": "Educational Codeforces Round 168 (Rated for Div. 2) F. Chips on a Line（完全背包+斐波那契数列）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141116179",
+    "author": "小衣同学",
+    "date": "2024-08-12",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/1997/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7382406e38f2cac9f457eb69f2415232f2dc43851c9cebc7dbf37e1c0ee5999b",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1997F__post.cpp",
+    "codeHash": "b7e88f19490aefee87848f1b8e8fdea5128c7d7a8be18ca0a95b6a5fe1b417d2"
+  },
+  "ARC182C": {
+    "title": "AtCoder Regular Contest 182 C. Sum of Number of Divisors of Product（矩阵快速幂+多项式贡献）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141115924",
+    "author": "小衣同学",
+    "date": "2024-08-12",
+    "oj": "AtCoder",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://atcoder.jp/contests/arc182/tasks/arc182_c",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "83d455a4fbbd5ab943c08cf95bd62e52b535c82ec018d67bd9296d556f8797da",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC182C__post.cpp",
+    "codeHash": "5aee80f7e4a7b80accd6337fe97981773459497db156ce21a2f382d03d7b0ca5"
+  },
+  "CF2002E": {
+    "title": "EPIC Institute of Technology Round August 2024 (Div. 1 + Div. 2) E. Cosmic Rays（单调栈）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141115770",
+    "author": "小衣同学",
+    "date": "2024-08-12",
+    "oj": "Codeforces",
+    "tags": [
+      "数据结构"
+    ],
+    "url": "https://codeforces.com/contest/2002/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "01baf75136f4494214d7beb463addd35b2418ac324e7b4c17e1f3dbca38e3de6",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2002E__post.cpp",
+    "codeHash": "e5d09078db4bffaf506e8797e01c1e6770442862c0ed3aee8275ab1afee27006"
+  },
+  "CF2002D2": {
+    "title": "EPIC Institute of Technology Round August 2024 D2. DFS Checker (Hard Version)（dfs序性质 lca）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141115696",
+    "author": "小衣同学",
+    "date": "2024-08-12",
+    "oj": "Codeforces",
+    "tags": [
+      "图论",
+      "搜索"
+    ],
+    "url": "https://codeforces.com/contest/2002/problem/D2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9480168fb4aa2a4ebddbe2dbb6272e00c283f6c5e999ca224633f94fc525cedf",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2002D2__post.cpp",
+    "codeHash": "1d6dad2fdcbde9f3b965d0a94bde54ead78202da2b6428d62f44cd36c50643d7"
+  },
+  "ARC180C": {
+    "title": "AtCoder Regular Contest 180 C. Subsequence and Prefix Sum （dp好题 辅助数组）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141110634",
+    "author": "小衣同学",
+    "date": "2024-08-11",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/arc180/tasks/arc180_c",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d8f6b653d7ac704731454373c36af1d7f69b23a97fca67ff92846d31fb1663c6",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC180C__post.cpp",
+    "codeHash": "0871cdf9c9509b12515a08adcb87daabb21892011e1a3caecbd64ecb3cdeb659"
+  },
+  "CSDN-141108912": {
+    "title": "异或高斯消元模板（板子整理）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141108912",
+    "author": "小衣同学",
+    "date": "2024-08-11",
+    "oj": "算法笔记",
+    "tags": [
+      "模板",
+      "数学"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "52fbbcd6eddd69464ce7f60a58386a913f42e56090515c930655c486594984f6",
+    "summary": "原文存档",
+    "file": "notes/solutions/CSDN-141108912__post.cpp",
+    "codeHash": "757ce7f478990a9474312e7ece9e10a4c0999db4236cc2794c0d7aa9d485c523"
+  },
+  "P10282": {
+    "title": "洛谷P10282 [USACO24OPEN] Smaller Averages G（归并排序优化dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/141038429",
+    "author": "小衣同学",
+    "date": "2024-08-09",
+    "oj": "洛谷",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P10282",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "fc445f0b73fa0950e6b7db4c32d26457f1c1be416c21cdbeeed3c87a276284c0",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P10282__post.cpp",
+    "codeHash": "207ef3d3ea52642ddc7b0649ae16501f221ce91816bb0b6d72f636aba806ee62"
+  },
+  "CF1994F": {
+    "title": "Codeforces Round 959 sponsored by NEAR (Div. 1 + Div. 2) F. Stardew Valley（包含必选边的欧拉回路 欧拉回路+dfs）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140770943",
+    "author": "小衣同学",
+    "date": "2024-07-29",
+    "oj": "Codeforces",
+    "tags": [
+      "图论",
+      "搜索"
+    ],
+    "url": "https://codeforces.com/contest/1994/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c756bf409e0eaed36510f123c4656177c2d98951e13af550aac2383eeb5a833b",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1994F__post.cpp",
+    "codeHash": "bf3a53e93b611542ac90b6b9136506b3d4dd9f155a43d44a4bf05f2b19542e7a"
+  },
+  "CF1983F": {
+    "title": "Codeforces Round #956 (Div. 2) and ByteRace 2024 F. array-value（trie经典问题 二分+01字典树）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140759790",
+    "author": "小衣同学",
+    "date": "2024-07-29",
+    "oj": "Codeforces",
+    "tags": [
+      "字符串",
+      "二分"
+    ],
+    "url": "https://codeforces.com/contest/1983/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f3d056646c9214fe68712d79cb90ccec390fddfa7035915875754bcc3197d6b8",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1983F__post.cpp",
+    "codeHash": "d77b547b2aa777fd230c30a5277be4d68ca336f5c6fc95774c4576eb21f6c8fb"
+  },
+  "HDU7458": {
+    "title": "hdu7458 旅行（启发式合并+树形dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140748340",
+    "author": "小衣同学",
+    "date": "2024-07-28",
+    "oj": "HDU",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://vjudge.net/problem/HDU-7458",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c65ba42b9961c57d8b53fe38039308e000ff0d1330e8981f4ca48f552cd72119",
+    "summary": "原文存档",
+    "file": "hdu/solutions/HDU7458__post.cpp",
+    "codeHash": "b82a61a81f805911dcc0f94f2a67bad375c804e22c259d561f808a780d61831e"
+  },
+  "CSDN-140576220": {
+    "title": "2024“钉耙编程”中国大学生算法设计超级联赛（1）（9/9/13）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140576220",
+    "author": "小衣同学",
+    "date": "2024-07-20",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5a2325e63ccba9fbaece325bf2753b4d158c88213d4cacacd178f0c71efba1a3",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF1983E": {
+    "title": "Codeforces Round #956 (Div. 2) and ByteRace 2024 E. I Love Balls（概率期望）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140339444",
+    "author": "小衣同学",
+    "date": "2024-07-11",
+    "oj": "Codeforces",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://codeforces.com/contest/1983/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "47fa22d93d2a72a819e9846c93c1dd80e707b770c053fcdb83f40cf9fed64249",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1983E__post.cpp",
+    "codeHash": "ff484130dc19820424287ce68db7fefe859a4e37e29d49fd41eec0245127d917"
+  },
+  "CF1989F": {
+    "title": "Educational Codeforces Round 167 (Rated for Div. 2) F. Simultaneous Coloring（动态图加点维护强连通分量scc）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140338826",
+    "author": "小衣同学",
+    "date": "2024-07-11",
+    "oj": "Codeforces",
+    "tags": [
+      "图论"
+    ],
+    "url": "https://codeforces.com/contest/1989/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c8a89f499d156cdd5e8e12a9f05d6691b30a3a746a108469e639b03108ae2245",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1989F__post.cpp",
+    "codeHash": "ebe599d971f3edd146a10656751015a4eae19686acb33f41d2c9a3e3e239f7a4"
+  },
+  "CSDN-140338720": {
+    "title": "“金山-讯飞”杯2024年武汉理工大学程序设计竞赛 A. Mobiusp败走***（思维题-点双连通分量、连通性）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140338720",
+    "author": "小衣同学",
+    "date": "2024-07-11",
+    "oj": "XCPC",
+    "tags": [
+      "图论",
+      "思维"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0297eff1ce15e21378a8de25ea4a6069015e3ea540fa191de6d4677e8dcbb66a",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CSDN-140338720__post.cpp",
+    "codeHash": "feb5030da795c8b1b25155c4ded58203a58dc56950eaf1ffa96dd5b498b8d882"
+  },
+  "P10716": {
+    "title": "洛谷P10716【MX-X1-T4】「KDOI-05」简单的字符串问题（扩展kmp+set+二分+扫描线树状数组）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140336209",
+    "author": "小衣同学",
+    "date": "2024-07-10",
+    "oj": "洛谷",
+    "tags": [
+      "数据结构",
+      "字符串",
+      "二分"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P10716",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6a35b64f6f10e7dc1a1f8ecafd9e6e74111b8b6181bc9c84eccf773103ca9734",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P10716__post.cpp",
+    "codeHash": "ffb7587a1a8a08b16cfe2501331dd3753458e9b86898de3586331086fcf1d2b5"
+  },
+  "ABC361G": {
+    "title": "Denso Create Programming Contest 2024（AtCoder Beginner Contest 361）G. Go Territory（思维妙妙题 并查集）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140238874",
+    "author": "小衣同学",
+    "date": "2024-07-07",
+    "oj": "AtCoder",
+    "tags": [
+      "数据结构"
+    ],
+    "url": "https://atcoder.jp/contests/abc361/tasks/abc361_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "092b266054ca6c79062f4dcbf61480363fb100b0b04631650dc69c970599d02b",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC361G__post.cpp",
+    "codeHash": "6ecaeb42245cada701d9360ebedad358e71df24433056a04b1c1e420333ee3a6"
+  },
+  "P7044": {
+    "title": "洛谷P7044 「MCOI-03」括号（栈括号的贡献 组合数经典问题）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140171828",
+    "author": "小衣同学",
+    "date": "2024-07-04",
+    "oj": "洛谷",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P7044",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e5f19b6651357258b530c99dbbdb4c5d704d32f852766e2c73b2f054f9d97d66",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P7044__post.cpp",
+    "codeHash": "8e3940364c8e1e4db1111ad9aa36d26e5776b53c6c8470d1a28e8a35d22b8a83"
+  },
+  "CSDN-140088343": {
+    "title": "2024科技文化节程序设计竞赛",
+    "source": "https://blog.csdn.net/Code92007/article/details/140088343",
+    "author": "小衣同学",
+    "date": "2024-07-01",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "02e32f2cfe35dd1d81b9898c365aa692012b4a5bf600abf548a125271f9aca9b",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF1982F": {
+    "title": "Codeforces Round 955 (Div. 2, with prizes from NEAR!) F. Sorting Problem Again（multiset二分/线段树二分）",
+    "source": "https://blog.csdn.net/Code92007/article/details/140002160",
+    "author": "小衣同学",
+    "date": "2024-06-27",
+    "oj": "Codeforces",
+    "tags": [
+      "数据结构",
+      "二分"
+    ],
+    "url": "https://codeforces.com/contest/1982/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2e9d222adeae3ab0d0dc593dc99b316ae622ae4a9a1725b97745079c09ae1d1f",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1982F__post.cpp",
+    "codeHash": "88751a43200282464b89b21ab499132e4e0c0256054a853df6b7dab4f5560f37"
+  },
+  "CSDN-139924327": {
+    "title": "牛客挑战赛75 D. 不存在的玩家（sg图dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139924327",
+    "author": "小衣同学",
+    "date": "2024-06-27",
+    "oj": "牛客",
+    "tags": [
+      "动态规划"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c02ca2c4ae0301b3aa49e78bbfd8bf3cebbb1e2551e62e652574a20322ededa9",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/CSDN-139924327__post.cpp",
+    "codeHash": "bd9c7d40fbdbe1c922fed79d9c3f6eff1ba5bcdf9991b5f4e915a0999f4afb13"
+  },
+  "CF1982E": {
+    "title": "Codeforces Round 955 (Div. 2, with prizes from NEAR!) E. Number of k-good subarrays（数位dp 区间合并）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139974616",
+    "author": "小衣同学",
+    "date": "2024-06-26",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/1982/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "cb95816c503d2a6c04582e4a88853f7c3a23e1d7f91d2b19d8663d80fe87b9a4",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1982E__post.cpp",
+    "codeHash": "bc259395a7b6214b3f7cf331563475beade7f14461c5236da5c6ca62c5a01e9d"
+  },
+  "CF1986G2": {
+    "title": "Codeforces Round 954 (Div. 3) G2. Permutation Problem (Hard Version)（数论）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139967953",
+    "author": "小衣同学",
+    "date": "2024-06-25",
+    "oj": "Codeforces",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://codeforces.com/contest/1986/problem/G2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "adb50974e586dd474cad04252916eca35d4e3a411d796100b7cd696852d510ad",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1986G2__post.cpp",
+    "codeHash": "b51e666fbe986e7d8e7834d5e1ce2c89dab09c0d03dbf59dae83f41d00700ed1"
+  },
+  "P10584": {
+    "title": "洛谷 P10584 [蓝桥杯 2024 国 A] 数学题（整除分块+杜教筛）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139891284",
+    "author": "小衣同学",
+    "date": "2024-06-23",
+    "oj": "洛谷",
+    "tags": [
+      "数据结构",
+      "数学"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P10584",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "4ddf99ce55a33f3bc59781956b9caf5e595957e54c1b523eec9a098c2cafc938",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P10584__post.cpp",
+    "codeHash": "1d09831f327ce3abe7d279cc52d8079978559cd883fc50f7765191dc19331273"
+  },
+  "CF1984E": {
+    "title": "Codeforces Global Round 26 E. Shuffle（树形dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139842109",
+    "author": "小衣同学",
+    "date": "2024-06-20",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/1984/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1ea61b2fba5e21298e4e8fe922cfa39d1dbb47440e2c6d93458b377b60e70b95",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1984E__post.cpp",
+    "codeHash": "b22b4852c564ff6fe3ca40ad6861aba088fd9ad172c70e87f6be0535b62a5c81"
+  },
+  "CF1984F": {
+    "title": "Codeforces Global Round 26 F. Reconstruction（枚举+dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139840499",
+    "author": "小衣同学",
+    "date": "2024-06-20",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "搜索"
+    ],
+    "url": "https://codeforces.com/contest/1984/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f6b729ee0d3b14e77a998efd70806e92e3ae442d719f0ff67009185f02b99d7c",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1984F__post.cpp",
+    "codeHash": "a86ffc531799f43a318d5782dead4cc822512ac9e25f0c622a7fe5e1b1017c8e"
+  },
+  "ABC356G": {
+    "title": "AtCoder Beginner Contest 356 G. Freestyle（凸包+二分）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139565658",
+    "author": "小衣同学",
+    "date": "2024-06-09",
+    "oj": "AtCoder",
+    "tags": [
+      "计算几何",
+      "二分"
+    ],
+    "url": "https://atcoder.jp/contests/abc356/tasks/abc356_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "259332bc1591e6c837a170c23ccd13ad2c85839292cd3bf679500af7fbe3eef6",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC356G__post.cpp",
+    "codeHash": "641e60a9f627db98d8ec273b9143a04ffa5bb4dfb1e19a7b0de1c0a90704eaef"
+  },
+  "CF1979F": {
+    "title": "Codeforces Round 951 (Div. 2) F. Kostyanych‘s Theorem（思维题 交互好题）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139523895",
+    "author": "小衣同学",
+    "date": "2024-06-07",
+    "oj": "Codeforces",
+    "tags": [
+      "交互",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1979/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9f3722eae502c1a587d8d5baf520086bc81dc1166c489d627b8fdac3bbf87666",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1979F__post.cpp",
+    "codeHash": "bbcf2c29f181b97b70b0b88c82cafba878a755dacc35b5adf2ea9b94cf7a633b"
+  },
+  "CSDN-139468863": {
+    "title": "The 18th Northeast Collegiate Programming Contest（5/9/13）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139468863",
+    "author": "小衣同学",
+    "date": "2024-06-05",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6ac3a8350549e2d71fc7fbbafd6d587696dcde988107037683ab6dcce5a361a1",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "HYDRO1512": {
+    "title": "马",
+    "source": "https://blog.csdn.net/Code92007/article/details/139412305",
+    "author": "小衣同学",
+    "date": "2024-06-03",
+    "oj": "HydroOJ",
+    "tags": [
+      "矩形挖角构造"
+    ],
+    "url": "https://kedacun.ac/p/1512?tid=66515de15fc569b8daa8f4e2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "61bff8d89c25fcf18a9aebba3acb514a2695f7b8fb3bc7e39ca42b2406048e78",
+    "summary": "原文存档",
+    "file": "hydro/solutions/HYDRO1512__post.cpp",
+    "codeHash": "1e3b80edcb9e5e9597192a1024ced739613afb0cbcb54f04c5827043c538b832"
+  },
+  "CF1977E": {
+    "title": "Codeforces Round 948 (Div. 2) E. Tensor（思维题-交互）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139304173",
+    "author": "小衣同学",
+    "date": "2024-05-29",
+    "oj": "Codeforces",
+    "tags": [
+      "交互",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1977/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "4bd74e4cd0d325bc2eae6a2a2bd5c69fc328ce6ec6385d7d1c4c6dd0fd05c678",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1977E__post.cpp",
+    "codeHash": "32b0ec7c8a22a1ee7e56e34bb703bfd994886f97a9dbe306311e7d897413b64c"
+  },
+  "CF1977D": {
+    "title": "Codeforces Round 948 (Div. 2) D. XORificator（哈希）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139263975",
+    "author": "小衣同学",
+    "date": "2024-05-28",
+    "oj": "Codeforces",
+    "tags": [],
+    "url": "https://codeforces.com/contest/1977/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "55c4b7150c56f0f1139e009a5c56b82121da9d97f3941d318149c58259a65179",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1977D__post.cpp",
+    "codeHash": "3c43e7e307eccad3558239dda68270ac633d2f6eee0b0b0b90500e22ea58c527"
+  },
+  "CSDN-139231882": {
+    "title": "辽宁省实验OJ 235. Sting（manacher+trie）",
+    "source": "https://blog.csdn.net/Code92007/article/details/139231882",
+    "author": "小衣同学",
+    "date": "2024-05-27",
+    "oj": "XCPC",
+    "tags": [
+      "字符串"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "155da81735695c3f9be895b0d59b9c72cf89a655f3aeb639ae86e86155c166a0",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CSDN-139231882__post.cpp",
+    "codeHash": "d22df7b2cffdec6892938adc473081558279c6812b8f8877d06e6542c35ec294"
+  },
+  "CSDN-139050819": {
+    "title": "“现代汽车中国前瞻软件赛杯” 牛客周赛 Round 43",
+    "source": "https://blog.csdn.net/Code92007/article/details/139050819",
+    "author": "小衣同学",
+    "date": "2024-05-19",
+    "oj": "牛客",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f40cb76e1ace80548c1cb18bbb0b86398b02e4bd38f54f4d521a654113229e23",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "ARC177D": {
+    "title": "AtCoder Regular Contest 177 D. Earthquakes（概率 单调栈）",
+    "source": "https://blog.csdn.net/Code92007/article/details/138775968",
+    "author": "小衣同学",
+    "date": "2024-05-13",
+    "oj": "AtCoder",
+    "tags": [
+      "数据结构",
+      "数学"
+    ],
+    "url": "https://atcoder.jp/contests/arc177/tasks/arc177_d",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "42a4232ea2139e1894fffacc9245f31d288fdebf817306290dbef973452e8f9d",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC177D__post.cpp",
+    "codeHash": "1e7133488e7d86a73c369036f591975559de003e79bb1b6ab4a5c06121a769b7"
+  },
+  "CSDN-138775731": {
+    "title": "2024湖南理工学院程序设计竞赛（同步赛） G. 区间递减（思维题 分类讨论 ST表）",
+    "source": "https://blog.csdn.net/Code92007/article/details/138775731",
+    "author": "小衣同学",
+    "date": "2024-05-13",
+    "oj": "XCPC",
+    "tags": [
+      "数据结构",
+      "思维"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "95c26d7c3a8371fe4afd7a25280450e47a89675ef5a14165c347416b6d5f4dc3",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CSDN-138775731__post.cpp",
+    "codeHash": "5d43f6d45b142aa43e85124f41a545aa13972aae28cce34b45a7ce3b4364777a"
+  },
+  "ABC345E": {
+    "title": "Monoxer Programming Contest 2024（AtCoder Beginner Contest 345）E. Colorful Subsequence（线性dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/138627871",
+    "author": "小衣同学",
+    "date": "2024-05-09",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/abc345/tasks/abc345_e",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "00e3f9c8ee5042ef6006262f7755c3ebba85ba72363f9b34e1b84ff4fb909727",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC345E__post.cpp",
+    "codeHash": "cda6ddbae2de385a8bef8e7c39cdd84c8297846e16bc098e2d2d8875db08964e"
+  },
+  "CSDN-138467169": {
+    "title": "2024 ICPC National Invitational Collegiate Programming Contest, Wuhan Site （7/13）",
+    "source": "https://blog.csdn.net/Code92007/article/details/138467169",
+    "author": "小衣同学",
+    "date": "2024-05-05",
+    "oj": "ICPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "435273397f526bf7463a5f9c8b5126fd411447530aa8ce9315ed8b3afa23f7b6",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "ABC352G": {
+    "title": "AtCoder Beginner Contest 352 G. Socks 3（期望线性性+分治NTT板子题）",
+    "source": "https://blog.csdn.net/Code92007/article/details/138466128",
+    "author": "小衣同学",
+    "date": "2024-05-05",
+    "oj": "AtCoder",
+    "tags": [
+      "模板",
+      "数学"
+    ],
+    "url": "https://atcoder.jp/contests/abc352/tasks/abc352_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "bec34608790aa50b8da9b2869cf942677b739621b195ba7c46e8fdcd8f3314db",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC352G__post.cpp",
+    "codeHash": "3cd176eeb889f0c40e6f314e6120b5c97871d8b89813d1f49d56fe756d8498e6"
+  },
+  "CSDN-99699145": {
+    "title": "2019牛客暑期多校训练营（第十场）（B、D、E、F、H、J）",
+    "source": "https://blog.csdn.net/Code92007/article/details/99699145",
+    "author": "小衣同学",
+    "date": "2024-05-01",
+    "oj": "牛客",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "bc8a6dab22da66365e5f2122dd541372b14d5287fddca48164484aeefa0f4198",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "ABC173F": {
+    "title": "AtCoder Beginner Contest 173 F. Intervals on Tree（计数 树的性质 贡献）",
+    "source": "https://blog.csdn.net/Code92007/article/details/138264876",
+    "author": "小衣同学",
+    "date": "2024-04-28",
+    "oj": "AtCoder",
+    "tags": [],
+    "url": "https://atcoder.jp/contests/abc173/tasks/abc173_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e9c2bd0704eb7683bb799a26105a5e10c7a371d232a15b39bcb12040792bef64",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC173F__post.cpp",
+    "codeHash": "049053d0f9544d14b9729ae0be1c457eb37832041f42d41ee2fd63b85048a210"
+  },
+  "ARC176C": {
+    "title": "AtCoder Regular Contest 176 C. Max Permutation（计数 分类讨论）",
+    "source": "https://blog.csdn.net/Code92007/article/details/138264771",
+    "author": "小衣同学",
+    "date": "2024-04-28",
+    "oj": "AtCoder",
+    "tags": [],
+    "url": "https://atcoder.jp/contests/arc176/tasks/arc176_c",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b45f142d003d20d2fe113cf2161e6ec89ae05436c82054089d5a40839712581d",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC176C__post.cpp",
+    "codeHash": "878c8aa79ef9ee868634523d164eb719be776eeb78ef5b17a358dee96f2cee84"
+  },
+  "CF1965E": {
+    "title": "Codeforces Round 941 (Div. 1) E. Connected Cubes（构造）",
+    "source": "https://blog.csdn.net/Code92007/article/details/138264460",
+    "author": "小衣同学",
+    "date": "2024-04-28",
+    "oj": "Codeforces",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://codeforces.com/contest/1965/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "dbf0ce2021a38e2d78fd9004f61838d95245653fc9cecde94e6525dea1a7ea62",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1965E__post.cpp",
+    "codeHash": "95e242c6d7928dd649b282304b6e6b3d71f3b036feefe4445d0c9a420b3e5917"
+  },
+  "ABC348F": {
+    "title": "Toyota Programming Contest 2024#4（AtCoder Beginner Contest 348）F. Oddly Similar（bitset暴力）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137760156",
+    "author": "小衣同学",
+    "date": "2024-04-15",
+    "oj": "AtCoder",
+    "tags": [],
+    "url": "https://atcoder.jp/contests/abc348/tasks/abc348_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "aaf30d16eab718452aba57f4cd6b77eaa84afb0b5364f6f1b099de77969fc92d",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC348F__post.cpp",
+    "codeHash": "b5e896bc60d358037d6bef0f745d420046ec6980e7c9027918b172ea5ea6c8d0"
+  },
+  "ABC348G": {
+    "title": "Toyota Programming Contest 2024#4（AtCoder Beginner Contest 348）G. Max (Sum - Max) （决策单调性+主席树前k大）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137759707",
+    "author": "小衣同学",
+    "date": "2024-04-15",
+    "oj": "AtCoder",
+    "tags": [
+      "数据结构"
+    ],
+    "url": "https://atcoder.jp/contests/abc348/tasks/abc348_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "eafc786de7d10a2b37e71983f1a1fc4688ff49579b431ca2814c295fa06bcabd",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC348G__post.cpp",
+    "codeHash": "2505e8f5f057c76c9250ea60182854adff8bb33b0a5cbbd6672529b2c8ce9373"
+  },
+  "ABC349G": {
+    "title": "AtCoder Beginner Contest 349 G. Palindrome Construction（魔改manacher+并查集）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137759578",
+    "author": "小衣同学",
+    "date": "2024-04-15",
+    "oj": "AtCoder",
+    "tags": [
+      "数据结构",
+      "字符串"
+    ],
+    "url": "https://atcoder.jp/contests/abc349/tasks/abc349_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "beb23c497a13cf692c15d79ab1400131851492abefcec20bc8b6946738227bb5",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC349G__post.cpp",
+    "codeHash": "4419d74d20d9e8615d10116774d76ea96fd9a375a6643334032df7592733e747"
+  },
+  "ABC150F": {
+    "title": "AtCoder Beginner Contest 150 F. Xor Shift （异或性质+扩展kmp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137661821",
+    "author": "小衣同学",
+    "date": "2024-04-12",
+    "oj": "AtCoder",
+    "tags": [
+      "字符串"
+    ],
+    "url": "https://atcoder.jp/contests/abc150/tasks/abc150_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7876ba1153c216efd741be603f73f089811a66481a5aae7b0b6393712d4e7485",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC150F__post.cpp",
+    "codeHash": "fc2c71f92a261ad162a3645dc5ba9a04ccd21a16de6dd11ac0def70716db173e"
+  },
+  "ABC141F": {
+    "title": "AtCoder Beginner Contest 141 F. Xor Sum 3（异或性质+异或线性基求最大异或值）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137661483",
+    "author": "小衣同学",
+    "date": "2024-04-12",
+    "oj": "AtCoder",
+    "tags": [],
+    "url": "https://atcoder.jp/contests/abc141/tasks/abc141_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "668d02953e05590fbd0c944329cd5f87ebf9ec285fd8d4a32abc4ffd11c93151",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC141F__post.cpp",
+    "codeHash": "4405c14025af52da9ed0de38edc16d01fa8f06cf29cca157d888b0f252f4e40f"
+  },
+  "CSDN-137661322": {
+    "title": "2018年长沙理工大学第十三届程序设计竞赛 K. zzq的离散数学教室2（dilworth定理+有向图可相交路径覆盖 dinic版）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137661322",
+    "author": "小衣同学",
+    "date": "2024-04-12",
+    "oj": "XCPC",
+    "tags": [
+      "图论",
+      "数学"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5bc6fbc95a10c4e9bf41a79472a35735a1e3b59a96af8fc7bce0704e86e1d198",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CSDN-137661322__post.cpp",
+    "codeHash": "eb0b0919e455f5e793e627554466fe28fd8bcffeff455031e21edea1e9241678"
+  },
+  "CF1942E": {
+    "title": "CodeTON Round 8 (Div. 1 + Div. 2, Rated, Prizes!) E. Farm Game（博弈论+组合数学）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137497742",
+    "author": "小衣同学",
+    "date": "2024-04-08",
+    "oj": "Codeforces",
+    "tags": [
+      "数学",
+      "博弈"
+    ],
+    "url": "https://codeforces.com/contest/1942/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5634c98b3622965c40f57f6ebc9b8d70f4f6e35b74141c41b2ddd0043ba70feb",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1942E__post.cpp",
+    "codeHash": "bbd795e8ee95130478db8ab8078929c0c499ad942379e0f04f13fc431903eb51"
+  },
+  "CF1942D": {
+    "title": "CodeTON Round 8 (Div. 1 + Div. 2, Rated, Prizes!) D. Learning to Paint（思维题/优先队列）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137483228",
+    "author": "小衣同学",
+    "date": "2024-04-08",
+    "oj": "Codeforces",
+    "tags": [
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1942/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "907a26827d95a444a566bb6ad8b75a9622f9a589f7b7e835e419fa34848c747b",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1942D__post.cpp",
+    "codeHash": "ae62a360bcd8d0f8312f795949b6b1da3e3d9400860fea43e23a87eef312a2f1"
+  },
+  "CF103627C": {
+    "title": "AND PLUS OR",
+    "source": "https://blog.csdn.net/Code92007/article/details/137160798",
+    "author": "小衣同学",
+    "date": "2024-03-30",
+    "oj": "GYM",
+    "tags": [
+      "局部化观察"
+    ],
+    "url": "https://codeforces.com/gym/103627/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e0fe4b8d0bbf0481ed2039f9ef35ee6ad246cd7b569f2c29031cc11d6bba7d42",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF103627C__post.cpp",
+    "codeHash": "7e64b3c63a5663f0d54625d7f50ae671ee2d8d3dbad697a5dc089f1fcc14f020"
+  },
+  "ABC227E": {
+    "title": "KEYENCE Programming Contest 2021 (AtCoder Beginner Contest 227) E. Swap（线性dp 交换）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137090323",
+    "author": "小衣同学",
+    "date": "2024-03-30",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/abc227/tasks/abc227_e",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "8ca4e52dccdae44b9102249b215bbc6dd1dcd1961323f2d844141463e4e890a7",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC227E__post.cpp",
+    "codeHash": "f0d09a1ed057bf9b028a50da9bb04dd998c757828260b9e5341460e9df240935"
+  },
+  "ABC227F": {
+    "title": "KEYENCE Programming Contest 2021 (AtCoder Beginner Contest 227) F. Treasure Hunting（线性dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/137090033",
+    "author": "小衣同学",
+    "date": "2024-03-27",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/abc227/tasks/abc227_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5904c1cf5883012ec313c729f8e11c317d08fb2bc8530de09c8f671ed015ebc0",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC227F__post.cpp",
+    "codeHash": "fe94f726e842e8654ce9708cacc1200b43fc617a3f8bf9aa920681556ddcf077"
+  },
+  "TUPC2023P": {
+    "title": "Atcoder TUPC 2023（東北大学プログラミングコンテスト 2023）P. Sub Brackets（dinic 二分图最大独立集）",
+    "source": "https://blog.csdn.net/Code92007/article/details/136750393",
+    "author": "小衣同学",
+    "date": "2024-03-15",
+    "oj": "AtCoder",
+    "tags": [
+      "图论"
+    ],
+    "url": "https://atcoder.jp/contests/tupc2023/tasks/tupc2023_p",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e48cd0978c1a976676b19c91df1ac55744718d5db9c88b1f2b06b364f50d7f4a",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/TUPC2023P__post.cpp",
+    "codeHash": "a89a365a12efc63d4071ffef5d1caa56c9de5ac0e8fa499416f8463b035d0595"
+  },
+  "TUPC2023E": {
+    "title": "Atcoder TUPC 2023（東北大学プログラミングコンテスト 2023）E. And DNA（矩阵快速幂+拆位讨论）",
+    "source": "https://blog.csdn.net/Code92007/article/details/136674269",
+    "author": "小衣同学",
+    "date": "2024-03-15",
+    "oj": "AtCoder",
+    "tags": [],
+    "url": "https://atcoder.jp/contests/tupc2023/tasks/tupc2023_e",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "22d084f353ce4d0e351843c83f49958562d5ac72de3d7084779a5adb3ba780a8",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/TUPC2023E__post.cpp",
+    "codeHash": "f6a2e300778ac988dad744b826c731a12414a759811be18964523c97997c1f8e"
+  },
+  "CF1709E": {
+    "title": "Educational Codeforces Round 132 (Rated for Div. 2) E. XOR Tree（启发式合并+贪心）",
+    "source": "https://blog.csdn.net/Code92007/article/details/136409054",
+    "author": "小衣同学",
+    "date": "2024-03-02",
+    "oj": "Codeforces",
+    "tags": [
+      "贪心"
+    ],
+    "url": "https://codeforces.com/contest/1709/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "86c10871f5a8e02995858b411704a2c8aadc2d037a7fd243e0daa4d0c97bb406",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1709E__post.cpp",
+    "codeHash": "64e134c82d1f57825553a16f3977365d2a826e625f2f8563fde7d38cf1b42890"
+  },
+  "ABC230G": {
+    "title": "AtCoder Beginner Contest 230 G. GCD Permutation（容斥/莫比乌斯反演 补写法）",
+    "source": "https://blog.csdn.net/Code92007/article/details/136104499",
+    "author": "小衣同学",
+    "date": "2024-02-13",
+    "oj": "AtCoder",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://atcoder.jp/contests/abc230/tasks/abc230_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "4490896841a322bf3cdc894e327bf280237adc0cf34474eeef2e3e8544af2caf",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC230G__post.cpp",
+    "codeHash": "552601f582749cf7c9a8b6811cbb6de89a7f5de757d23318ff5b4cb1b37d06fc"
+  },
+  "ABC340G": {
+    "title": "KAJIMA CORPORATION CONTEST 2024（AtCoder Beginner Contest 340） G. Leaf Color（虚树+dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/136095689",
+    "author": "小衣同学",
+    "date": "2024-02-11",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/abc340/tasks/abc340_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9bbde729ebb14431ffb5f2f1f4dd9d3888cb48a138b0c27888e454396a84dead",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC340G__post.cpp",
+    "codeHash": "6676e8ab8a9f5badec22d89dfec864a05e8dad0eac33ae155f497c689ef0c661"
+  },
+  "ABC258EX": {
+    "title": "AtCoder Beginner Contest 258 Ex. Odd Steps（带限制的矩阵快速幂）",
+    "source": "https://blog.csdn.net/Code92007/article/details/136018955",
+    "author": "小衣同学",
+    "date": "2024-02-04",
+    "oj": "AtCoder",
+    "tags": [],
+    "url": "https://atcoder.jp/contests/abc258/tasks/abc258_h",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "fdaa3f690f781800d60fcff9f8d1d50418bb2e8e800b1fb8ee9af7170c6b087e",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC258EX__post.cpp",
+    "codeHash": "21c42b747f86815391c972425627bd72daae70b1183b5a42adb11f5139cbf177"
+  },
+  "ABC338G": {
+    "title": "AtCoder Beginner Contest 338 G. evall(枚举+递推 统计贡献)",
+    "source": "https://blog.csdn.net/Code92007/article/details/136018890",
+    "author": "小衣同学",
+    "date": "2024-02-04",
+    "oj": "AtCoder",
+    "tags": [
+      "搜索"
+    ],
+    "url": "https://atcoder.jp/contests/abc338/tasks/abc338_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f5e9c50e431748c4dc5410c7506671d09f5c3e30cfeac33d77ffac5454f07311",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC338G__post.py",
+    "codeHash": "0a83e156cfd597ccdf5f639634d53655882442e839b29566a416ab1762a90044"
+  },
+  "CF1887C": {
+    "title": "Codeforces Round 905 (Div. 1) C. Minimum Array（在线+贪心map / 离线+扫描线思想+区间删除）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135738745",
+    "author": "小衣同学",
+    "date": "2024-01-22",
+    "oj": "Codeforces",
+    "tags": [
+      "贪心"
+    ],
+    "url": "https://codeforces.com/contest/1887/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c15be5d15d378765547234932ec033f500d581cedbc2410bf65430a641eb3bef",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1887C__post.cpp",
+    "codeHash": "3376b3855a7e1522b115773cf1265e824c9c4c43597c16a736526a958a98802a"
+  },
+  "CF1886D": {
+    "title": "Educational Codeforces Round 156 (Rated for Div. 2) D. Monocarp and the Set（组合数学 插空法）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135738618",
+    "author": "小衣同学",
+    "date": "2024-01-22",
+    "oj": "Codeforces",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://codeforces.com/contest/1886/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a7b460049724e0718b19659d75058a41b1810a1c5e124c8db97f628d861d48c7",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1886D__post.cpp",
+    "codeHash": "d326dbc66e12d0dad1c326e9909460227f71441020a863b8dc8d445ce1a1fed7"
+  },
+  "ARC170C": {
+    "title": "AtCoder Regular Contest 170 C. Prefix Mex Sequence（dp mex性质）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135738593",
+    "author": "小衣同学",
+    "date": "2024-01-22",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/arc170/tasks/arc170_c",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7106410addfdb62edafee167ae6272701bbb200803c4360867a947264e78e2fd",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC170C__post.cpp",
+    "codeHash": "af712a393fa29b5048f3c5f8e6a84c2a56ea362422866ea4669f655b981190d5"
+  },
+  "ABC337G": {
+    "title": "AtCoder Beginner Contest 337 G. Tree Inversion（dfs序+树状数组+树上差分 补写法）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135738521",
+    "author": "小衣同学",
+    "date": "2024-01-22",
+    "oj": "AtCoder",
+    "tags": [
+      "数据结构",
+      "搜索",
+      "前缀和"
+    ],
+    "url": "https://atcoder.jp/contests/abc337/tasks/abc337_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1d525f3be63c8288cd41da4b5ca9b01458245832b64723aa4b346c6d7393be2c",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC337G__post.cpp",
+    "codeHash": "e32b5d7968e414b00487514f4afc152620067f3fba9c4b4ff3cea803d07dc296"
+  },
+  "ABC337F": {
+    "title": "Toyota Programming Contest 2024#1（AtCoder Beginner Contest 337）F. Usual Color Ball Problems（思维题 双指针）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135738475",
+    "author": "小衣同学",
+    "date": "2024-01-22",
+    "oj": "AtCoder",
+    "tags": [
+      "双指针",
+      "思维"
+    ],
+    "url": "https://atcoder.jp/contests/abc337/tasks/abc337_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "80850df9b8c91e47cc8dede14193e65880397126217e6acf87509902efba23b8",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC337F__post.cpp",
+    "codeHash": "0c39313faf03d7351d06c0d88bc23c5d2890888c8da3ddaf9b0bfe6011c391c8"
+  },
+  "CF1699D": {
+    "title": "Codeforces Round 804 (Div. 2) D. Almost Triple Deletions（dp 终态局面）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135738349",
+    "author": "小衣同学",
+    "date": "2024-01-22",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/1699/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7570dcb64b930e550357c58ea3ddc88ac23f19dbf397aa1c78112653d437405e",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1699D__post.cpp",
+    "codeHash": "e216ab431a9db04cd96eb8340bbe452c5c89639674de13689bbbf82cccc098ce"
+  },
+  "ABC267EX": {
+    "title": "NEC Programming Contest 2022 (AtCoder Beginner Contest 267) Ex. Odd Sum（NTT）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135735007",
+    "author": "小衣同学",
+    "date": "2024-01-21",
+    "oj": "AtCoder",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://atcoder.jp/contests/abc267/tasks/abc267_h",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d92559b6fb18c7dc2b3815fb9f847d575c49691871a23035be13158357f46d50",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC267EX__post.cpp",
+    "codeHash": "9837f67e52bc0787141fb7125d0f2d20c2d3c87efd37ce82e05c0d5385b54d44"
+  },
+  "ABC214G": {
+    "title": "AtCoder Beginner Contest 214 G. Three Permutations（组合数学 容斥 背包 二项式反演）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135734136",
+    "author": "小衣同学",
+    "date": "2024-01-21",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划",
+      "数学"
+    ],
+    "url": "https://atcoder.jp/contests/abc214/tasks/abc214_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f38f2788491907e8abc3e54c1d00e4d9238c8f852fafa623fcbdf1ff6df60c31",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC214G__post.cpp",
+    "codeHash": "8910669021309c727347cd51ea1805b2314ccd5fc43c8d842ec3afed9b84c325"
+  },
+  "ABC221H": {
+    "title": "AtCoder Beginner Contest 221 H. Count Multiset（容斥 dp 拆分数 差分 数形结合）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135730490",
+    "author": "小衣同学",
+    "date": "2024-01-21",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划",
+      "数学",
+      "前缀和"
+    ],
+    "url": "https://atcoder.jp/contests/abc221/tasks/abc221_h",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1cd3bd89eb1c0bd575c52c7e711323df3f66b41c6cdbb848134c1b364ac37430",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC221H__post.cpp",
+    "codeHash": "6c99aaf0fc9086842b95da7d6b4232a6fa7acc52df0b98e17459d1ed4fa18088"
+  },
+  "CF1536F": {
+    "title": "Codeforces Round #733 (Div. 1 + Div. 2) F. Omkar and Akmar(组合数学+博弈思维题)",
+    "source": "https://blog.csdn.net/Code92007/article/details/119186359",
+    "author": "小衣同学",
+    "date": "2024-01-21",
+    "oj": "Codeforces",
+    "tags": [
+      "数学",
+      "博弈",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1536/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "27a7aabcb094eec0e206ca47150ff12b3bdb24db6b228ef7bf5b83dfd5c59381",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1536F__post.cpp",
+    "codeHash": "c2af6414a9a7d2f87cf1aa73bc5cbe89e7fd56f7b5b716d47a6e103454b6999c"
+  },
+  "CF1698E": {
+    "title": "Codeforces Round 803 (Div. 2) E. PermutationForces II（思维题 位置序列）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135719738",
+    "author": "小衣同学",
+    "date": "2024-01-20",
+    "oj": "Codeforces",
+    "tags": [
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1698/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c5586ff2e8a8c61e7d0228fc4df1c326dca2774b5e5d8e673331d8176f5b951d",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1698E__post.cpp",
+    "codeHash": "1d29b521e62b80d8ac99fe342a70d04aabfca2d3df685cfd847626d28eadd7e3"
+  },
+  "ARC115E": {
+    "title": "AtCoder Regular Contest 115 E. LEQ and NEQ（容斥 单调栈优化dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135718686",
+    "author": "小衣同学",
+    "date": "2024-01-20",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划",
+      "数据结构",
+      "数学"
+    ],
+    "url": "https://atcoder.jp/contests/arc115/tasks/arc115_e",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "de50311acd82cf909e136650aa17af0567c62b72f6fe7cea02ad8750c30ff3f5",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC115E__post.cpp",
+    "codeHash": "0a0d4b29d5342a2782ba4b19a83dd1968a630b74adbb113cd0157193335d9463"
+  },
+  "CF1628D2": {
+    "title": "Codeforces Round 767 (Div. 1) D2. Game on Sum (Hard Version)（博弈 期望 dp 贡献）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135687656",
+    "author": "小衣同学",
+    "date": "2024-01-19",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "数学",
+      "博弈"
+    ],
+    "url": "https://codeforces.com/contest/1628/problem/D2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "052a2d8d558570399574b8477d6d6360131959c1f25a4b99383202d1f0aadbcb",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1628D2__post.cpp",
+    "codeHash": "1d942b34db73a21ceb00ecadcd8553f0ada98eedbec28c679e5a07c696d6c96c"
+  },
+  "CF167C": {
+    "title": "Codeforces Round 114 (Div. 1) C. Wizards and Numbers（思维题 辗转相除+博弈 巴什博弈）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135614200",
+    "author": "小衣同学",
+    "date": "2024-01-16",
+    "oj": "Codeforces",
+    "tags": [
+      "博弈",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/167/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "01b040c364bbdde158edde87cd78028a0aea91d0b9c654b8e4cfda8de927b0dc",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF167C__post.cpp",
+    "codeHash": "2cb65cb13af033737f9e91532c2f1ba22967e2b91692313daa12005eaae8abb9"
+  },
+  "ABC336G": {
+    "title": "AtCoder Beginner Contest 336 G. 16 Integers（图计数 欧拉路径转欧拉回路 矩阵树定理 best定理）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135613585",
+    "author": "小衣同学",
+    "date": "2024-01-16",
+    "oj": "AtCoder",
+    "tags": [
+      "图论"
+    ],
+    "url": "https://atcoder.jp/contests/abc336/tasks/abc336_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "4cb12bfa5778fe14ba7ba5e6b52c53f1b895bc0f36f11754c72deaec79bd6ece",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC336G__post.cpp",
+    "codeHash": "c63303748b651e85735c7cfed0b08f4464bb25af53fc9e4094f3f2bbcb76c99b"
+  },
+  "CSDN-135613449": {
+    "title": "CCPC 2023 北京市赛 G.【模板】线段树（线段树区间合并20次多项式）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135613449",
+    "author": "小衣同学",
+    "date": "2024-01-15",
+    "oj": "CCPC",
+    "tags": [
+      "模板",
+      "数据结构",
+      "数学"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "954cce939d29e317d6b7e3a44fb463dfa17976007cde0594f145a8c3e5615656",
+    "summary": "原文存档",
+    "file": "ccpc/solutions/CSDN-135613449__post.cpp",
+    "codeHash": "1146a5ebfd71342f6a9a2169cd4fa129bb0800712124d3d994cffe90c95e0c07"
+  },
+  "CF1630D": {
+    "title": "Codeforces Round 768 (Div. 1) D. Flipping Range（思维题 等价类性质 dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135591908",
+    "author": "小衣同学",
+    "date": "2024-01-15",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1630/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "194d338cacca581f965c230b5882ad7cfc54ddf016f55330120b90f65fd63889",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1630D__post.cpp",
+    "codeHash": "38b9528bf9fbf61200b42ed58b4dac403c6531c2101e1183f3aeb1aeffffb58b"
+  },
+  "CF1658D2": {
+    "title": "Codeforces Round 779 (Div. 2) D2. 388535（思维题 二进制性质/trie树上最大最小异或）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135591846",
+    "author": "小衣同学",
+    "date": "2024-01-15",
+    "oj": "Codeforces",
+    "tags": [
+      "字符串",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1658/problem/D2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "fcc05e1b86211bc63f2a43d1490846623e60c98b73521ae7124c776f338a3ef9",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1658D2__post.cpp",
+    "codeHash": "d2b6b09b3e7bf2a59d536fd515e5c4e1d70642f0fe4c8b64c0be46b00bba5abf"
+  },
+  "CF1913D": {
+    "title": "Educational Codeforces Round 160 (Rated for Div. 2) D. Array Collapse（单调栈+dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135447470",
+    "author": "小衣同学",
+    "date": "2024-01-08",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "数据结构"
+    ],
+    "url": "https://codeforces.com/contest/1913/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "fb8db2b373038f78fb278e31249c267615f912bd233ae2afa739b30fec2d585f",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1913D__post.cpp",
+    "codeHash": "8efe5f7e3ac096d02732b9aa74812272c3d40c26ab1d60f885df6e5a622f4053"
+  },
+  "CF1914G2": {
+    "title": "Codeforces Round 916 (Div. 3) G2. Light Bulbs (Hard Version)（思维题 随机化哈希）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135447401",
+    "author": "小衣同学",
+    "date": "2024-01-08",
+    "oj": "Codeforces",
+    "tags": [
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1914/problem/G2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5b82da5f44a5e501b565c386eb9e3a5603020015816a42ce6c29073217333724",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1914G2__post.cpp",
+    "codeHash": "10169556478e2bb7591e0019ec8e76773ec8a7351af084c6c37e6e91b7b4a20d"
+  },
+  "CF1617E": {
+    "title": "Codeforces Round 761 (Div. 2) E. Christmas Chocolates（思维题 树的直径 二进制性质 lca）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135447330",
+    "author": "小衣同学",
+    "date": "2024-01-08",
+    "oj": "Codeforces",
+    "tags": [
+      "图论",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1617/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "eb065d950c459cb88e475a9148e99f1993b5bd30c3a0485061d0f295760b6dc9",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1617E__post.cpp",
+    "codeHash": "2604318c938a772c211f2a3a22aaae79fb787482a62e2796a21b168739aea201"
+  },
+  "CF1617D2": {
+    "title": "Codeforces Round 761 (Div. 2) D2. Too Many Impostors (hard version)(交互+构造 最小次数)",
+    "source": "https://blog.csdn.net/Code92007/article/details/135447200",
+    "author": "小衣同学",
+    "date": "2024-01-08",
+    "oj": "Codeforces",
+    "tags": [
+      "构造",
+      "交互"
+    ],
+    "url": "https://codeforces.com/contest/1617/problem/D2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "fcbfbfc6a344652542bda30a652a5e3fe11ad232b34f5f9522a4ba06b8275a77",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1617D2__post.cpp",
+    "codeHash": "6f95f9de3a6a078f366f762259c3a14ec7b91c3a41aacf4af5b07fe772658157"
+  },
+  "CF1633E": {
+    "title": "Educational Codeforces Round 122 (Rated for Div. 2) E. Spanning Tree Queries（最小生成树 分段一次函数 暴力+离线）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135446910",
+    "author": "小衣同学",
+    "date": "2024-01-07",
+    "oj": "Codeforces",
+    "tags": [
+      "图论"
+    ],
+    "url": "https://codeforces.com/contest/1633/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "867571d78d2aa50dd128ef779e966a04db3c8ca0c99d636d710d44117f2e062d",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1633E__post.cpp",
+    "codeHash": "f2a31a216adc46e017699e094281150c6425a7d7dcc443d698855f1d2e701877"
+  },
+  "CSDN-135188295": {
+    "title": "字符串哈希（板子整理）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135188295",
+    "author": "小衣同学",
+    "date": "2023-12-24",
+    "oj": "算法笔记",
+    "tags": [
+      "模板",
+      "字符串"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "85224e92e73dc2b638cfb3ba8a4b9c78dc0fd7988f5ee68573b2956c1563c732",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF1909F2": {
+    "title": "Pinely Round 3 (Div. 1 + Div. 2) F2. Small Permutation Problem (Hard Version)（组合数学+数形结合）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135188033",
+    "author": "小衣同学",
+    "date": "2023-12-24",
+    "oj": "Codeforces",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://codeforces.com/contest/1909/problem/F2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2665fff9afbddf49d73c0cac9f7f444d0f3da2956c7e46530e6089c118edb90e",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1909F2__post.cpp",
+    "codeHash": "7fa533be7b9c818a6a88bb7d296116544b9f2b64200856753fd57b1ea8d9d92a"
+  },
+  "CF1909E": {
+    "title": "Pinely Round 3 (Div. 1 + Div. 2) E. Multiple Lamps（思维题 暴力 补写法）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135183495",
+    "author": "小衣同学",
+    "date": "2023-12-24",
+    "oj": "Codeforces",
+    "tags": [
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1909/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "54ff8c2fe9426769f7562372c56ff3e26df0df6e1fb79cdf644a9e907a009bd1",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1909E__post.cpp",
+    "codeHash": "0262eb3bb1c4de2d0ee215ea81fffaca0ccbf38852ad9093831cf5c82503bba8"
+  },
+  "ABC333G": {
+    "title": "Toyota Programming Contest 2023#8（AtCoder Beginner Contest 333）G. Nearest Fraction（有理实数求分母不超过n的最优逼近）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135053808",
+    "author": "小衣同学",
+    "date": "2023-12-18",
+    "oj": "AtCoder",
+    "tags": [],
+    "url": "https://atcoder.jp/contests/abc333/tasks/abc333_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b310866aeac1266188e24ff3b52c022a96b1e6c10d6b192d8497c8bca1263145",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC333G__post.py",
+    "codeHash": "d85843f4ea5ab8ace136f68f6cf018cb3efa802f65934273955cd0315beaa043"
+  },
+  "CSDN-135053697": {
+    "title": "Codeforces Round 915 (Div. 2) A-F（补题&补写法）",
+    "source": "https://blog.csdn.net/Code92007/article/details/135053697",
+    "author": "小衣同学",
+    "date": "2023-12-18",
+    "oj": "Codeforces",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "16bc983f997be69552957e8df3c4f1549908d5269cd29810190eaa81c49c5609",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "ABC332G": {
+    "title": "AtCoder Beginner Contest 332 G. Not Too Many Balls(最大流转最小割 dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/135053516",
+    "author": "小衣同学",
+    "date": "2023-12-18",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划",
+      "图论"
+    ],
+    "url": "https://atcoder.jp/contests/abc332/tasks/abc332_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0e873c8f949a148c18a8cdc23ffac645cf53e4ad3fc6b8731b67aec6d93f9a2b",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC332G__post.cpp",
+    "codeHash": "2d4c3c4d8088e749c7a7f58cbe8b4e4fd341b50097da17b9c3febc3aabdc9419"
+  },
+  "CSDN-135035310": {
+    "title": "2020 ICPC·小米邀请赛 决赛 J. Rikka with Book(状压dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/135035310",
+    "author": "小衣同学",
+    "date": "2023-12-16",
+    "oj": "ICPC",
+    "tags": [
+      "动态规划"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9d68914b1295547e39156b30fb8ce97ef5faf918a76704f9ffc29284dc930423",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "PE865": {
+    "title": "Project Euler 865 Triplicate Numbers（线性dp）",
+    "source": "https://blog.csdn.net/Code92007/article/details/134917842",
+    "author": "小衣同学",
+    "date": "2023-12-11",
+    "oj": "Project Euler",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://projecteuler.net/problem=865",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c87b253f7bf6a442df331ac4d737e4c818ff24f0a806f6a70e159b3f7e497081",
+    "summary": "原文存档",
+    "file": "euler/solutions/PE865__post.cpp",
+    "codeHash": "b4b8e4b15e27b3f11cc0b29394ff2621d786d8cb6e54a923bc553a8c9a21f046"
+  },
+  "CF1904E": {
+    "title": "Codeforces Round 914 (Div. 2) E. Tree Queries（dfs序/欧拉序性质+树的直径性质+线段树）",
+    "source": "https://blog.csdn.net/Code92007/article/details/134917826",
+    "author": "小衣同学",
+    "date": "2023-12-11",
+    "oj": "Codeforces",
+    "tags": [
+      "数据结构",
+      "图论",
+      "搜索"
+    ],
+    "url": "https://codeforces.com/contest/1904/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "72e7717477a55fff1465deb9226d86c22d9c21976874d2ab7fe3d889a638d3ed",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1904E__post.cpp",
+    "codeHash": "7ae7904699ecd97aca4972c25217e56aff9ffc0695928bd029509fe74ef1dab0"
+  },
+  "CSDN-134917798": {
+    "title": "“新华三杯”第十届成都信息工程大学ACM程序设计竞赛（同步赛）L. 怎么走啊(最短路+二分 分段函数)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134917798",
+    "author": "小衣同学",
+    "date": "2023-12-11",
+    "oj": "XCPC",
+    "tags": [
+      "图论",
+      "二分"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "80cf2fcfa06b6942634427a0f9e17584aecc37d64a8e88d3f0c6b05cc55c6f65",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CSDN-134917798__post.cpp",
+    "codeHash": "85c80b532c1a79c2c759d0c05e5c5fb1446c8d7412a158df8db351a753618a09"
+  },
+  "CF1904F": {
+    "title": "Codeforces Round 914 (Div. 2) F. Beautiful Tree(树链剖分/倍增+线段树优化区间建图+拓扑排序)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134917779",
+    "author": "小衣同学",
+    "date": "2023-12-11",
+    "oj": "Codeforces",
+    "tags": [
+      "数据结构",
+      "图论"
+    ],
+    "url": "https://codeforces.com/contest/1904/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0e1d4f460fd804339b227468a42423f81729be379884f63097389b67fb348331",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1904F__post.cpp",
+    "codeHash": "e3b8a2af7a8f59274d577b93cfe791e597fdb5e7abc8bb117acc4675ef952cba"
+  },
+  "CSDN-134917749": {
+    "title": "蓝桥杯周赛 第 1 场 强者挑战赛 6. 小球碰撞【算法赛】(思维题/最长上升子序列LIS)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134917749",
+    "author": "小衣同学",
+    "date": "2023-12-11",
+    "oj": "蓝桥杯",
+    "tags": [
+      "思维"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "aefee224a9d6a5043a46b1a5ddf8eb54cdb2206f8b40844c3d184bfb4b395f1a",
+    "summary": "原文存档",
+    "file": "lanqiao/solutions/CSDN-134917749__post.cpp",
+    "codeHash": "b06203c37fd2acb8a5e7801120c4b0a7da4e2fba2def2abcbb6d547aaa5df5db"
+  },
+  "CSDN-86766928": {
+    "title": "树链剖分（知识点整理）",
+    "source": "https://blog.csdn.net/Code92007/article/details/86766928",
+    "author": "小衣同学",
+    "date": "2023-12-11",
+    "oj": "算法笔记",
+    "tags": [
+      "数据结构"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5d321a041c64a2b9d1d582e23248c2b3555a499a70f8670e5a74e164ba1110d3",
+    "summary": "原文存档",
+    "file": "notes/solutions/CSDN-86766928__post.cpp",
+    "codeHash": "3bb72250afd4f94e8d07632aab6443f69fbf8483c76f0bebd151149c88af7406"
+  },
+  "CSDN-134636520": {
+    "title": "2023-2024 ICPC East North America Regional Contest (ECNA 2023) B. B Road Band(线性dp 决策单调性分治优化)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134636520",
+    "author": "小衣同学",
+    "date": "2023-11-27",
+    "oj": "ICPC",
+    "tags": [
+      "动态规划"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6ffdc8f8bc59575a1f0caa90679384e3384852e1a2eef4de4993907cb8cf760c",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF1513F": {
+    "title": "Codeforces Round 714 (Div. 2) F. Swapping Problem(线段树二维数点 abs(ai-bi)求和 最多一次交换bi和bj使得和最小)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134498861",
+    "author": "小衣同学",
+    "date": "2023-11-20",
+    "oj": "Codeforces",
+    "tags": [
+      "数据结构"
+    ],
+    "url": "https://codeforces.com/contest/1513/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "67d63363e2702941f730b917814f9b7470e00395c0c97d943bf6124629dc88d0",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1513F__post.cpp",
+    "codeHash": "f6f88f0d443c7b28851abb6355ee7187eeb215adf4cf0615307aad85ac5d3e5f"
+  },
+  "CF1898D": {
+    "title": "Codeforces Round 910 (Div. 2) D. Absolute Beauty(思维题 补写法 abs(ai-bi)求和 最多一次交换bi和bj使得和最大)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134498832",
+    "author": "小衣同学",
+    "date": "2023-11-20",
+    "oj": "Codeforces",
+    "tags": [
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1898/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "abc11c7f530db9c93c036c3880dc8c7d38273802742e6290142ae396be3e98d2",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1898D__post.cpp",
+    "codeHash": "dcc4b3cfd6916fb5937f0df05c95a24d3469a08bd640ebd29c2415da1905a17b"
+  },
+  "CF1893D": {
+    "title": "Codeforces Round 908 (Div. 1) D. Colorful Constructive(构造 贪心)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134368830",
+    "author": "小衣同学",
+    "date": "2023-11-13",
+    "oj": "Codeforces",
+    "tags": [
+      "构造",
+      "贪心"
+    ],
+    "url": "https://codeforces.com/contest/1893/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5dc74f1c578f932ec2a633734629d0fbe877443f802e4ddcc7d84f1088cea89f",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1893D__post.cpp",
+    "codeHash": "fa4bac7ba680b791edc3e659e865de91d06788cc74df002826a391cee901a47a"
+  },
+  "CF1670E": {
+    "title": "Codeforces Round 788 (Div. 2) E. Hemose on the Tree（树上构造）",
+    "source": "https://blog.csdn.net/Code92007/article/details/134368813",
+    "author": "小衣同学",
+    "date": "2023-11-13",
+    "oj": "Codeforces",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://codeforces.com/contest/1670/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5b9879a1f7fed4367dcc2c9a9c40072ec2b29ede6eeea6a53c667542e0e3c79e",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1670E__post.cpp",
+    "codeHash": "5f71b55bdc90cbbd900c3ad6165fcbe4c61f8ab477215538f494659d239c0782"
+  },
+  "P9388": {
+    "title": "洛谷P9388 [THUPC 2023 决赛] 先人类的人类选别（主席树+权值线段树）",
+    "source": "https://blog.csdn.net/Code92007/article/details/134368744",
+    "author": "小衣同学",
+    "date": "2023-11-13",
+    "oj": "洛谷",
+    "tags": [
+      "数据结构"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P9388",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b6187e2c07ab1253524b9e9dffadbbf8eea9ba04c09a851b2cf1a030289bd055",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P9388__post.cpp",
+    "codeHash": "dac75d6bda7ba9d5b8712e74e41d971b676641303743e91054798d30d3d792f2"
+  },
+  "ABC328G": {
+    "title": "Toyota Programming Contest 2023#7（AtCoder Beginner Contest 328）G. Cut and Reorder(状压dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134368623",
+    "author": "小衣同学",
+    "date": "2023-11-13",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/abc328/tasks/abc328_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "36526c7d59d16d1dafa17c9c0213a663338f9513cc154e74353274f0b8f8a378",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC328G__post.cpp",
+    "codeHash": "7214751ecc49208c2475e645cfd70b2c307407fa829b0c0d33518d4311901dc3"
+  },
+  "CSDN-118496495": {
+    "title": "Codeforces Round #729 (Div. 2) E. Abnormal Permutation Pairs(dp+逆序对)",
+    "source": "https://blog.csdn.net/Code92007/article/details/118496495",
+    "author": "小衣同学",
+    "date": "2023-11-13",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ba6dbcacc5400c86a7c403bdafb4ca0735c0654ba578bf2c4a43118bd932d060",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CSDN-118496495__post.cpp",
+    "codeHash": "ddd239dc72529de10b0025b48b990485305498defeac40e203b323b6fea60ba1"
+  },
+  "CF1081F": {
+    "title": "Avito Cool Challenge 2018 F. Tricky Interactor(交互 构造)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134362788",
+    "author": "小衣同学",
+    "date": "2023-11-12",
+    "oj": "Codeforces",
+    "tags": [
+      "构造",
+      "交互"
+    ],
+    "url": "https://codeforces.com/contest/1081/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "06b7f59b90f66c21468bbdcaa9d07381d3ca879699c72a4c48aa2630d2b6c27a",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1081F__post.cpp",
+    "codeHash": "bcc0903a44b96741f65331ce770335e8202f3e2d63ab19433f88169096bfdbbf"
+  },
+  "CSDN-134237711": {
+    "title": "第四届辽宁省大学生程序设计竞赛（正式赛）（9/13/13）",
+    "source": "https://blog.csdn.net/Code92007/article/details/134237711",
+    "author": "小衣同学",
+    "date": "2023-11-06",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a2bed20b8cb39cb765a2833602968a846d2b3be047c4cbe68b713376ed20375f",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF1895F": {
+    "title": "Educational Codeforces Round 157 (Rated for Div. 2) F. Fancy Arrays(容斥+组合数学)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134237658",
+    "author": "小衣同学",
+    "date": "2023-11-06",
+    "oj": "Codeforces",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://codeforces.com/contest/1895/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c6eb8fc16a9cf0ef04ef5a271c0f2e40083267729cb8a3e5772277db92664741",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1895F__post.cpp",
+    "codeHash": "701e7fb1690397cf2c428dd54ad9ecfc8899caa58af70038e12401447a2e8191"
+  },
+  "CF1895D": {
+    "title": "Educational Codeforces Round 157 (Rated for Div. 2) D. XOR Construction (思维题)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134234281",
+    "author": "小衣同学",
+    "date": "2023-11-05",
+    "oj": "Codeforces",
+    "tags": [
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1895/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b58f2bc86bbd5b2d8ff862fe5b5b80609384f75e225faa1db4fdcdef61618973",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1895D__post.cpp",
+    "codeHash": "afe052fe697d0b6812b114e3beb63f2c2f51e71984ff3aa844e2093310b9f482"
+  },
+  "CSDN-134233940": {
+    "title": "2023 Hunan Provincal Multi-University Training (Xiangtan University) B. 阶梯计数(第二类斯特林数)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134233940",
+    "author": "小衣同学",
+    "date": "2023-11-05",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2d4011d87f96f461d4c7fbc135832537bab64686f7d8d0a56168127007f27a1a",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CSDN-134233940__post.cpp",
+    "codeHash": "08b97528bd23e1772bcccfff6dd91331bc7abbf8cdafd11c8ba7ff6a214f06d2"
+  },
+  "CSDN-134233208": {
+    "title": "The 2020 ICPC Asia Yinchuan Regional Programming Contest M. Tower of the Sorcerer(数论分块+单点更新ST表优化dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134233208",
+    "author": "小衣同学",
+    "date": "2023-11-05",
+    "oj": "ICPC",
+    "tags": [
+      "动态规划",
+      "数据结构",
+      "数学"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d5828d09480c4750a0c859fb0b80531bbdae10c272e46522e84640cff088b945",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "ABC327G": {
+    "title": "AtCoder Beginner Contest 327 G. Many Good Tuple Problems(带标号二分图计数+有区别小球放入有区别盒子)",
+    "source": "https://blog.csdn.net/Code92007/article/details/134232859",
+    "author": "小衣同学",
+    "date": "2023-11-05",
+    "oj": "AtCoder",
+    "tags": [
+      "图论"
+    ],
+    "url": "https://atcoder.jp/contests/abc327/tasks/abc327_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "178b655301b283c8e28e6066fff18a59fcf8d381678c8ac13e142c8522967476",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC327G__post.cpp",
+    "codeHash": "fe707b4c0b315180c26f50a5cee89f6032125e4de568b731d92fc6ec395740f0"
+  },
+  "ABC325G": {
+    "title": "KEYENCE Programming Contest 2023 Autumn（AtCoder Beginner Contest 325）G. offence(带删区间dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133987855",
+    "author": "小衣同学",
+    "date": "2023-10-23",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/abc325/tasks/abc325_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1382953a20c4a2031a1da004126f297ad0e1dd609e08191ea39f64ad6c3ee134",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC325G__post.cpp",
+    "codeHash": "25ef7c34d8753cf19dee6c30ee9fbd841db6e3c458252a0f4abe16cfb322d3ce"
+  },
+  "CF1363F": {
+    "title": "Codeforces Round 646 (Div. 2) F. Rotating Substrings(基础dp 最长公共子序列lcs思想+hall定理思想)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133850535",
+    "author": "小衣同学",
+    "date": "2023-10-16",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/1363/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "58301cb3aaef4f579bd8ad34f2110823d3879505554528f854932fc386644e78",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1363F__post.cpp",
+    "codeHash": "3de5a09ccef75cb5dbe264fece46261d77d155df311461478396826c75cfbda7"
+  },
+  "CSDN-133850475": {
+    "title": "2018-2019 ACM-ICPC, Asia Nanjing Regional Contest G. Pyramid(组合数学 计数)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133850475",
+    "author": "小衣同学",
+    "date": "2023-10-16",
+    "oj": "ICPC",
+    "tags": [
+      "数学"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "094cbaf90677cb5f39acbd173c909c506a9c1e8556f14c992114986cde9e0005",
+    "summary": "原文存档",
+    "file": "icpc/solutions/CSDN-133850475__post.cpp",
+    "codeHash": "c579a44c935143e6dce7b6f141462ccd6256b8ccc7350bae3cb7275dcbbd6288"
+  },
+  "CF1866I": {
+    "title": "COMPFEST 15 - Preliminary Online Mirror I. Imagination Castle(dp递推+sg函数思想)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133849873",
+    "author": "小衣同学",
+    "date": "2023-10-16",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "博弈"
+    ],
+    "url": "https://codeforces.com/contest/1866/problem/I",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b58d529eeda865b7a7c674ba417e4029cd9826e29d112d42e5161ec307ac79da",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1866I__post.cpp",
+    "codeHash": "483819dc3761176d47ff76150183a5bb9ffdc90bf57eb1632ced07d5c2374b84"
+  },
+  "P1450": {
+    "title": "洛谷P1450 [HAOI2008]硬币购物(有个数限制的多重背包 完全背包+容斥/完全背包+回滚背包)",
+    "source": "https://blog.csdn.net/Code92007/article/details/105999966",
+    "author": "小衣同学",
+    "date": "2023-10-15",
+    "oj": "洛谷",
+    "tags": [
+      "动态规划",
+      "数学"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P1450",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0c88b47fe3e07a92343d77d570a87cf1cb5bf458b67884f019ca907d3241379a",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P1450__post.cpp",
+    "codeHash": "42aa77ab77e41ca6d99e80d89a20e1731f0f7fa1b65213a26f6573d657da1a0c"
+  },
+  "CSDN-133636839": {
+    "title": "2020牛客暑期多校训练营（第二场）G. Greater and Greater(bitset优化fft)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133636839",
+    "author": "小衣同学",
+    "date": "2023-10-07",
+    "oj": "牛客",
+    "tags": [
+      "数学"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d555ea2cdc622dd56fe25bd7e5980f04019adb4d9790657e7dfba7b59f0adc59",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/CSDN-133636839__post.cpp",
+    "codeHash": "7c3577a36c7d40ad3df9c633fd6dba9a855d6512f4c0f5d6f9cca7000f1ad39e"
+  },
+  "CSDN-133592838": {
+    "title": "2022 International Collegiate Programming Contest, Jinan Site J. Skills(线性dp 根号思想 松弛思想)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133592838",
+    "author": "小衣同学",
+    "date": "2023-10-06",
+    "oj": "XCPC",
+    "tags": [
+      "动态规划"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3d1c980076de1f556ee5a370224be1e4a1eadb5bcf8322fb5357872975c0e2e0",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CSDN-133592838__post.cpp",
+    "codeHash": "719d0f234ba8e7023ac5480e6efcc7a3ed970d8a353a778e0e659b0a45ad624a"
+  },
+  "CF1860D": {
+    "title": "Educational Codeforces Round 153 (Rated for Div. 2) D. Balanced String(基础dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133502695",
+    "author": "小衣同学",
+    "date": "2023-10-03",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/1860/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "de016cae354eaeb7191f26ddacd7e45142ac5859a8c9b8a420634c7b5f2beebd",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1860D__post.cpp",
+    "codeHash": "8e2b1b0cf1da47a68f9b8f75c53abc667b7cb96e3dff0f958f42e5ba6a759a7f"
+  },
+  "CF1874B": {
+    "title": "Codeforces Round 901 (Div. 1) B. Jellyfish and Math(思维题/bfs)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133499832",
+    "author": "小衣同学",
+    "date": "2023-10-02",
+    "oj": "Codeforces",
+    "tags": [
+      "搜索",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1874/problem/B",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "bb0832292cbb37368c7cd034aa8334ce045eba43a4bcb1f0787103f190f90e73",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1874B__post.cpp",
+    "codeHash": "9f9d09fa3dd8c31a5de7314b67e6cd6830fec51916596db3a6dbbd1ee397aaa5"
+  },
+  "CF1882E1": {
+    "title": "Codeforces Round 899 (Div. 2) E1. Two Permutations (Easy Version) (思维题/交换序列)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133434573",
+    "author": "小衣同学",
+    "date": "2023-09-30",
+    "oj": "Codeforces",
+    "tags": [
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1882/problem/E1",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "25c4478bb57e2a55c3ae2de60f2aafc075536647e07db1449b0d92a319886498",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1882E1__post.cpp",
+    "codeHash": "56f8534ff66b73b1c01cf187adc6cd448c3edb5407bdf4b2d7272973ecb997ef"
+  },
+  "CF1879E": {
+    "title": "Educational Codeforces Round 155 (Rated for Div. 2) E. Interactive Game with Coloring（思维题+分类讨论）",
+    "source": "https://blog.csdn.net/Code92007/article/details/133434201",
+    "author": "小衣同学",
+    "date": "2023-09-30",
+    "oj": "Codeforces",
+    "tags": [
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1879/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c67e4896d04f00897b137c6a51d1fd28f190e46aca078f34fa99e1c26c322cb3",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1879E__post.cpp",
+    "codeHash": "0a14c6bca75448123e41230efddbabe2eaffc40ceddff02b3b42b5b80d59d5b5"
+  },
+  "CF1879F": {
+    "title": "Educational Codeforces Round 155 (Rated for Div. 2) F. Last Man Standing(ST表/dp的松弛思想)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133433093",
+    "author": "小衣同学",
+    "date": "2023-09-30",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "数据结构"
+    ],
+    "url": "https://codeforces.com/contest/1879/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "bdac1244b24f81430a09bda9937e35f7d793d3924604c924905cbdf93941107e",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1879F__post.cpp",
+    "codeHash": "60d43d1ae1bc9b7fdcdaf719f72e5127e799b6434de4230a6b30c783152ef2cd"
+  },
+  "CF1870E": {
+    "title": "CodeTON Round 6 (Div. 1 + Div. 2, Rated, Prizes!) E. Another MEX Problem(区间dp mex性质)",
+    "source": "https://blog.csdn.net/Code92007/article/details/133253325",
+    "author": "小衣同学",
+    "date": "2023-09-24",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/1870/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a56daddae30074424ef0b7fc77ef8247ddb6cf75fcaa8515436d5a0abd3592d7",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1870E__post.cpp",
+    "codeHash": "59695e1356c6e1d05083bc92daba0e61b1cf77ed92ba634ee5db79adb12ccd51"
+  },
+  "CSDN-133245751": {
+    "title": "2021 ICPC澳门题解（8/11）",
+    "source": "https://blog.csdn.net/Code92007/article/details/133245751",
+    "author": "小衣同学",
+    "date": "2023-09-24",
+    "oj": "ICPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "8b406df38e770240964dbd26f79119e71bac8bfe0f7f90ba3a4598b247b26b47",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CSDN-132898464": {
+    "title": "The 2020 ICPC Asia Yinchuan Regional Programming Contest D. Farm(LCT维护最小生成树/可撤销并查集)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132898464",
+    "author": "小衣同学",
+    "date": "2023-09-24",
+    "oj": "ICPC",
+    "tags": [
+      "数据结构",
+      "图论"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d5402c838a66827315ba4766ac0608dff905adb85fefb97e51015cca078b08ef",
+    "summary": "原文存档",
+    "file": "icpc/solutions/CSDN-132898464__post.cpp",
+    "codeHash": "0c02bda46704f1900154e1898a5363743f5b44ce5a1249033ffad8d696d9f315"
+  },
+  "CF1814D": {
+    "title": "Educational Codeforces Round 146 (Rated for Div. 2) D. Balancing Weapons(差分+基础数论)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132897751",
+    "author": "小衣同学",
+    "date": "2023-09-15",
+    "oj": "Codeforces",
+    "tags": [
+      "数学",
+      "前缀和"
+    ],
+    "url": "https://codeforces.com/contest/1814/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2a96be6d403a5f7b0c39ce053f9a18d0d631a96b268615f08cb28b4f1844ed60",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1814D__post.cpp",
+    "codeHash": "de53720e7869ffe0a35cb246af99ed4e9d73a7a009500467cfca4adb7cb2b3b3"
+  },
+  "CF1868C": {
+    "title": "Codeforces Round 896 (Div. 1) C. Travel Plan(树形dp+组合数学)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132893371",
+    "author": "小衣同学",
+    "date": "2023-09-15",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "数学"
+    ],
+    "url": "https://codeforces.com/contest/1868/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "12936582fa7a9f26818a722c2609840aed28fe7c04f551e562334bd887e72030",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1868C__post.cpp",
+    "codeHash": "55f54cc429913231340bddec091de7dff368f1dcd7d8736f160b6769afb1da02"
+  },
+  "CF1863F": {
+    "title": "Pinely Round 2 (Div. 1 + Div. 2) F. Divide, XOR, and Conquer(区间dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132660891",
+    "author": "小衣同学",
+    "date": "2023-09-04",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/1863/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c43e7b0c130c040904c3da5d100a6f90082b5362a3c693b27711f381a1e59726",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1863F__post.cpp",
+    "codeHash": "4d1cedfe1f86eda34dfcf57dcd5d920c7c4ca3c5b3df8fbee7cb9157b7021771"
+  },
+  "CF1863G": {
+    "title": "Pinely Round 2 (Div. 1 + Div. 2) G. Swaps(组合计数)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132660877",
+    "author": "小衣同学",
+    "date": "2023-09-04",
+    "oj": "Codeforces",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://codeforces.com/contest/1863/problem/G",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "834a2e1d2db337bebd292355efdb1e70960287da17cdcc9164fd737309647dbe",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1863G__post.cpp",
+    "codeHash": "adbd3408e605e62875645d542ab8afa040b50bb64fdd32df2175467682d5329e"
+  },
+  "CF1693C": {
+    "title": "Codeforces Round 800 (Div. 1) C.Keshi in Search of AmShZ(最短路dijkstra理解题)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132660822",
+    "author": "小衣同学",
+    "date": "2023-09-04",
+    "oj": "Codeforces",
+    "tags": [
+      "图论"
+    ],
+    "url": "https://codeforces.com/contest/1693/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3aa811eecbf42fb8844a422111f84286eb940e53fff0ccaf00dce1daa15ee97e",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1693C__post.cpp",
+    "codeHash": "b721c71d641c074a6743550d1ce243b1804bd76c70aae21def96656d0d324312"
+  },
+  "CF1858E2": {
+    "title": "Codeforces Round 893 (Div. 2) E2. Rollbacks (Hard Version) (主席树/树状数组/差分+前缀和)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132400406",
+    "author": "小衣同学",
+    "date": "2023-08-21",
+    "oj": "Codeforces",
+    "tags": [
+      "数据结构",
+      "前缀和"
+    ],
+    "url": "https://codeforces.com/contest/1858/problem/E2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "920a40a98056a17a8522784e7e6ffbd48115c133a6b6ed9f7c4aede6062851cd",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1858E2__post.cpp",
+    "codeHash": "3099120637324e32b7d2cfb2046afbb34ad48d927c6455ba8678c70879fb2892"
+  },
+  "CF1859F": {
+    "title": "Codeforces Round 892 (Div. 2) F. Teleportation in Byteland(多源dijkstra+lca&树倍增+分类讨论)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132399981",
+    "author": "小衣同学",
+    "date": "2023-08-21",
+    "oj": "Codeforces",
+    "tags": [
+      "图论"
+    ],
+    "url": "https://codeforces.com/contest/1859/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3e83d1bd10c63a9349ec5e696a8ff594d3dbd8fa94945f4e5285f35fdf987fdd",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1859F__post.cpp",
+    "codeHash": "a919f0a4c703e336360270fc458bb03c13ccd576a1e22294b8a1a98eb37c66a2"
+  },
+  "HDU7399": {
+    "title": "2023 CCPC 华为云计算挑战赛 hdu7399 博弈，启动！（图上博弈/枚举+逆向有向图sg函数）",
+    "source": "https://blog.csdn.net/Code92007/article/details/132397728",
+    "author": "小衣同学",
+    "date": "2023-08-20",
+    "oj": "HDU",
+    "tags": [
+      "搜索",
+      "博弈"
+    ],
+    "url": "https://vjudge.net/problem/HDU-7399",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "94b48c875a1eb2834d301af25d77e02ef33dee92c2572e79d181bc1c2500bb16",
+    "summary": "原文存档",
+    "file": "hdu/solutions/HDU7399__post.cpp",
+    "codeHash": "442cee9bb2bb994fb72377f3315e2464805a9fef758fee1ac775527588f611c6"
+  },
+  "HDU7401": {
+    "title": "2023 CCPC 华为云计算挑战赛 hdu7401 流量监控(树形dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132397475",
+    "author": "小衣同学",
+    "date": "2023-08-20",
+    "oj": "HDU",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://vjudge.net/problem/HDU-7401",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "eee126140809f5cb59f6bc134dad10c0bf20748a2350cc10223a326477d4cf69",
+    "summary": "原文存档",
+    "file": "hdu/solutions/HDU7401__post.cpp",
+    "codeHash": "0508c0b334ab9253add9b083f0e4314d3f2090c800aa3b6100c871a9c3a17931"
+  },
+  "CSDN-89786673": {
+    "title": "最近公共祖先之LCA(知识整理+板子总结)",
+    "source": "https://blog.csdn.net/Code92007/article/details/89786673",
+    "author": "小衣同学",
+    "date": "2023-08-14",
+    "oj": "算法笔记",
+    "tags": [
+      "模板",
+      "图论"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e744bc4c315c3eae830f2536b26bbd412ce5cca621dce220f459bc25bdf0f758",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF1849F": {
+    "title": "Educational Codeforces Round 152 F. XOR Partition(boruvka完全图最小生成树/二分+trie+贪心+二分图判定)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132138468",
+    "author": "小衣同学",
+    "date": "2023-08-07",
+    "oj": "Codeforces",
+    "tags": [
+      "图论",
+      "字符串",
+      "贪心",
+      "二分"
+    ],
+    "url": "https://codeforces.com/contest/1849/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5597e53da9286ab3746e053a77a8d275fdbff9f61cec193aafc99b7ad2afb216",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1849F__post.cpp",
+    "codeHash": "f758c68e5b92c5e53428bfdf1402719ce0bf1dcf13e00100440cdbe0a42e63bc"
+  },
+  "CF1856C": {
+    "title": "Codeforces Round 890 (Div. 2) C. To Become Max(二分 补写法 二分套二分)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132138017",
+    "author": "小衣同学",
+    "date": "2023-08-07",
+    "oj": "Codeforces",
+    "tags": [
+      "二分"
+    ],
+    "url": "https://codeforces.com/contest/1856/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1fd967d8a0e2ef925b0377341c7a5bf164cda9b8ace44a6087b1f8ff9944414f",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1856C__post.cpp",
+    "codeHash": "b53ab6356ade6fb0c95a064909f8996ec05a651239589ac11998f99423de4aae"
+  },
+  "CF1856D": {
+    "title": "Codeforces Round 890 (Div. 2) D. More Wrong(交互题 贪心/启发式 补写法)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132136829",
+    "author": "小衣同学",
+    "date": "2023-08-06",
+    "oj": "Codeforces",
+    "tags": [
+      "贪心",
+      "交互"
+    ],
+    "url": "https://codeforces.com/contest/1856/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3548d5ea967628358c2e441e367b7171ebcc3302410514bb5ffdd617115363c0",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1856D__post.cpp",
+    "codeHash": "626afc4256c777b6c6ad1b273a923ff3c5127408920555822a830acce8ec2965"
+  },
+  "CF1856E2": {
+    "title": "Codeforces Round 890 (Div. 2) E2. PermuTree (hard version)(根号分治+二进制优化多重背包+不定长bitset优化01背包)(nsqrt/w)",
+    "source": "https://blog.csdn.net/Code92007/article/details/132136500",
+    "author": "小衣同学",
+    "date": "2023-08-06",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/1856/problem/E2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6524874a466061cb46c3b73d7d60a49034d8e84a59dd917a67a86f24593f0770",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1856E2__post.cpp",
+    "codeHash": "9084d5ec32f0f65e4942e3185576a842f1d19c475b32361548eafcf7cb9b89e2"
+  },
+  "CF1852C": {
+    "title": "Codeforces Round 887 (Div. 1) C. Ina of the Mountain(思维题/反悔贪心 值模k意义下区间减1使所有值为0的最小操作次数)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131887594",
+    "author": "小衣同学",
+    "date": "2023-07-24",
+    "oj": "Codeforces",
+    "tags": [
+      "贪心",
+      "思维"
+    ],
+    "url": "https://codeforces.com/contest/1852/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f1f28f00d1d6bfbf626da1f783b5af8ffc82ca54633eec19fc13328c16374355",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1852C__post.cpp",
+    "codeHash": "b64c48c9effbf82a1ecc94ab253239f4e4482a59de74b0370ab389b7347f6d22"
+  },
+  "HDU7298": {
+    "title": "hdu7298 Coin(网络流+按时间拆点)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131885724",
+    "author": "小衣同学",
+    "date": "2023-07-23",
+    "oj": "HDU",
+    "tags": [
+      "图论"
+    ],
+    "url": "https://vjudge.net/problem/HDU-7298",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e4b0c064df1cbdb1fe38a3984bd3c8f0d9c1d1fa22db5321ca34d515ee94ea52",
+    "summary": "原文存档",
+    "file": "hdu/solutions/HDU7298__post.cpp",
+    "codeHash": "94379b694732f82eefbce7f6da1c5304c005b08d7ece1a177bc5c98e896ebad8"
+  },
+  "ABC288F": {
+    "title": "AtCoder Beginner Contest 288 F. Integer Division(递推+前缀和优化dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131875586",
+    "author": "小衣同学",
+    "date": "2023-07-23",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划",
+      "前缀和"
+    ],
+    "url": "https://atcoder.jp/contests/abc288/tasks/abc288_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "8b063a1dc35f15540bdfcad53bcfca26993f2709cca0c65d6955cba297a332b3",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC288F__post.cpp",
+    "codeHash": "37facd247050bfe5198a005d646273569b74f33260f8f1638c6795ff17e30099"
+  },
+  "ABC299F": {
+    "title": "AtCoder Beginner Contest 299 F. Square Subsequence(序列自动机+dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131875555",
+    "author": "小衣同学",
+    "date": "2023-07-23",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划",
+      "字符串"
+    ],
+    "url": "https://atcoder.jp/contests/abc299/tasks/abc299_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "bae794aeae1d59d82787ade64189f022708f581b7c7b4166779473b445457738",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC299F__post.cpp",
+    "codeHash": "048ff2265ef7b81e0b308ee010aae7bad0ab2dbf73c6ec1725474f6c9b8733d1"
+  },
+  "ABC311F": {
+    "title": "Toyota Programming Contest 2023#4（AtCoder Beginner Contest 311）F. Yet Another Grid Task（基础dp+关于dp思考）",
+    "source": "https://blog.csdn.net/Code92007/article/details/131874436",
+    "author": "小衣同学",
+    "date": "2023-07-23",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/abc311/tasks/abc311_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3ed5fd05182da24770e7a541b06a783bcabfc60ce208b865658b73a5ba8ab914",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC311F__post.cpp",
+    "codeHash": "8b68ae577e882c3a0e6cc4539b519591101c0dbc779ff8fee73efada4a01d5bf"
+  },
+  "ARC164D": {
+    "title": "AtCoder Regular Contest 164 D.1D Coulomb(dp)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131636416",
+    "author": "小衣同学",
+    "date": "2023-07-10",
+    "oj": "AtCoder",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://atcoder.jp/contests/arc164/tasks/arc164_d",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7111c8101a21835fc200907b74045e470e8f1e19f8d445cd7252fc4f47f96753",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC164D__post.cpp",
+    "codeHash": "68ab05325630da4b325fbd95e96faf378bffe279467cf7c71becb6c58fad509c"
+  },
+  "CSDN-131636240": {
+    "title": "二分图博弈（知识总结+例题）",
+    "source": "https://blog.csdn.net/Code92007/article/details/131636240",
+    "author": "小衣同学",
+    "date": "2023-07-10",
+    "oj": "算法笔记",
+    "tags": [
+      "模板",
+      "图论",
+      "博弈"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7f2b420ed6208fddbbfdc047fee6c32b8b44aa63ca7f3e5d7d990be568405fea",
+    "summary": "原文存档",
+    "file": "notes/solutions/CSDN-131636240__post.cpp",
+    "codeHash": "b0c24f35681b4b7a9cf7cb9288ea1dd54515347531b36dac77432f64aed1f4f5"
+  },
+  "P3209": {
+    "title": "洛谷P3209 [HNOI2010] 平面图判定(种类并查集/2-sat)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131625998",
+    "author": "小衣同学",
+    "date": "2023-07-09",
+    "oj": "洛谷",
+    "tags": [
+      "数据结构"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P3209",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "450cb4c0517c61103533215899d3f024701eafa5d83d9515dfcc323c3a39216e",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P3209__post.cpp",
+    "codeHash": "b13d519fee5fad1429cf3ddb7b4092342370b7d5629471da0186b1de86591fc6"
+  },
+  "CSDN-131529208": {
+    "title": "IMO2020 D1T3(欧拉回路)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131529208",
+    "author": "小衣同学",
+    "date": "2023-07-04",
+    "oj": "XCPC",
+    "tags": [
+      "图论"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3fb2038cfa1337d5e354a5749780324e7d97455cda3a31dca69af731a58239d6",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "HDU7261": {
+    "title": "hdu7261 信道定向(绝对值等式+欧拉回路+虚点)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131528725",
+    "author": "小衣同学",
+    "date": "2023-07-04",
+    "oj": "HDU",
+    "tags": [
+      "图论"
+    ],
+    "url": "https://vjudge.net/problem/HDU-7261",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "cbda2d312c55b0bf090b7ee6cacf10f40895da2883dc9ecfd8a2b611f00b3787",
+    "summary": "原文存档",
+    "file": "hdu/solutions/HDU7261__post.cpp",
+    "codeHash": "13cdd3d9ad346a0d826295c6b7a65a9e3b509849c4ea15729bcd8a933f05545e"
+  },
+  "ARC163C": {
+    "title": "AtCoder Regular Contest 163 C. Harmonic Mean(构造 补写法)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131508190",
+    "author": "小衣同学",
+    "date": "2023-07-03",
+    "oj": "AtCoder",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://atcoder.jp/contests/arc163/tasks/arc163_c",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1c07ce007f64d33e132fbd2c826da2b2c42178f403310f75081996fb166b2077",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC163C__post.cpp",
+    "codeHash": "295cfe70aff364e5027bbb38ac803681ac7a4d24983fe946420fa8ee3159cb9c"
+  },
+  "CF1842F": {
+    "title": "CodeTON Round 5 (Div. 1 + Div. 2, Rated, Prizes!) F. Tenzing and Tree(绝对值等式+树的重心性质+贡献)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131508070",
+    "author": "小衣同学",
+    "date": "2023-07-03",
+    "oj": "Codeforces",
+    "tags": [],
+    "url": "https://codeforces.com/contest/1842/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "79a9289ad5e7c6973de8f9c94c3952dacacd5f221b8231bcc4a7b872a53f40bc",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1842F__post.cpp",
+    "codeHash": "5dc6a0ea908f3cd1721e0e7f4509aa60393243688bd8c3f74bd452c68e2bbb49"
+  },
+  "CF1827C": {
+    "title": "Codeforces Round 873 (Div. 1) C. Palindrome Partition(manacher马拉车+dp+栈)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131507920",
+    "author": "小衣同学",
+    "date": "2023-07-03",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划",
+      "字符串"
+    ],
+    "url": "https://codeforces.com/contest/1827/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "000299ed6807223a317586fbfcb4a613fce61e7681211d818ac8ac493c75a0b1",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1827C__post.cpp",
+    "codeHash": "03eb148ddfbf78c0043d4511a3f6124cd56f0db3497f60322a61a2cfa07d6b42"
+  },
+  "CF1827B2": {
+    "title": "Codeforces Round 873 (Div. 1) B2. Range Sorting (Hard Version)(枚举+计算贡献)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131507587",
+    "author": "小衣同学",
+    "date": "2023-07-03",
+    "oj": "Codeforces",
+    "tags": [
+      "搜索"
+    ],
+    "url": "https://codeforces.com/contest/1827/problem/B2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "447d2f47be54ec7a73403967d2f14cbbfdfb6753c30c2288e6e865a09b075e36",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1827B2__post.cpp",
+    "codeHash": "6169f8ad8bc1f784f164c1b54839f1a44e7bf88da0eef71b688f50a43d8e9d12"
+  },
+  "CF1823F": {
+    "title": "Codeforces Round 868 (Div. 2) F. Random Walk(树上期望)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131507242",
+    "author": "小衣同学",
+    "date": "2023-07-03",
+    "oj": "Codeforces",
+    "tags": [
+      "数学"
+    ],
+    "url": "https://codeforces.com/contest/1823/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d7320e0aa094595f387cdc221e60c57536dffd4d1d91927c69d04f9f1ecc2c3c",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1823F__post.cpp",
+    "codeHash": "ac37bc31efcb9fcbb4eebea9a77f89ce80e2105516e58f9c30093676c8fe0da7"
+  },
+  "CSDN-131346478": {
+    "title": "牛客练习赛108 E.琉焰(非树边性质/线段树分治+可撤销并查集 or LCT)",
+    "source": "https://blog.csdn.net/Code92007/article/details/131346478",
+    "author": "小衣同学",
+    "date": "2023-06-23",
+    "oj": "牛客",
+    "tags": [
+      "数据结构"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a92b99b1f078755117ddf7ff93fec808957053429c5d9e03d8e85d4cb72d8d75",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/CSDN-131346478__post.cpp",
+    "codeHash": "fcc78df1ceeb4be00e118abf97eed06aa1b91bcf1c4b13b833252ae3fd470c5c"
+  },
+  "CF1827B1": {
+    "title": "Codeforces Round 873 (Div. 1) B1.Range Sorting (Easy Version)(单调栈)",
+    "source": "https://blog.csdn.net/Code92007/article/details/130676275",
+    "author": "小衣同学",
+    "date": "2023-05-15",
+    "oj": "Codeforces",
+    "tags": [
+      "数据结构"
+    ],
+    "url": "https://codeforces.com/contest/1827/problem/B1",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "57ab21aac9600ea40be4356b7e0f825e92cda4c8a526053f9604149715d3c9b8",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1827B1__post.cpp",
+    "codeHash": "89def482dd7e67eac7138f96adbb4894acd4548fe04b74f2434c9ceedcac9df6"
   }
 }
