@@ -15,6 +15,7 @@ description: 按用户确认的简洁竞赛风格编写或重构 CSP、ACM 的 C
 
 - 使用 `#include<bits/stdc++.h>` 和 `using namespace std;`。默认 C++17。
 - 使用 `scanf/printf`、`puts` 等 C 标准输入输出；不使用 `cin/cout`、`ios::sync_with_stdio(false)` 或 `cin.tie`。不无故引入快读类。
+- 题目保证给出的普通输入直接用 `scanf` 读入。单独读一个 `n` 时写 `scanf("%d",&n);`，包括交互题每组开头的规模，不额外检查 `scanf` 的返回值或 `n==-1`。只有题面要求读到 EOF、哨兵值结束或处理交互器错误回复时，才在对应的读入处做必要判断。
 - 确有需要时使用 `typedef long long ll;`、`typedef long double ld;`、`typedef pair<int,int> P;` 等；常用的长类型用简短别名，不添加未使用的别名。
 - `printf` 输出 `double` 按用户偏好使用 `%lf` 并保留题目要求的小数位；`long double` 使用 `%Lf`。`printf` 中 `%f` 与 `%lf` 等价，这一点不能误推到 `scanf`，读 `float/double` 的格式不同。
 - 对题目保证非负、固定小数位的输入，优先用 `scanf("%d.%d",&a,&b)` 拆成整数，按已知位数计算。不引入 `scaled`、`fixedPoint` 等通用解析封装。若输入不满足这些前提，采用符合实际格式的读法。

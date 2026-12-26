@@ -5,6 +5,15 @@
   "https://blog.csdn.net/Code92007/article/details/100750434": [
     "NC-PRACTICE50-F"
   ],
+  "https://blog.csdn.net/Code92007/article/details/101350037": [
+    "KHARKIV2014-WINTER1-G"
+  ],
+  "https://blog.csdn.net/Code92007/article/details/101356425": [
+    "KHARKIV2014-WINTER1-K"
+  ],
+  "https://blog.csdn.net/Code92007/article/details/101373467": [
+    "KHARKIV2014-WINTER1-D"
+  ],
   "https://blog.csdn.net/Code92007/article/details/102022390": [
     "CCF201909-5"
   ],
@@ -27,10 +36,10 @@
     "NC-GIRL2017-PRE-E"
   ],
   "https://blog.csdn.net/Code92007/article/details/103412924": [
-    "HNCPC14-H"
+    "NC1108H"
   ],
   "https://blog.csdn.net/Code92007/article/details/104227678": [
-    "NC-CHALLENGE36-C"
+    "NC3782C"
   ],
   "https://blog.csdn.net/Code92007/article/details/104229117": [
     "CF163A"
@@ -38,26 +47,39 @@
   "https://blog.csdn.net/Code92007/article/details/104233527": [
     "CCPC-WANNAFLY2020-WINTER6-D"
   ],
+  "https://blog.csdn.net/Code92007/article/details/104296630": [
+    "CF1216E1",
+    "CF1216E2"
+  ],
   "https://blog.csdn.net/Code92007/article/details/104356587": [
-    "CAMPUS-HRBUST7-SENIOR-H"
+    "NC14506"
   ],
   "https://blog.csdn.net/Code92007/article/details/105462195": [
     "NC5026C"
   ],
+  "https://blog.csdn.net/Code92007/article/details/105958708": [
+    "NC53683"
+  ],
   "https://blog.csdn.net/Code92007/article/details/106506953": [
     "YOUZU2020-E"
+  ],
+  "https://blog.csdn.net/Code92007/article/details/106690998": [
+    "ICPC-NANCHANG2019-J"
   ],
   "https://blog.csdn.net/Code92007/article/details/106697820": [
     "ICPC-NANCHANG2019-M"
   ],
+  "https://blog.csdn.net/Code92007/article/details/106935888": [
+    "CCPC-WANNAFLY2018-WINTER3-I"
+  ],
   "https://blog.csdn.net/Code92007/article/details/106977807": [
-    "COMET-11-D"
+    "COMET67D"
   ],
   "https://blog.csdn.net/Code92007/article/details/107043155": [
-    "NC-2018-NATIONALDAY6-A"
+    "NC206A"
   ],
   "https://blog.csdn.net/Code92007/article/details/107066899": [
-    "NC-PRACTICE60-D"
+    "NC4853D"
   ],
   "https://blog.csdn.net/Code92007/article/details/107190859": [
     "ICPC-NANCHANG2019-K"
@@ -66,13 +88,16 @@
     "ICPC-NANCHANG2019-A"
   ],
   "https://blog.csdn.net/Code92007/article/details/107284754": [
-    "CAMPUS-NWU2019-D"
+    "NC892D"
   ],
   "https://blog.csdn.net/Code92007/article/details/107287867": [
-    "CAMPUS-CCZU2018-WINTER-F"
+    "NC15098"
   ],
   "https://blog.csdn.net/Code92007/article/details/107717201": [
     "NC-2020-MULTI6-J"
+  ],
+  "https://blog.csdn.net/Code92007/article/details/107721845": [
+    "NC3782D"
   ],
   "https://blog.csdn.net/Code92007/article/details/107849562": [
     "NC-2020-MULTI7-I"
@@ -278,9 +303,6 @@
   "https://blog.csdn.net/Code92007/article/details/139231882": [
     "LNSYOJ235"
   ],
-  "https://blog.csdn.net/Code92007/article/details/139897554": [
-    "PETROZAVODSK2018-WINTER6-K"
-  ],
   "https://blog.csdn.net/Code92007/article/details/139924327": [
     "NC-CHALLENGE75-D"
   ],
@@ -342,6 +364,12 @@
   "https://blog.csdn.net/Code92007/article/details/82945696": [
     "ICPC-QINGDAO2016-C"
   ],
+  "https://blog.csdn.net/Code92007/article/details/82952874": [
+    "NC206H"
+  ],
+  "https://blog.csdn.net/Code92007/article/details/82953287": [
+    "NC206B"
+  ],
   "https://blog.csdn.net/Code92007/article/details/83042439": [
     "NC-WANNAFLY26-B"
   ],
@@ -364,7 +392,7 @@
     "ICPC-QINGDAO2018-E"
   ],
   "https://blog.csdn.net/Code92007/article/details/84443319": [
-    "NC-XIAOBAI9-A"
+    "NC275A"
   ],
   "https://blog.csdn.net/Code92007/article/details/84504343": [
     "CAMPUS-GXU-DONGXIN1-F"
@@ -384,6 +412,9 @@
   "https://blog.csdn.net/Code92007/article/details/84923100": [
     "CAMPUS-HRBUST-SOFTWARE8-SENIOR-F"
   ],
+  "https://blog.csdn.net/Code92007/article/details/86650508": [
+    "ZHIXIN21E"
+  ],
   "https://blog.csdn.net/Code92007/article/details/86808156": [
     "ICPC-NANJING2018-J"
   ],
@@ -397,31 +428,31 @@
     "ICPC-NANJING2018-ONLINE-J"
   ],
   "https://blog.csdn.net/Code92007/article/details/88083144": [
-    "NC-PRACTICE41-F"
+    "NC373F"
   ],
   "https://blog.csdn.net/Code92007/article/details/88382198": [
-    "NC-XIAOBAI12-F"
+    "NC392F"
   ],
   "https://blog.csdn.net/Code92007/article/details/88409936": [
-    "NC-XIAOBAI12-D"
+    "NC392D"
   ],
   "https://blog.csdn.net/Code92007/article/details/88410661": [
-    "NC-XIAOBAI12-C"
+    "NC392C"
   ],
   "https://blog.csdn.net/Code92007/article/details/88412638": [
-    "NC-XIAOBAI12-H"
+    "NC392H"
   ],
   "https://blog.csdn.net/Code92007/article/details/88753062": [
     "EOJ-201903-C"
   ],
   "https://blog.csdn.net/Code92007/article/details/88873811": [
-    "NC-XIAOBAI12-J"
+    "NC392J"
   ],
   "https://blog.csdn.net/Code92007/article/details/88879110": [
     "ICPC-NANJING2018-ONLINE-I"
   ],
   "https://blog.csdn.net/Code92007/article/details/89036674": [
-    "NC-XIAOBAI12-I"
+    "NC392I"
   ],
   "https://blog.csdn.net/Code92007/article/details/89066475": [
     "ICPC-XUZHOU2018-ONLINE-H"
@@ -437,6 +468,12 @@
   ],
   "https://blog.csdn.net/Code92007/article/details/89323548": [
     "ICPC-JIAOZUO2018-ONLINE-B"
+  ],
+  "https://blog.csdn.net/Code92007/article/details/89791259": [
+    "NC201J"
+  ],
+  "https://blog.csdn.net/Code92007/article/details/90263057": [
+    "NC-2018-MULTI1-J"
   ],
   "https://blog.csdn.net/Code92007/article/details/90523637": [
     "EOJ-201905-D"
@@ -457,19 +494,19 @@
     "SHANGHAI-METROPOLITAN2018-J"
   ],
   "https://blog.csdn.net/Code92007/article/details/91344858": [
-    "NC-PRACTICE41-B"
+    "NC373B"
   ],
   "https://blog.csdn.net/Code92007/article/details/91346476": [
-    "NC-PRACTICE41-E"
+    "NC373E"
   ],
   "https://blog.csdn.net/Code92007/article/details/91346856": [
-    "NC-PRACTICE41-D"
+    "NC373D"
   ],
   "https://blog.csdn.net/Code92007/article/details/91349098": [
     "LC4"
   ],
   "https://blog.csdn.net/Code92007/article/details/91490587": [
-    "NC-OI5-SENIOR-B"
+    "NC226B"
   ],
   "https://blog.csdn.net/Code92007/article/details/93989671": [
     "NC-PRACTICE48-B"
@@ -484,13 +521,13 @@
     "NC-PRACTICE49-B"
   ],
   "https://blog.csdn.net/Code92007/article/details/95795409": [
-    "NC-XIAOBAI16-I"
+    "NC949I"
   ],
   "https://blog.csdn.net/Code92007/article/details/95942770": [
-    "CAMPUS-JISHOU2019-A"
+    "NC992A"
   ],
   "https://blog.csdn.net/Code92007/article/details/96476938": [
-    "NC-XIAOBAI16-J"
+    "NC949J"
   ],
   "https://blog.csdn.net/Code92007/article/details/98205680": [
     "NC885F"
