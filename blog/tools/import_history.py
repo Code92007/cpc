@@ -195,7 +195,7 @@ def import_history(paths, dry_run=False):
             doc = (body.rstrip() + '\n\n---\n\n' + credit + '\n').encode('utf-8')
             article.update(format='richtext', imported='richtext', mdHash=sha256(doc).hexdigest(),
                            summary='原文存档')
-            code = program(body)
+            code = None if row.get("multi") else program(body)
             if code:
                 suffix, text = code
                 rel = Path(folder) / 'solutions' / (key + '__post.' + suffix)
@@ -244,4 +244,3 @@ if __name__ == '__main__':
     parser.add_argument('--dry-run', action='store_true')
     args = parser.parse_args()
     import_history(args.records, args.dry_run)
-

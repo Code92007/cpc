@@ -7,7 +7,8 @@
       "支配树",
       "图论"
     ],
-    "summary": "在最短路 DAG 上给城市染色，找到所有最短路都必须经过的第一个城市。"
+    "summary": "在最短路 DAG 上给城市染色，找到所有最短路都必须经过的第一个城市。",
+    "source": "https://zhuanlan.zhihu.com/p/2119487552407315229"
   },
   "CF1775E": {
     "title": "The Human Equation",
@@ -16,7 +17,8 @@
       "前缀和",
       "贪心"
     ],
-    "summary": "把交替加减变成前缀和上的操作。只要盯住最大值和最小值，就能写出答案。"
+    "summary": "把交替加减变成前缀和上的操作。只要盯住最大值和最小值，就能写出答案。",
+    "source": "https://zhuanlan.zhihu.com/p/2119205697254642951"
   },
   "CF1732C": {
     "title": "Sheikh · Easy & Hard",
@@ -220,5 +222,3535 @@
     "summary": "原文存档",
     "file": "hdu/solutions/HDU6440__post.cpp",
     "codeHash": "24b7774f78f2a825c1ff5b333e251d0127d94d9b7217ae4743ea7b4d5090dfad"
+  },
+  "ARC173C": {
+    "title": "AtCoder Regular Contest 173 C. Not Median（思维题 非中位数 优雅暴力）",
+    "source": "https://zhuanlan.zhihu.com/p/2120377806668424668",
+    "author": "孤注一智",
+    "date": "2026-12-27",
+    "oj": "AtCoder",
+    "tags": [
+      "思维题",
+      "非中位数",
+      "优雅暴力"
+    ],
+    "url": "https://atcoder.jp/contests/arc173/tasks/arc173_c",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a55436546e061912a04cde651196d05959f5ee710655dd54870a331075ebb0f9",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC173C__post.cpp",
+    "codeHash": "a3bd65299fe70b4f8895e1e5130fc3b7b6a8763a1b948c6494e7959cf932ee07"
+  },
+  "CF2300F": {
+    "title": "Codeforces Round 1144 (Div. 2) F. Dead Explosion Permutation（思维题 排列 单调队列）",
+    "source": "https://zhuanlan.zhihu.com/p/2120325698128703627",
+    "author": "孤注一智",
+    "date": "2026-12-27",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "排列",
+      "单调队列"
+    ],
+    "url": "https://codeforces.com/contest/2300/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e2efb5d95b14cb9f3b7b73603ad8ab85c415616cdd63830db8172604e7b6fc19",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2300F__post.cpp",
+    "codeHash": "b3ff49d9bbdc85b32bc19cb0c7e4be2b617f8584a57d54007848342aeb544007"
+  },
+  "CF2300E": {
+    "title": "Codeforces Round 1144 (Div. 2) E. Pochita the Rock!（思维题 交互 双指针）",
+    "source": "https://zhuanlan.zhihu.com/p/2120321235171254387",
+    "author": "孤注一智",
+    "date": "2026-12-27",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "交互",
+      "双指针"
+    ],
+    "url": "https://codeforces.com/contest/2300/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "792144124402b7c6067abb24adf4db058229739c15def167815d90961791a6b4",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2300E__post.cpp",
+    "codeHash": "ca115316510153ea367f8b6709d7ff7b6a572c98e5690f773114bff52da21be2"
+  },
+  "CF2300D": {
+    "title": "Codeforces Round 1144 (Div. 2) D. As for Me, I Like Myself Very Much（思维题 计数）",
+    "source": "https://zhuanlan.zhihu.com/p/2120320639370262404",
+    "author": "孤注一智",
+    "date": "2026-12-27",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "计数"
+    ],
+    "url": "https://codeforces.com/contest/2300/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "705cd5c531269e3dee2e3d81ae6b885a8d1924539857af614a3b548f070f59be",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2300D__post.cpp",
+    "codeHash": "208244cefe0fce35ea369f6e53c87ce75025345fc72cc331510d18b292c70095"
+  },
+  "ABC490G": {
+    "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490) G. Line of 8 Colors（全排列枚举 栈合并中位数）",
+    "source": "https://zhuanlan.zhihu.com/p/2120319633320429190",
+    "author": "孤注一智",
+    "date": "2026-12-27",
+    "oj": "AtCoder",
+    "tags": [
+      "全排列枚举",
+      "栈合并中位数"
+    ],
+    "url": "https://atcoder.jp/contests/abc490/tasks/abc490_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5806e9885347c819a28432b1a5c9015d2d8441efe0a2559200c59e3aca6b1635",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC490G__post.cpp",
+    "codeHash": "383a341aa950f08827addb4e879a486621a86ce0390b4ae78f5a0be93417b4a2"
+  },
+  "ABC490F": {
+    "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490) F. Circular Lights（环/置换群 dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2120318919177136111",
+    "author": "孤注一智",
+    "date": "2026-12-27",
+    "oj": "AtCoder",
+    "tags": [
+      "环",
+      "置换群",
+      "dp"
+    ],
+    "url": "https://atcoder.jp/contests/abc490/tasks/abc490_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2958378baa588144993cbfcad7ec769e9c22596054688b4a027f4b45611856a6",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC490F__post.cpp",
+    "codeHash": "b28f63eb4c13748b1c063f4175d65cbaaf9cabde8a62a0c8744743e9c91dae1b"
+  },
+  "CF1903F": {
+    "title": "Codeforces Round 912 (Div. 2) F. Babysitting（二分+2-sat）",
+    "source": "https://zhuanlan.zhihu.com/p/2120305546737751618",
+    "author": "孤注一智",
+    "date": "2026-12-27",
+    "oj": "Codeforces",
+    "tags": [
+      "二分",
+      "2-sat"
+    ],
+    "url": "https://codeforces.com/contest/1903/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0f9694c2f1133d9f8aafbf09e3469a0566d851d6a0ad783480fc4ba71cbf7f25",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1903F__post.cpp",
+    "codeHash": "370a01a51e3c9d981381e9db9e8fa56759ea735c0278831d95047afe8335426c"
+  },
+  "CF1720E": {
+    "title": "Codeforces Round 815 (Div. 2) E. Misha and Paintings（思维题 构造）",
+    "source": "https://zhuanlan.zhihu.com/p/2120025138955605306",
+    "author": "孤注一智",
+    "date": "2026-12-26",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "构造"
+    ],
+    "url": "https://codeforces.com/contest/1720/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "00cb274a140eec09ec22c2ebba6e92b94a02ce6a4950aa4e6709d2ea2e03565b",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1720E__post.cpp",
+    "codeHash": "41a71ce94f455aea11ad54898eff9025afd4bcb3f3c6730a7064de82e7c6e742"
+  },
+  "ARC217B": {
+    "title": "AtCoder Regular Contest 217 B. Not High Element（计数 思维好题）",
+    "source": "https://zhuanlan.zhihu.com/p/2119463707176654410",
+    "author": "孤注一智",
+    "date": "2026-12-26",
+    "oj": "AtCoder",
+    "tags": [
+      "计数",
+      "思维好题"
+    ],
+    "url": "https://atcoder.jp/contests/arc217/tasks/arc217_b",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "66128e0a99f171aa72bff3e49f95f44019171f9e28c4cf31a686934fadff7a7f",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC217B__post.cpp",
+    "codeHash": "44bf9dccb26bdca2feae5c095297affdc87a069b5230346c660d1c422d5f2e98"
+  },
+  "CF2223C": {
+    "title": "Codeforces Round 1097 (Div. 1, Based on Zhili Cup 2026) C. Zhily and Signpost（思维题 等差数列 倍增 中国剩余定理思想）",
+    "source": "https://zhuanlan.zhihu.com/p/2119462860665401995",
+    "author": "孤注一智",
+    "date": "2026-12-26",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "等差数列",
+      "倍增",
+      "中国剩余定理思想"
+    ],
+    "url": "https://codeforces.com/contest/2223/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c7f0e0446cfaf5b0f6cb75560d88da53a26373b522045ee7b65bd7f2e6fc27ec",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2223C__post.cpp",
+    "codeHash": "d46f5c87176268bc8194306d1ad59d04edcbbdb08ec938ecaf8d6be406f44177"
+  },
+  "ABC342F": {
+    "title": "HUAWEI Programming Contest 2024（AtCoder Beginner Contest 342）F. Black Jack（概率dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2119403057289105877",
+    "author": "孤注一智",
+    "date": "2026-12-26",
+    "oj": "AtCoder",
+    "tags": [
+      "概率dp"
+    ],
+    "url": "https://atcoder.jp/contests/abc342/tasks/abc342_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "980ce639c9414a2c148c22b5b7fa376b064bea5b85d74b9d8a32710823280844",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC342F__post.cpp",
+    "codeHash": "db4410f6584721c033a95c77327596ab074b82ef6b3e71da2d87ba0b0e541721"
+  },
+  "CF106826M": {
+    "title": "2026-2027 ICPC NERC (NEERC), North-Western Russia Regional Contest M. Museum（最小生成树+分治）",
+    "source": "https://zhuanlan.zhihu.com/p/2119488860254224935",
+    "author": "孤注一智",
+    "date": "2026-12-24",
+    "oj": "Codeforces",
+    "tags": [
+      "最小生成树",
+      "分治"
+    ],
+    "url": "https://codeforces.com/gym/106826/problem/M",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2e93c6622df07b11af28331256d6916f66ce1e3e6f2dd8469247baef83aa1468",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF106826M__post.cpp",
+    "codeHash": "d0f9272ae09467f28da5572ab9a643094d6f68f07f88655efbcaf71fb88a8261"
+  },
+  "AGC057B": {
+    "title": "AtCoder Grand Contest 057 B. 2A + x（思维好题）",
+    "source": "https://zhuanlan.zhihu.com/p/2118821252341277418",
+    "author": "孤注一智",
+    "date": "2026-12-23",
+    "oj": "AtCoder",
+    "tags": [
+      "思维好题"
+    ],
+    "url": "https://atcoder.jp/contests/agc057/tasks/agc057_b",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "88f72920df7e9a2f3c713bf03cd934a13b675b9330084bea95a53d5d08b040ec",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/AGC057B__post.cpp",
+    "codeHash": "1111507ed62a58261f1df19368d7c21850310635984b5cc24136de929d2e3029"
+  },
+  "ABC239EX": {
+    "title": "Denso Create Programming Contest 2022(AtCoder Beginner Contest 239) Ex. Dice Product 2（期望 DP + 整除分块）",
+    "source": "https://zhuanlan.zhihu.com/p/2118819400006497081",
+    "author": "孤注一智",
+    "date": "2026-12-23",
+    "oj": "AtCoder",
+    "tags": [
+      "期望",
+      "DP",
+      "整除分块"
+    ],
+    "url": "https://atcoder.jp/contests/abc239/tasks/abc239_h",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "bbcba2b231e1d7dd3789b8a690c9267f93fd6cef22aa425035b92b2c4a77d2fb",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC239EX__post.cpp",
+    "codeHash": "706c82559e88e04b96374814cf97ed729f548883b34990eec0ffbf3117ee3e71"
+  },
+  "ARC128D": {
+    "title": "Daiwa Securities Co. Ltd. Programming Contest 2021 (AtCoder Regular Contest 128) D. Neq Neq（线性dp 计数）",
+    "source": "https://zhuanlan.zhihu.com/p/2118814864785392506",
+    "author": "孤注一智",
+    "date": "2026-12-23",
+    "oj": "AtCoder",
+    "tags": [
+      "线性dp",
+      "计数"
+    ],
+    "url": "https://atcoder.jp/contests/arc128/tasks/arc128_d",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "971cc47954db51af200777082b8338ce4004860afe22c43908614915c54f16fb",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC128D__post.cpp",
+    "codeHash": "c6c02ab834d1bdb4adb1644476957ee0339eddcecb9cdcd2776d4f6e5f510cd9"
+  },
+  "ABC313G": {
+    "title": "AtCoder Beginner Contest 313 G. Redistribution of Piles（类欧 推式子）",
+    "source": "https://zhuanlan.zhihu.com/p/2118415470835525155",
+    "author": "孤注一智",
+    "date": "2026-12-21",
+    "oj": "AtCoder",
+    "tags": [
+      "类欧",
+      "推式子"
+    ],
+    "url": "https://atcoder.jp/contests/abc313/tasks/abc313_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "41d959ebb471c248b8bccc6072f6227f9744cd4d21d50df307d7aa7641b29598",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC313G__post.cpp",
+    "codeHash": "094b83265ac50447d4a8ad53529ead1ee9c8e6e199883033664b776253db5c53"
+  },
+  "ARC201C": {
+    "title": "AtCoder Regular Contest 201 C. Prefix Covering（字典树dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2118414618888623055",
+    "author": "孤注一智",
+    "date": "2026-12-21",
+    "oj": "AtCoder",
+    "tags": [
+      "字典树dp"
+    ],
+    "url": "https://atcoder.jp/contests/arc201/tasks/arc201_c",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c797de81fa021e67cd80c4c1ff4f0b5dd83c3522df2879c76a2133b5326b5c06",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC201C__post.cpp",
+    "codeHash": "f3d1aaacba80d438bb8de0a9a2db8d6cf2f29d781aaceff92fff8834fe7dd084"
+  },
+  "AGC067A": {
+    "title": "AtCoder Grand Contest 067 A. Big Clique Everywhere（思维题 补图二分图判定）",
+    "source": "https://zhuanlan.zhihu.com/p/2118411500159291623",
+    "author": "孤注一智",
+    "date": "2026-12-21",
+    "oj": "AtCoder",
+    "tags": [
+      "思维题",
+      "补图二分图判定"
+    ],
+    "url": "https://atcoder.jp/contests/agc067/tasks/agc067_a",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "4d856d95c5b411727abd84b3cad2d9639ec628da4bdf9884b50f77f2176da67a",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/AGC067A__post.cpp",
+    "codeHash": "b671cb01b8cdc926ba50d0463b8f87067d42a1eb6d8db1bb7fd3f65bcecb99d4"
+  },
+  "CF2297F": {
+    "title": "Codeforces Round 1141 (Div. 2) F. Left Right, Right Left…（思维题 扫描线思想 单调性 双指针）",
+    "source": "https://zhuanlan.zhihu.com/p/2116559750653556392",
+    "author": "孤注一智",
+    "date": "2026-12-16",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "扫描线思想",
+      "单调性",
+      "双指针"
+    ],
+    "url": "https://codeforces.com/contest/2297/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c43e6e264446accc4c0888ff7a27aa72edddbd05790a7f9320033be99c568197",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2297F__post.cpp",
+    "codeHash": "b8ad2663bc7fe0bb4aca77c8375636fb4e0da826eaaed8ae9843c29712a13642"
+  },
+  "CF2293F": {
+    "title": "Educational Codeforces Round 197 (Rated for Div. 2) F. Minus 1 and Minus 2（hall定理 线段树子段和合并）",
+    "source": "https://zhuanlan.zhihu.com/p/2115999934512108708",
+    "author": "孤注一智",
+    "date": "2026-12-15",
+    "oj": "Codeforces",
+    "tags": [
+      "hall定理",
+      "线段树子段和合并"
+    ],
+    "url": "https://codeforces.com/contest/2293/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9d5fafe2fad4e020691f2f311359e395e3d5120061fb58efe2dc4938ac8e1b81",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2293F__post.cpp",
+    "codeHash": "0d8030b99538ad59244d55053e9bdd904312aba8b1e42093ac2a3044d8d79dab"
+  },
+  "CF2293E": {
+    "title": "Educational Codeforces Round 197 (Rated for Div. 2) E. Subsegment Inversion（异或差分 MeetInMiddle随机异或哈希）",
+    "source": "https://zhuanlan.zhihu.com/p/2115959186014197059",
+    "author": "孤注一智",
+    "date": "2026-12-15",
+    "oj": "Codeforces",
+    "tags": [
+      "异或差分"
+    ],
+    "url": "https://codeforces.com/contest/2293/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1c2916ee8047f97ed31e2413c20458b6cdd6d9b3dbbdfca6f3eb454c4938fa23",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2293E__post.cpp",
+    "codeHash": "728ae215550dd327a69986c41ca9c151f00b4fc908783306fec3f4b2cc73dec4"
+  },
+  "QOJ6789": {
+    "title": "The 2017 ACM-ICPC China Zhejiang Provincial Programming Contest G. Yet Another Game of Stones（思维 博弈）",
+    "source": "https://zhuanlan.zhihu.com/p/2115679535429702210",
+    "author": "孤注一智",
+    "date": "2026-12-14",
+    "oj": "QOJ",
+    "tags": [
+      "思维",
+      "博弈"
+    ],
+    "url": "https://qoj.ac/contest/1301/problem/6789",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "03cf0215bc5b5d2ca90c9499835a6d489724494b81080756311ee3ffb9665543",
+    "summary": "原文存档",
+    "file": "qoj/solutions/QOJ6789__post.cpp",
+    "codeHash": "59afba7b07e2a61ce4736424b05a205a27901de1655578e49d9ac5072f25a779"
+  },
+  "NC144502J": {
+    "title": "【小茵杯】Concerine Cup 1 J. Fire in the String (Hard Version)（dp好题 单调性）",
+    "source": "https://zhuanlan.zhihu.com/p/2115651277703193721",
+    "author": "孤注一智",
+    "date": "2026-12-14",
+    "oj": "牛客",
+    "tags": [
+      "dp好题",
+      "单调性"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/144502/J",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "14d0d145732c12425ad1bd24c82ef979c85dd879243163606f7910fa3f0e9191",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC144502J__post.cpp",
+    "codeHash": "3e1335bf588dab0df8e49deff060d65cc29bf697eae00bf9911e136c83ced1b2"
+  },
+  "CAMPUS-XIAOYIN2026-M": {
+    "title": "【小茵杯】Concerine Cup 1 M. Ivy Ranking（临时删点 多区间dfs序合并 主席树）",
+    "source": "https://zhuanlan.zhihu.com/p/2115641948291847040",
+    "author": "孤注一智",
+    "date": "2026-12-14",
+    "oj": "XCPC",
+    "tags": [
+      "临时删点",
+      "多区间dfs序合并",
+      "主席树"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/144502/M",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5b78f5a956f2e8d930f49a458f3f7bb1bb82ceda2f358ca32575ea368cec43c8",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CAMPUS-XIAOYIN2026-M__post.cpp",
+    "codeHash": "ea17d029cb80ba7b66e5347734e132f4dc2290203446206708cc7aab92efe50e"
+  },
+  "NC145205K": {
+    "title": "2026年大连海事大学程序设计竞赛(同步赛) K. @幽幽子 /今天吃什么（推式子 自然数幂和 拉格朗日插值）",
+    "source": "https://zhuanlan.zhihu.com/p/2115602971232883883",
+    "author": "孤注一智",
+    "date": "2026-12-14",
+    "oj": "牛客",
+    "tags": [
+      "推式子",
+      "自然数幂和",
+      "拉格朗日插值"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/145205/K",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "60d3d4e83a16fdea17b7e969d68dd9a3fd0f49752e4c2598a9a3158c06024b03",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC145205K__post.cpp",
+    "codeHash": "88885e6104c8b253c61ccc48098c0bf524965b741420e3032ab38f93fd210f57"
+  },
+  "NC145205A": {
+    "title": "2026年大连海事大学程序设计竞赛(同步赛) A. acm战士（通信）",
+    "source": "https://zhuanlan.zhihu.com/p/2115594076015833977",
+    "author": "孤注一智",
+    "date": "2026-12-14",
+    "oj": "牛客",
+    "tags": [
+      "通信"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/145205/A",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7c54a11d71418d540c704fc90035ccaceb24c6319a8706d14dc0bdc9f786556a",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC145205A__post.cpp",
+    "codeHash": "1d5ba5203f443dfedc817ccae621c4d008186540f09329026ad905caaeb76e25"
+  },
+  "ARC116C": {
+    "title": "AtCoder Regular Contest 116 C. Multiple Sequences（计数 补线性做法）",
+    "source": "https://zhuanlan.zhihu.com/p/2115591640249263251",
+    "author": "孤注一智",
+    "date": "2026-12-13",
+    "oj": "AtCoder",
+    "tags": [
+      "计数",
+      "补线性做法"
+    ],
+    "url": "https://atcoder.jp/contests/arc116/tasks/arc116_c",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ace966f8a7854dd4b5de94153ebc3b59823dcfe6392c16c8c954bff49a9f167a",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC116C__post.cpp",
+    "codeHash": "983d5fb72525b886bcf57cdf261dd0564941b5766e151b85026496150aa862bc"
+  },
+  "NC144502L": {
+    "title": "【小茵杯】Concerine Cup 1 L. Happy XCPC Life of 7_divided_by_3（构造）",
+    "source": "https://zhuanlan.zhihu.com/p/2115589545769039472",
+    "author": "孤注一智",
+    "date": "2026-12-13",
+    "oj": "牛客",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/144502/L",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2a30095179ab072827dc9f75aa2dd6613f7464d3a43322c4b2939c0d7009a712",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC144502L__post.cpp",
+    "codeHash": "9cd803d8bf2f3326b4cbd30f4507f96d1ab00dbeab543663446712b21861f2ae"
+  },
+  "CF2295G": {
+    "title": "Codeforces Round 1140 (Div. 3) G. Shortest Statement Ever（欧拉函数 反演入门）",
+    "source": "https://zhuanlan.zhihu.com/p/2115242643995345542",
+    "author": "孤注一智",
+    "date": "2026-12-13",
+    "oj": "Codeforces",
+    "tags": [
+      "欧拉函数",
+      "反演入门"
+    ],
+    "url": "https://codeforces.com/contest/2295/problem/G",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "eee59b6310a1300f33fadbb1af106a84ae73ef855b5cbbbe50740578211b7630",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2295G__post.cpp",
+    "codeHash": "1078dc646ed6e8a44cae52a068e22b2c8d8c62d84fc471d5633a12853b324565"
+  },
+  "ABC488G": {
+    "title": "AtCoder Beginner Contest 488 G. Simple Math ?（类欧）",
+    "source": "https://zhuanlan.zhihu.com/p/2115224445270938598",
+    "author": "孤注一智",
+    "date": "2026-12-12",
+    "oj": "AtCoder",
+    "tags": [
+      "类欧"
+    ],
+    "url": "https://atcoder.jp/contests/abc488/tasks/abc488_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "dedea9398e6d4cf12f9a7782ce8e472d9ae106b8b35bc18be3e00ca70479a504",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC488G__post.cpp",
+    "codeHash": "6fb4d4772f4be0ff48e43522495b29f61902abe3198cec2195a43b801d61c0ef"
+  },
+  "ABC488F": {
+    "title": "AtCoder Beginner Contest 488 F. Visible Numbers（期望经典trick）",
+    "source": "https://zhuanlan.zhihu.com/p/2115223651901620581",
+    "author": "孤注一智",
+    "date": "2026-12-12",
+    "oj": "AtCoder",
+    "tags": [
+      "期望经典trick"
+    ],
+    "url": "https://atcoder.jp/contests/abc488/tasks/abc488_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "49a1c54bb5c72f52ffaa588b4397806a811d25dc5539558b34ee31a10d149130",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC488F__post.cpp",
+    "codeHash": "795026a80d39f251185794ee71e7a0c41cfc16fd35f7727e95ad4395982decd9"
+  },
+  "CCPC-GAOZHI2026-H": {
+    "title": "第十二届中国大学生程序设计竞赛（高职专场）H. 留白描秋粟（模拟）",
+    "source": "https://zhuanlan.zhihu.com/p/2111622674841718983",
+    "author": "孤注一智",
+    "date": "2026-12-03",
+    "oj": "XCPC",
+    "tags": [
+      "模拟"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f7d51427e003ecce8943c23b78c7b0616573f6ad2f8d34855df0b2c9fec5390c",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CCPC-GAOZHI2026-H__post.cpp",
+    "codeHash": "d8ef7cda179a2f747080ccaf8911b5f28d141a71758bee0cddaaed7340cbd8ca"
+  },
+  "CCPC-GAOZHI2026-K": {
+    "title": "第十二届中国大学生程序设计竞赛（高职专场）K. 馆长回来之前（二维差分+随机异或哈希）",
+    "source": "https://zhuanlan.zhihu.com/p/2111579445781964634",
+    "author": "孤注一智",
+    "date": "2026-12-02",
+    "oj": "XCPC",
+    "tags": [
+      "二维差分",
+      "随机异或哈希"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b2deeb3ff3c18b69441b45acb7da6f690f44df1c6e86e54aed5821db576b9975",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CCPC-GAOZHI2026-K__post.cpp",
+    "codeHash": "4cb047da8d29592f51dc797762c9eba0cd20e940972247c34b84c6a1af87ddb8"
+  },
+  "CF2288E": {
+    "title": "Codeforces Round 1137 (Div. 2) E. Cirno and the Math Problem（莫比乌斯反演 01bitset优化dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2107978977126113620",
+    "author": "孤注一智",
+    "date": "2026-11-23",
+    "oj": "Codeforces",
+    "tags": [
+      "莫比乌斯反演",
+      "01bitset优化dp"
+    ],
+    "url": "https://codeforces.com/contest/2288/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "447fc9854ecbdce7ce95af1da2cb3bcc8721909ac3691df3484e8129427c9c0f",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2288E__post.cpp",
+    "codeHash": "8cc74a3fdf1f12986bbe7b104bdaa0630454a569917b97e05a9364713539e8aa"
+  },
+  "ZHIHU-2107976902078100343": {
+    "title": "2026中北大学淘汰赛题解（A—L）",
+    "source": "https://zhuanlan.zhihu.com/p/2107976902078100343",
+    "author": "孤注一智",
+    "date": "2026-11-22",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "57a0606e6e58f77ca90a5d54beef96523ad854fc05f4f7b89e90371a030b2dbb",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "QOJ23665": {
+    "title": "Number Game",
+    "source": "https://zhuanlan.zhihu.com/p/2107961709612766652",
+    "author": "孤注一智",
+    "date": "2026-11-22",
+    "oj": "QOJ",
+    "tags": [
+      "贪心",
+      "构造"
+    ],
+    "url": "https://qoj.ac/problem/23665",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e9e0c1dfa8eb0c46f471ca76e1fa9ee4780ede0cf6ef094198e458340877b990",
+    "summary": "原文存档",
+    "file": "qoj/solutions/QOJ23665__post.cpp",
+    "codeHash": "869308444aff2f3e6313bfcd131a644fb1fdb6a2f3960f320392dfae4a8af882"
+  },
+  "NC144611G": {
+    "title": "2026中北大学淘汰赛 G. 签到题（二分 二叉树贪心）",
+    "source": "https://zhuanlan.zhihu.com/p/2107922323584050605",
+    "author": "孤注一智",
+    "date": "2026-11-22",
+    "oj": "牛客",
+    "tags": [
+      "二分",
+      "二叉树贪心"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/144611/G",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3151f704836848a9ee12cdccc50ded3218881eab6aef6df1e5f9c612df0a9407",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC144611G__post.cpp",
+    "codeHash": "a31e99a3ebe652610f1b7a1213d5215ac720ff0d7788fc67ae596f2d0707c694"
+  },
+  "U756316": {
+    "title": "U756316七阶方格染色（构造 暴搜剪枝）",
+    "source": "https://zhuanlan.zhihu.com/p/2107919788240528668",
+    "author": "孤注一智",
+    "date": "2026-11-22",
+    "oj": "洛谷",
+    "tags": [
+      "构造",
+      "暴搜剪枝"
+    ],
+    "url": "https://www.luogu.com.cn/problem/U756316",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "8008e605d9cb690a4dd09a4d26982d2e7558cbe6e83b0fba8774e428ce5309fa",
+    "summary": "原文存档",
+    "file": "luogu/solutions/U756316__post.cpp",
+    "codeHash": "11950b4c0e20e9a605f226ecd424dbef5d8cff36985ada0e443313edd22e0285"
+  },
+  "CF1765C": {
+    "title": "Card Guessing",
+    "source": "https://zhuanlan.zhihu.com/p/2107276082353271207",
+    "author": "孤注一智",
+    "date": "2026-11-22",
+    "oj": "Codeforces",
+    "tags": [
+      "期望",
+      "组合计数",
+      "DP"
+    ],
+    "url": "https://codeforces.com/contest/1765/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "dfd2f7e90a325c308bac004dbdb4b76b960f1b53e880e79de78487cd11554634",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1765C__post.cpp",
+    "codeHash": "66b1cc58c66fe56b6ba539c9b065243c8a0f51553925bef56ce2935165d89f52"
+  },
+  "CCPC-JINGZHOU2026-M": {
+    "title": "第十二届中国大学生程序设计竞赛 荆州站（CCPC 2026 Jingzhou Site）M. 数学能手（raney引理+容斥 待补题链接）",
+    "source": "https://zhuanlan.zhihu.com/p/2105400403676473218",
+    "author": "孤注一智",
+    "date": "2026-11-15",
+    "oj": "CCPC",
+    "tags": [
+      "raney引理",
+      "容斥",
+      "待补题链接"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0642ff45c32cb6680b9da46beaf5d1df49579ce855e3d43aa2a96ead0430638a",
+    "summary": "原文存档",
+    "file": "ccpc/solutions/CCPC-JINGZHOU2026-M__post.cpp",
+    "codeHash": "6907b537bcf5bc440a4d4ef27424e6dd2127e1b07a62ab16bddcc0d4a592b049"
+  },
+  "CF2272F": {
+    "title": "Codeforces Round 1130 (Div. 2) F. Tree Reduction Game（博弈 树形dp 自顶往下+自底往上）",
+    "source": "https://zhuanlan.zhihu.com/p/2104041065628152916",
+    "author": "孤注一智",
+    "date": "2026-11-12",
+    "oj": "Codeforces",
+    "tags": [
+      "博弈",
+      "树形dp",
+      "自顶往下",
+      "自底往上"
+    ],
+    "url": "https://codeforces.com/contest/2272/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a18666c8f42eb61b5dbeaffb5906af87a28e8babf221bd03a44ca5d3e8540adb",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2272F__post.cpp",
+    "codeHash": "38807db3ac1ad15b4139e397bd8ce83b27799ce5eb30c1095fd8f845b6b04bfa"
+  },
+  "ABC259G": {
+    "title": "AtCoder Beginner Contest 259 G. Grid Card Game（网络流 最小割）",
+    "source": "https://zhuanlan.zhihu.com/p/2104035553956073621",
+    "author": "孤注一智",
+    "date": "2026-11-12",
+    "oj": "AtCoder",
+    "tags": [
+      "网络流",
+      "最小割"
+    ],
+    "url": "https://atcoder.jp/contests/abc259/tasks/abc259_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "474e781fa7c8aec24d639b990b88c65ea9c194e1e40b5f536c98c40572980dfe",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC259G__post.cpp",
+    "codeHash": "047b7df7770d6b998b904aba628bd3113dff8d53b605fef7bf83af210aacd89b"
+  },
+  "U752318": {
+    "title": "洛谷U752318 青蛙跳（抽屉原理 构造 递归）",
+    "source": "https://zhuanlan.zhihu.com/p/2104007625201529007",
+    "author": "孤注一智",
+    "date": "2026-11-12",
+    "oj": "洛谷",
+    "tags": [
+      "抽屉原理",
+      "构造",
+      "递归"
+    ],
+    "url": "https://www.luogu.com.cn/problem/U752318",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c4635c3e621c19a3abbbaa0a39722b469d37c27f491b30ac7cd568bfdf06cc36",
+    "summary": "原文存档",
+    "file": "luogu/solutions/U752318__post.cpp",
+    "codeHash": "5d6bca4adb255e79129e73d8cb9acfa6a1154f8d362ca299c0cba5a5777cb08d"
+  },
+  "ABC400G": {
+    "title": "Patisserie ABC 3",
+    "source": "https://zhuanlan.zhihu.com/p/2103328616713024540",
+    "author": "孤注一智",
+    "date": "2026-11-10",
+    "oj": "AtCoder",
+    "tags": [
+      "组合计数"
+    ],
+    "url": "https://atcoder.jp/contests/abc400/tasks/abc400_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3de7f533eb405714eb4b4154275b127fb1b3515309923b799b8d7498743a63dc",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC400G__post.cpp",
+    "codeHash": "031bd8d458eefad2bb88b49dcbcd8c7641307635c6b95fbc073cd25c0dd7acd1"
+  },
+  "ABC400F": {
+    "title": "Happy Birthday! 3",
+    "source": "https://zhuanlan.zhihu.com/p/2103316264798119277",
+    "author": "孤注一智",
+    "date": "2026-11-10",
+    "oj": "AtCoder",
+    "tags": [
+      "区间 DP"
+    ],
+    "url": "https://atcoder.jp/contests/abc400/tasks/abc400_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "27d3c683e41a504003c6d2b4b1883ebb3b2dcba77cfd532a0edaee1d84343c0d",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC400F__post.cpp",
+    "codeHash": "0443946b4626fd30ea7cdad76caef48956e677ad9ddf7eb99af52b7e4267fa2d"
+  },
+  "ARC214D": {
+    "title": "Distinct Sum Grid Path",
+    "source": "https://zhuanlan.zhihu.com/p/2102151925789626915",
+    "author": "孤注一智",
+    "date": "2026-11-06",
+    "oj": "AtCoder",
+    "tags": [
+      "路径排名构造"
+    ],
+    "url": "https://atcoder.jp/contests/arc214/tasks/arc214_d",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "60dffd8f9f0bcf710878cb83861ee656101f0a8da02fceb9be2a69dbfddb8c38",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC214D__post.cpp",
+    "codeHash": "30ee4b6a61eef2fac41be6816034fb39fac8c3d5aca9f8c834db912cd2dfbaed"
+  },
+  "CF2283F": {
+    "title": "Educational Codeforces Round 196 (Rated for Div. 2) F. Minimize the Graph（树状数组 扫描线）",
+    "source": "https://zhuanlan.zhihu.com/p/2101492032195794087",
+    "author": "孤注一智",
+    "date": "2026-11-05",
+    "oj": "Codeforces",
+    "tags": [
+      "树状数组",
+      "扫描线"
+    ],
+    "url": "https://codeforces.com/contest/2283/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1c7b471e3ade08702baf981d27583cac0354faddf58316ea0ea682328616d293",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2283F__post.cpp",
+    "codeHash": "59b3affb22b1653c44fc992b1434d11cc59df33d5a433bb219fca8038413228e"
+  },
+  "CF2278G": {
+    "title": "0s and 1s",
+    "source": "https://zhuanlan.zhihu.com/p/2100102870922162657",
+    "author": "孤注一智",
+    "date": "2026-11-01",
+    "oj": "Codeforces",
+    "tags": [
+      "树",
+      "二进制"
+    ],
+    "url": "https://codeforces.com/contest/2278/problem/G",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7d81fa4532e39e0ed91d73b2b3a67afb0b0c9e28ec920c33b69b2a27ebe7457b",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2278G__post.cpp",
+    "codeHash": "8aff32cc9de8da1d2b02787d0d2c5df90855cd3dc68be90b9ca1bf82ba8c1b2e"
+  },
+  "ABC482F": {
+    "title": "AtCoder Beginner Contest 482 F. Mod M Divisor（同余最短路bfs 分组背包dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2100095863867585676",
+    "author": "孤注一智",
+    "date": "2026-11-01",
+    "oj": "AtCoder",
+    "tags": [
+      "同余最短路bfs",
+      "分组背包dp"
+    ],
+    "url": "https://atcoder.jp/contests/abc482/tasks/abc482_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "097cec7e3c6b6a0c3fca5c950793bc6ee76791e3713b6e43128ed6f4b535043c",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC482F__post.cpp",
+    "codeHash": "4aa307280d23f9ba76b70cfb93d6157b1ba21364a34866d658ee599216df6ce2"
+  },
+  "ABC241G": {
+    "title": "AtCoder Beginner Contest 241（Sponsored by Panasonic）G.Round Robin（枚举 网络流）",
+    "source": "https://zhuanlan.zhihu.com/p/2099641838504252461",
+    "author": "孤注一智",
+    "date": "2026-10-30",
+    "oj": "AtCoder",
+    "tags": [
+      "枚举",
+      "网络流"
+    ],
+    "url": "https://atcoder.jp/contests/abc241/tasks/abc241_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5258c3cb4898a3e85b9f118c3632d2edcee25b8fe8a444a67dc8bc042fe04c4d",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC241G__post.cpp",
+    "codeHash": "4cd021fd40d49ed368a3c3f0e34296e3d760ab8fb5ddb3a8ec0d444cd2c82664"
+  },
+  "CF2271E": {
+    "title": "DeepInfra Round 1 (Codeforces Round 1126, Div. 1 + Div. 2) E. Array Emptying（二分 反悔贪心）",
+    "source": "https://zhuanlan.zhihu.com/p/2092797337827554718",
+    "author": "孤注一智",
+    "date": "2026-10-12",
+    "oj": "Codeforces",
+    "tags": [
+      "二分",
+      "反悔贪心"
+    ],
+    "url": "https://codeforces.com/contest/2271/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f0f8b56189ea53765528fab24e0d1d001db3da066d510f36e54820551ba6c94c",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2271E__post.cpp",
+    "codeHash": "bcdfd6bc19f5cc3006c5c416b09df4f38d9207229a441fa3dc2cde6dca803051"
+  },
+  "CF2271F": {
+    "title": "DeepInfra Round 1 (Codeforces Round 1126, Div. 1 + Div. 2) F. Beautiful Pillers（思维题 分类讨论 单调栈/st表）",
+    "source": "https://zhuanlan.zhihu.com/p/2092795381734184181",
+    "author": "孤注一智",
+    "date": "2026-10-12",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "分类讨论",
+      "单调栈",
+      "st表"
+    ],
+    "url": "https://codeforces.com/contest/2271/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e30769b08ef0977f480606ca27ff6f0c6bae962ad302f28c71beaf3539790da0",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2271F__post.cpp",
+    "codeHash": "5515ec393c6ab448d91fc12bedc1997994fcd52f7beae534f5855aa8710b2a6c"
+  },
+  "ABC479G": {
+    "title": "AtCoder Beginner Contest 479 G. Tuning （曼哈顿距离 加权中位数）",
+    "source": "https://zhuanlan.zhihu.com/p/2092775465253594150",
+    "author": "孤注一智",
+    "date": "2026-10-12",
+    "oj": "AtCoder",
+    "tags": [
+      "曼哈顿距离",
+      "加权中位数"
+    ],
+    "url": "https://atcoder.jp/contests/abc479/tasks/abc479_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "37c759297e48b9dca480fce30f8709e4e04315875321dbafdaa37e6dea89521f",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC479G__post.cpp",
+    "codeHash": "e8871fd9eb242e120e1198fab60f5c838ade9b8d0f73f0233095044212c95770"
+  },
+  "ICPC-JIANGSU2026-L": {
+    "title": "The 2026 Jiangsu Collegiate Programming Contest L. Two-Player Game（博弈 思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/2092076209001721923",
+    "author": "孤注一智",
+    "date": "2026-10-10",
+    "oj": "XCPC",
+    "tags": [
+      "博弈",
+      "思维题"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "347d253031582775f18ea6f88644415df6b37eee79072dc20849ba1baa8da7ec",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/ICPC-JIANGSU2026-L__post.cpp",
+    "codeHash": "114df5d9053c89f676079a3d1b410c2cf554ce6e61494cc46fc884ca8a41e486"
+  },
+  "CF901C": {
+    "title": "Bipartite Segments",
+    "source": "https://zhuanlan.zhihu.com/p/2090157371763041998",
+    "author": "孤注一智",
+    "date": "2026-10-04",
+    "oj": "Codeforces",
+    "tags": [
+      "图论",
+      "区间查询"
+    ],
+    "url": "https://codeforces.com/contest/901/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "690b4e05f5133544053ecfbdb1bd0664b832f4da12be619d42f67c3074e65f44",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF901C__post.cpp",
+    "codeHash": "1af60cbd6dc6709e37c1bfa22f6816cb4ba57b6ed1f1417532f913b2335729df"
+  },
+  "CF2060G": {
+    "title": "Bugged Sort",
+    "source": "https://zhuanlan.zhihu.com/p/2090130712829739683",
+    "author": "孤注一智",
+    "date": "2026-10-04",
+    "oj": "Codeforces",
+    "tags": [
+      "奇偶性",
+      "DP"
+    ],
+    "url": "https://codeforces.com/contest/2060/problem/G",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d1e70270b68a8a93ac718806007e41a12969da92485b60edaad2780434fdaebd",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2060G__post.cpp",
+    "codeHash": "7decfac178b06c483cfc7d0ecaca07478dd5b51bd73713593e566660ed6fd731"
+  },
+  "CF575D": {
+    "title": "Tablecity",
+    "source": "https://zhuanlan.zhihu.com/p/2090130180064929771",
+    "author": "孤注一智",
+    "date": "2026-10-04",
+    "oj": "Codeforces",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://codeforces.com/contest/575/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d0a010eb6e8e2d7402138696841aee5d1409d110bde35537564d31293a0ddd7a",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF575D__post.cpp",
+    "codeHash": "d49fe540e68c67a3599f685e897f4377282b891d390b032278900c50dcacbb98"
+  },
+  "CF922F": {
+    "title": "Codeforces Round 461 (Div. 2) F. Divisibility（构造 贪心）",
+    "source": "https://zhuanlan.zhihu.com/p/2090125082710521207",
+    "author": "孤注一智",
+    "date": "2026-10-04",
+    "oj": "Codeforces",
+    "tags": [
+      "构造",
+      "贪心"
+    ],
+    "url": "https://codeforces.com/contest/922/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "75f2ef5322c377df5965d2634d084eca123a43e7539bc18100951999148836a9",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF922F__post.cpp",
+    "codeHash": "799125beb11892b7521cc2c41dc2fa6e18437f0843c7bfee579a53a2d42dfb4a"
+  },
+  "ZHIHU-21079352750": {
+    "title": "Ethflow Round 1 (Codeforces Round 1001, Div. 1 + Div. 2) （D树、E lca性质）",
+    "source": "https://zhuanlan.zhihu.com/p/21079352750",
+    "author": "孤注一智",
+    "date": "2026-10-04",
+    "oj": "Codeforces",
+    "tags": [
+      "D树",
+      "E",
+      "lca性质"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6684e2edb3cf21b0c99cc289fff69693939bf278bfb0dba8f0d729868ae2b690",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF183A": {
+    "title": "Croc Champ 2012 - Final A. Headquarters（坐标变换）",
+    "source": "https://zhuanlan.zhihu.com/p/2089750086079325120",
+    "author": "孤注一智",
+    "date": "2026-10-03",
+    "oj": "Codeforces",
+    "tags": [
+      "坐标变换"
+    ],
+    "url": "https://codeforces.com/contest/183/problem/A",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c5a2dd1b6f8361045016970ebe70fa014037ae4b494338b390442e49f65e9fc9",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF183A__post.cpp",
+    "codeHash": "f677474045c6c033cef4c3f01df0c0d4e568e47820994b0b74aff45ca80f5c62"
+  },
+  "CF893F": {
+    "title": "Educational Codeforces Round 33 (Rated for Div. 2) F. Subtree Minimum Query（主席树 深度+dfs序建树）",
+    "source": "https://zhuanlan.zhihu.com/p/2089517359119740933",
+    "author": "孤注一智",
+    "date": "2026-10-03",
+    "oj": "Codeforces",
+    "tags": [
+      "主席树",
+      "深度",
+      "dfs序建树"
+    ],
+    "url": "https://codeforces.com/contest/893/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1f41703d05b9faf880e6519d79f74fffc8803f91e703e6cdeceef19ec99f87d0",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF893F__post.cpp",
+    "codeHash": "116610dd697e9de95ba54c890af022d4fdaff2d5d9344b7dbb7c327cc94a1c37"
+  },
+  "CF765E": {
+    "title": "Codeforces Round 397 (Div. 1 + Div. 2 combined) E. Tree Folding（树形dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2088495035083912155",
+    "author": "孤注一智",
+    "date": "2026-10-03",
+    "oj": "Codeforces",
+    "tags": [
+      "树形dp"
+    ],
+    "url": "https://codeforces.com/contest/765/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9319731129b6579aa2b3b6782e3ae1053f1166b11fbc22182a568902651dbf5b",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF765E__post.cpp",
+    "codeHash": "42aa36deb6ec0b528a44bbf379f5f20322c233a1275880feef7ee22e59424571"
+  },
+  "ICPC-SHANGHAI2025-I": {
+    "title": "The 2025 ICPC Asia Shanghai Regional Contest I. Round screws（二进制高低位值域分块优化dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2088289967881589864",
+    "author": "孤注一智",
+    "date": "2026-10-03",
+    "oj": "ICPC",
+    "tags": [
+      "二进制高低位值域分块优化dp"
+    ],
+    "url": "https://qoj.ac/problem/15322",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6c4c33259c9f6e363722f496f6a1d402dad02b2106c132b6685dbb103fa354b5",
+    "summary": "原文存档",
+    "file": "icpc/solutions/ICPC-SHANGHAI2025-I__post.cpp",
+    "codeHash": "a1622d24561a3a82238d89d3a8f4491aa36ad3d4de2263e5358391539da57cab"
+  },
+  "CF1666I": {
+    "title": "2021-2022 ICPC, NERC, Northern Eurasia Onsite I. Interactive Treasure Hunt（思维题 交互 推式子）",
+    "source": "https://zhuanlan.zhihu.com/p/2089493104806122873",
+    "author": "孤注一智",
+    "date": "2026-10-02",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "交互",
+      "推式子"
+    ],
+    "url": "https://codeforces.com/contest/1666/problem/I",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1353d1263b732240f2987d53404fadc108ab0214f8485e0888e3a499f5162ad6",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1666I__post.cpp",
+    "codeHash": "9f134304dd7203495bdc41a91d626697697a5d09ec259306805eb4936f0b9c7d"
+  },
+  "CF1854C": {
+    "title": "Codeforces Round 889 (Div. 1) C. Expected Destruction（期望线性性 dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2089489991470794137",
+    "author": "孤注一智",
+    "date": "2026-10-02",
+    "oj": "Codeforces",
+    "tags": [
+      "期望线性性",
+      "dp"
+    ],
+    "url": "https://codeforces.com/contest/1854/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f98f3576ed2dc363c709133a241b35d0d4e55916b67c6ee146026ae31df1efe3",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1854C__post.cpp",
+    "codeHash": "cf32349d69db096e0f781de007c4023e40279033f6e87f8793fd01165c29ca4e"
+  },
+  "CF1608E": {
+    "title": "Codeforces Round 758 (Div.1 + Div. 2) E. The Cells on the Paper（二分/分类讨论六种情况）",
+    "source": "https://zhuanlan.zhihu.com/p/2089365111144178749",
+    "author": "孤注一智",
+    "date": "2026-10-02",
+    "oj": "Codeforces",
+    "tags": [
+      "二分",
+      "分类讨论六种情况"
+    ],
+    "url": "https://codeforces.com/contest/1608/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ad10533c88c14d57c64ff11c03e7c83c3bc21469a42bdc15def07da6f90f953d",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1608E__post.cpp",
+    "codeHash": "4a4d3cd42b34aaadb86e81c8df0894fc137e6dc6192ffe1b1b2c3635ae57c59b"
+  },
+  "NC86A": {
+    "title": "牛客小白月赛2 A. 数字方阵（构造 随机）",
+    "source": "https://zhuanlan.zhihu.com/p/2088427970981521387",
+    "author": "孤注一智",
+    "date": "2026-09-30",
+    "oj": "牛客",
+    "tags": [
+      "构造",
+      "随机"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/86/A",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c3c99c19d7c5320734f0feecfe35a62237eaba6aaf33c3201780bd6fa81949af",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC86A__post.cpp",
+    "codeHash": "15845bc4924d8990c8f8de4e0a46a0c3049ba241062024301ef274f575f75f9b"
+  },
+  "CF2174F": {
+    "title": "Codeforces Round 1069 (Div. 1) F. Mosaic Tree（prufer+dp 生成函数思想）",
+    "source": "https://zhuanlan.zhihu.com/p/2088371882508674511",
+    "author": "孤注一智",
+    "date": "2026-09-29",
+    "oj": "Codeforces",
+    "tags": [
+      "prufer",
+      "dp",
+      "生成函数思想"
+    ],
+    "url": "https://codeforces.com/contest/2174/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "aa70ebf7ef54fe83b5987957be7d2e7fb967349e871a1c0664643cbec21d646d",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2174F__post.cpp",
+    "codeHash": "b7ba6b2d457c3b25835ff739aac73a806ea6aa1c7086243275246fd1dfc12fc4"
+  },
+  "CF2200H": {
+    "title": "Codeforces Round 1084 (Div. 3) H. Six Seven（数论性质 递归）",
+    "source": "https://zhuanlan.zhihu.com/p/2088294380301989516",
+    "author": "孤注一智",
+    "date": "2026-09-29",
+    "oj": "Codeforces",
+    "tags": [
+      "数论性质",
+      "递归"
+    ],
+    "url": "https://codeforces.com/contest/2200/problem/H",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c014202dda59274f505c7e647f9b5dcc78eb282512ca4e20bd3fca4cae0b1c5d",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2200H__post.cpp",
+    "codeHash": "321d015012c1d7f30ffe669ce2c9d24d261cd21825b24957e0547f6704897638"
+  },
+  "CF2269E": {
+    "title": "Codeforces Round 1124 (Div. 2) E. KiaKio and Energy Intervals（从高到低位贪心笛卡尔树启发式合并/RMQ）",
+    "source": "https://zhuanlan.zhihu.com/p/2087690781003871900",
+    "author": "孤注一智",
+    "date": "2026-09-29",
+    "oj": "Codeforces",
+    "tags": [
+      "RMQ"
+    ],
+    "url": "https://codeforces.com/contest/2269/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ae5328087deb7410ddaf8c15d481382e20cbe9c615b0eaba8cb96c8aca3ffafe",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2269E__post.cpp",
+    "codeHash": "1ef0f2c3b2e03bba64bc3b7abfbc80bb10f086ff2f44ac41fc676be451e89055"
+  },
+  "CF351E": {
+    "title": "Codeforces Round 204 (Div. 1) E. Jeff and Permutation（思维题 逆序对）",
+    "source": "https://zhuanlan.zhihu.com/p/2087932249433968680",
+    "author": "孤注一智",
+    "date": "2026-09-28",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "逆序对"
+    ],
+    "url": "https://codeforces.com/contest/351/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "570011b35ea4217699216046c614c714579eaed6ac98a60d06f7e19236c007ec",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF351E__post.cpp",
+    "codeHash": "3eee550ae5fb8c01a659c472d75f4b0a448833aa6133c15c8d7162939baef221"
+  },
+  "CF2267F2": {
+    "title": "Codeforces Round 1123 (Div. 2) F2 - XOR Transformations (Hard Version)（异或性质/01字典树）",
+    "source": "https://zhuanlan.zhihu.com/p/2087305626732990513",
+    "author": "孤注一智",
+    "date": "2026-09-26",
+    "oj": "Codeforces",
+    "tags": [
+      "异或性质",
+      "01字典树"
+    ],
+    "url": "https://codeforces.com/contest/2267/problem/F2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0bd9e960a18b9e6af42678f6e634efe34b91d8cc9c3fd03ed7fe64d84465fad0",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2267F2__post.cpp",
+    "codeHash": "459745f6866fb1fee701107ec0326b065247cfab012b2d274843e837c86f072a"
+  },
+  "CF254D": {
+    "title": "Codeforces Round 155 (Div. 2) D. Rats（模拟题 枚举 暴力）",
+    "source": "https://zhuanlan.zhihu.com/p/2086944069222244546",
+    "author": "孤注一智",
+    "date": "2026-09-25",
+    "oj": "Codeforces",
+    "tags": [
+      "模拟题",
+      "枚举",
+      "暴力"
+    ],
+    "url": "https://codeforces.com/contest/254/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2bae67db1efa4c190ec53adafc2ca543f20ed717585f142687249b0719256795",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF254D__post.cpp",
+    "codeHash": "910d988d32e63c7f89aeecb13259deb0a5c89bfe46ce69bf786316806cb61a3d"
+  },
+  "CF1949F": {
+    "title": "European Championship 2024 - Online Mirror (Unrated, ICPC Rules, Teams Preferred) F. Dating（思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/2086940835728319865",
+    "author": "孤注一智",
+    "date": "2026-09-25",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题"
+    ],
+    "url": "https://codeforces.com/contest/1949/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7192f93e964292d2cc04407dce28ae4ae7857faef05efaf1309d8dda03362343",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1949F__post.cpp",
+    "codeHash": "79f70121838d7b4df35b7aa6808af3fc165e8f19370ef4ac2901f5d581274931"
+  },
+  "CF1036F": {
+    "title": "Educational Codeforces Round 50 (Rated for Div. 2) F. Relatively Prime Powers（反演/容斥 开根技巧及mu预处理技巧）",
+    "source": "https://zhuanlan.zhihu.com/p/2086876290649419932",
+    "author": "孤注一智",
+    "date": "2026-09-25",
+    "oj": "Codeforces",
+    "tags": [
+      "反演",
+      "容斥",
+      "开根技巧及mu预处理技巧"
+    ],
+    "url": "https://codeforces.com/contest/1036/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f644e9d8039cb4e7f0bc2e030589cd49a2a74dbbcde74d1529417eacb21d9fef",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1036F__post.cpp",
+    "codeHash": "093caac221aed5838fc7be70957ef5aa25402cf86f10611e30ff950aefd2fdc2"
+  },
+  "CF559C": {
+    "title": "Codeforces Round 313 (Div. 1) C. Gerald and Giant Chess（dp 容斥）",
+    "source": "https://zhuanlan.zhihu.com/p/2086467053259695195",
+    "author": "孤注一智",
+    "date": "2026-09-25",
+    "oj": "Codeforces",
+    "tags": [
+      "dp",
+      "容斥"
+    ],
+    "url": "https://codeforces.com/contest/559/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "64ea50292257f2d25c1b2ad75a47330522a6e1c5356b119d4c2c68a8eeb809d5",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF559C__post.cpp",
+    "codeHash": "b8e4bc76c57b1404d70a415d150f4ede30fd95c1b33cdbf76871da7958afa493"
+  },
+  "CCPC-WANGLUOSAI2023-A": {
+    "title": "The 2nd Universal Cup. Stage 3: Binjiang【2023 年 CCPC 网络预选赛】A. Almost Prefix Concatenation（哈希 dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2082103054128756598",
+    "author": "孤注一智",
+    "date": "2026-09-12",
+    "oj": "CCPC",
+    "tags": [
+      "哈希",
+      "dp"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a3945a15dbe52d1a8263e444e24d7c656708ab9559c5dca122a9c214e067726d",
+    "summary": "原文存档",
+    "file": "ccpc/solutions/CCPC-WANGLUOSAI2023-A__post.cpp",
+    "codeHash": "ef5e8e80fe0bfaa9352f3561a446aba2b3c4af92fa8cad81ab2ac9e17cce3b5f"
+  },
+  "CF2260E": {
+    "title": "Educational Codeforces Round 194 (Rated for Div. 2) E. Cyclic Balance（二分/推式子）",
+    "source": "https://zhuanlan.zhihu.com/p/2081783720713966497",
+    "author": "孤注一智",
+    "date": "2026-09-11",
+    "oj": "Codeforces",
+    "tags": [
+      "二分",
+      "推式子"
+    ],
+    "url": "https://codeforces.com/contest/2260/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "908cb40d79a4ba9442b65b96c5c0c900734bd80dc0ee23e17d112316b5a298f8",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2260E__post.cpp",
+    "codeHash": "a339719c00a0b5998f74cf93d6a6954598d2aa020aedbfe870d06f54b3937362"
+  },
+  "CF2109E": {
+    "title": "Binary String Wowee",
+    "source": "https://zhuanlan.zhihu.com/p/2080679627098476953",
+    "author": "孤注一智",
+    "date": "2026-09-08",
+    "oj": "Codeforces",
+    "tags": [
+      "线性 DP",
+      "组合数学",
+      "二进制串计数"
+    ],
+    "url": "https://codeforces.com/contest/2109/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f43c1605b9ec2ee24ee53a989861743b047285d4ebb0376661fc85b0965e9226",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2109E__post.cpp",
+    "codeHash": "8898d129d09a17a202facd8e30874e5d3f25e9c3241d1dc0c5b3c089adf3e9c3"
+  },
+  "U726111": {
+    "title": "连通块（connect）（虚点+tarjan）",
+    "source": "https://zhuanlan.zhihu.com/p/2080029511702278697",
+    "author": "孤注一智",
+    "date": "2026-09-08",
+    "oj": "洛谷",
+    "tags": [
+      "虚点",
+      "tarjan"
+    ],
+    "url": "https://www.luogu.com.cn/problem/U726111",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "daf0e7d304fea59d57209122e43b91b94ac5f333c7dfb382ce9e38f6f4020fae",
+    "summary": "原文存档",
+    "file": "luogu/solutions/U726111__post.cpp",
+    "codeHash": "cd439f2cdd1324239fceb930fda6fec8c52565ff4e92efa6b035e01dad86dde9"
+  },
+  "ICPC-WANGLUO1-2026-N": {
+    "title": "The 2026 ICPC Asia East Continent Online Contest (I) N. Red Sequence（线段树）",
+    "source": "https://zhuanlan.zhihu.com/p/2080130150474184333",
+    "author": "孤注一智",
+    "date": "2026-09-07",
+    "oj": "ICPC",
+    "tags": [
+      "线段树"
+    ],
+    "url": "https://qoj.ac/contest/4071/problem/20029",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2e6951e1793a5bad5016c6bf9c04b03a463c49369ea9120b57a02cfaae70418c",
+    "summary": "原文存档",
+    "file": "icpc/solutions/ICPC-WANGLUO1-2026-N__post.cpp",
+    "codeHash": "4469e4909a5357403ca6ffb38b419fb81ef50a48eba49fe6f5e39834a57d29b7"
+  },
+  "CF2234G": {
+    "title": "Codeforces Round 1102 (Div. 2) G. Stripe, Token and Two Players（博弈 set维护离散点优化dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2080021201431302550",
+    "author": "孤注一智",
+    "date": "2026-09-06",
+    "oj": "Codeforces",
+    "tags": [
+      "博弈",
+      "set维护离散点优化dp"
+    ],
+    "url": "https://codeforces.com/contest/2234/problem/G",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "39a120e7073283663f87efe99c602c8869d4fce45115e1ede62ef8d759247b9d",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2234G__post.cpp",
+    "codeHash": "f7739bf0b5630d94a7ef9a65f5a995aef56e4bd457dedf41e2da4bddd879352f"
+  },
+  "CF659G": {
+    "title": "Fence Divercity",
+    "source": "https://zhuanlan.zhihu.com/p/2079985618810058207",
+    "author": "孤注一智",
+    "date": "2026-09-06",
+    "oj": "Codeforces",
+    "tags": [
+      "线性 DP",
+      "矩形计数",
+      "前缀贡献"
+    ],
+    "url": "https://codeforces.com/contest/659/problem/G",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "de0927918c9d459d2d4d2a19f118a9bf1fa90dd02f86c56e78ced93f02b44378",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF659G__post.cpp",
+    "codeHash": "9841e84772ebc2fe74266631ca04ecb4b6ac1005a1c3f01ee15e4b15b756f0bc"
+  },
+  "CF2045H": {
+    "title": "2024-2025 ICPC Asia Jakarta Regional Contest H. Missing Separators（区间dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2075056337428467712",
+    "author": "孤注一智",
+    "date": "2026-08-24",
+    "oj": "Codeforces",
+    "tags": [
+      "区间dp"
+    ],
+    "url": "https://codeforces.com/contest/2045/problem/H",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1ce1ca418c97a969b9ce2b40bb7334225d66ee95245501bcd9c8a4c09fb10cf6",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2045H__post.cpp",
+    "codeHash": "43037b27168a885973e2e98f138cde337f38219dd4ba1088dafbb94a44ef3557"
+  },
+  "CF1936C": {
+    "title": "Codeforces Round 930 (Div. 1) C. Pokémon Arena（最短路 拆点 松弛思想）",
+    "source": "https://zhuanlan.zhihu.com/p/2075047238171091097",
+    "author": "孤注一智",
+    "date": "2026-08-24",
+    "oj": "Codeforces",
+    "tags": [
+      "最短路",
+      "拆点",
+      "松弛思想"
+    ],
+    "url": "https://codeforces.com/contest/1936/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9a529229a60582077cdebb24d6104aab3fc11abbd2e40608043ad0ed997e534e",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1936C__post.cpp",
+    "codeHash": "7446ff042aeb12f25b986e88cf5ef015fe82cfc41f873859c817f9cbd16a2fb6"
+  },
+  "CF417E": {
+    "title": "Square Table",
+    "source": "https://zhuanlan.zhihu.com/p/2075039006140666454",
+    "author": "孤注一智",
+    "date": "2026-08-24",
+    "oj": "Codeforces",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://codeforces.com/contest/417/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0b4dcd3bf1f45bf2da10972db041ad06122d9bfe603b8c91f599b6be2802deb6",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF417E__post.cpp",
+    "codeHash": "34eee42df09c32194ade4897a7c76d059c293c935d6bf919bb9adba9122392c8"
+  },
+  "CF2257F2": {
+    "title": "Codeforces Round 1117 (Div. 2) F2. Beaver's Jumping Track (Hard Version)（动态dp 线段树维护矩阵 分块优化）",
+    "source": "https://zhuanlan.zhihu.com/p/2073021929460609798",
+    "author": "孤注一智",
+    "date": "2026-08-18",
+    "oj": "Codeforces",
+    "tags": [
+      "动态dp",
+      "线段树维护矩阵",
+      "分块优化"
+    ],
+    "url": "https://codeforces.com/contest/2257/problem/F2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a1b042d256bc1e43cc7797bebbd7b022b9a8a56605816473b7c396d129a3c7f6",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2257F2__post.cpp",
+    "codeHash": "9e78e563d101a8e073328fff73f60bfb93d919fba5baf2f829031b9c8ef19131"
+  },
+  "CF2257E": {
+    "title": "Codeforces Round 1117 (Div. 2) E. Busy Beaver（思维题 补写法）",
+    "source": "https://zhuanlan.zhihu.com/p/2073016414827500325",
+    "author": "孤注一智",
+    "date": "2026-08-18",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "补写法"
+    ],
+    "url": "https://codeforces.com/contest/2257/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3f38dc54a50dc3fd9e735c536f7235c0e3f2c4745cf09cb8a05f8876cbe9e10b",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2257E__post.cpp",
+    "codeHash": "3b050c38d2c8bd0eb31137fdc7d01a739a010e216c7706eee4c375bf81cdef8f"
+  },
+  "NC-MULTI8-E": {
+    "title": "2026牛客暑期多校训练营8 E. Prefix Codes（后缀自动机+dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2071016595405660913",
+    "author": "孤注一智",
+    "date": "2026-08-13",
+    "oj": "牛客",
+    "tags": [
+      "后缀自动机",
+      "dp"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "12bcb5a7fa4671b080bf09a94ceeb6dc11af52ec3f8513697c445a0c8771c26c",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC-MULTI8-E__post.cpp",
+    "codeHash": "940a9b0cfec61cc56a48ce38e8ea5cdc7e8e63a63e11b8dbb3b2eaf4f3fe10dc"
+  },
+  "ZHIHU-2070104239385338106": {
+    "title": "Codeforces Round 1116 (Div. 2) A-F 思维场",
+    "source": "https://zhuanlan.zhihu.com/p/2070104239385338106",
+    "author": "孤注一智",
+    "date": "2026-08-10",
+    "oj": "Codeforces",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3b35ff3c6a62f3a5cde1378da1f4947913710319aa9895d9ae297b8e204402e0",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF2252E": {
+    "title": "Codeforces Round 1115 (Div. 2) E. Generational Triplets（数位dp/思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/2069077278231879744",
+    "author": "孤注一智",
+    "date": "2026-08-09",
+    "oj": "Codeforces",
+    "tags": [
+      "数位dp",
+      "思维题"
+    ],
+    "url": "https://codeforces.com/contest/2252/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a4c8db236aa1843af39575ea9a4c048e77e5944d2dd2920a4fceda01b895eee3",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2252E__post.cpp",
+    "codeHash": "217cdb3371c196057c40fa447b39f624fc4d2d21fe34cc18332fef746a99f019"
+  },
+  "HDU-MULTI6-1006": {
+    "title": "2026“钉耙编程”中国大学生算法设计暑期联赛（6） 1006. Gcd Master（反演gcd+ntt）",
+    "source": "https://zhuanlan.zhihu.com/p/2068737617215100333",
+    "author": "孤注一智",
+    "date": "2026-08-06",
+    "oj": "XCPC",
+    "tags": [
+      "反演gcd",
+      "ntt"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "38a96382a5a1ce2fcf9b3303d7e6bc518bc8a07a34a71e3277e566179da2ad37",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/HDU-MULTI6-1006__post.cpp",
+    "codeHash": "38c4b30e0f42fb27f41eea8e66f0d1caa23e7b0c1bbbc46c6bc9a30b137a56a4"
+  },
+  "ZHIHU-2067631770510661173": {
+    "title": "The 2026 ICPC China Shenyang National Invitational Programming Contest（6/6/13）",
+    "source": "https://zhuanlan.zhihu.com/p/2067631770510661173",
+    "author": "孤注一智",
+    "date": "2026-08-03",
+    "oj": "ICPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "adaebb9d23e67f6c36a503353e364b28de0f3514c316ff06d926706c326fccbc",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF2247F": {
+    "title": "Codeforces Round 1111 (Div. 2) F. Paths on a Grid（lca scc 支配对）",
+    "source": "https://zhuanlan.zhihu.com/p/2062368546341098369",
+    "author": "孤注一智",
+    "date": "2026-08-02",
+    "oj": "Codeforces",
+    "tags": [
+      "lca",
+      "scc",
+      "支配对"
+    ],
+    "url": "https://codeforces.com/contest/2247/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c3af84240b3b04fbe6e82b4107789fd15db47ffe9c3c92e153a139e4844b3d60",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2247F__post.cpp",
+    "codeHash": "fb6a381fbf8ae9274ba5e8d7fc85ca9f22ce2045c8f88a53c2d7f66ab95822a0"
+  },
+  "ZHIHU-2065119306099299821": {
+    "title": "The 11th China Collegiate Provincial Programming Contest (Shanghai)（7/9/10 ABCDEFGHJ）",
+    "source": "https://zhuanlan.zhihu.com/p/2065119306099299821",
+    "author": "孤注一智",
+    "date": "2026-07-27",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7acb84be601fd1fb603b7f5e56497456f593e83264fb6ee688a5ea899009de6b",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "ICPC-SHCPC2026-E": {
+    "title": "The 11th China Collegiate Provincial Programming Contest (Shanghai) E. 完美区间（树状数组 数论思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/2065093454720398881",
+    "author": "孤注一智",
+    "date": "2026-07-27",
+    "oj": "XCPC",
+    "tags": [
+      "树状数组",
+      "数论思维题"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "678ff118c825e89774a413716c08a3214d6249e39c75ab5e2efeafa723dd2c04",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/ICPC-SHCPC2026-E__post.cpp",
+    "codeHash": "50c970b407968e91c2803fef1cb5254fa7793836e1ff6a13e2c95653c6c52a53"
+  },
+  "ICPC-SHCPC2026-G": {
+    "title": "The 11th China Collegiate Provincial Programming Contest (Shanghai) G. 设备的问题（扫描线 线段树 区间最大次大 dp优化）",
+    "source": "https://zhuanlan.zhihu.com/p/2065084901892920024",
+    "author": "孤注一智",
+    "date": "2026-07-27",
+    "oj": "XCPC",
+    "tags": [
+      "扫描线",
+      "线段树",
+      "区间最大次大",
+      "dp优化"
+    ],
+    "url": "https://qoj.ac/contest/3944/problem/19009",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "8c27a0652ea6f49ab2940e28d053e96bc862b7aa9a9992176d7fa2f0c5bd359f",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/ICPC-SHCPC2026-G__post.cpp",
+    "codeHash": "59c6f26b823115166847f96011daa5499c713e9c7fd92e84616a7e7a1a1b3636"
+  },
+  "CF2245D2": {
+    "title": "Codeforces Round 1110, Div. 1 + Div. 2 D2. Construct an Array (Hard Version)（拓扑排序）",
+    "source": "https://zhuanlan.zhihu.com/p/2062506330389329845",
+    "author": "孤注一智",
+    "date": "2026-07-20",
+    "oj": "Codeforces",
+    "tags": [
+      "拓扑排序"
+    ],
+    "url": "https://codeforces.com/contest/2245/problem/D2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3312074e7dd2d01f36a4fa8a5c0c50ad06f53f07ef6a5a1d82607da76b3ada63",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2245D2__post.cpp",
+    "codeHash": "655ea4763bea2a0f49fd789f27178a45413af052103519329ccc504597cad5ea"
+  },
+  "ARC225E": {
+    "title": "AtCoder Regular Contest 225 E. Gap Swap (hard)（逆序对）",
+    "source": "https://zhuanlan.zhihu.com/p/2062352464238612672",
+    "author": "孤注一智",
+    "date": "2026-07-20",
+    "oj": "AtCoder",
+    "tags": [
+      "逆序对"
+    ],
+    "url": "https://atcoder.jp/contests/arc225/tasks/arc225_e",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7d6b5dd206a8dcae94554288664e94a75356ba68cc8b3bc2327e444a214c81fd",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC225E__post.cpp",
+    "codeHash": "26288be45e5f2ab8ac694660251cf3580875accac495e4953c0890e9502fc20f"
+  },
+  "ABC467G": {
+    "title": "AtCoder Beginner Contest 467 G. Many Sweets Problem （带修主席树）",
+    "source": "https://zhuanlan.zhihu.com/p/2062273632756413601",
+    "author": "孤注一智",
+    "date": "2026-07-19",
+    "oj": "AtCoder",
+    "tags": [
+      "带修主席树"
+    ],
+    "url": "https://atcoder.jp/contests/abc467/tasks/abc467_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "66b9afe79c049d6290e8456f07d691a589351825ab77b8ddabaa82f75782f95d",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC467G__post.cpp",
+    "codeHash": "0eca0beaafc71efe62433b5ae1b1ed90bad683cf1aa05d6a72e3d926c91569d5"
+  },
+  "CF2247E": {
+    "title": "Codeforces Round 1111 (Div. 2) E. Build a Tree（构造）",
+    "source": "https://zhuanlan.zhihu.com/p/2062270526782018787",
+    "author": "孤注一智",
+    "date": "2026-07-19",
+    "oj": "Codeforces",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://codeforces.com/contest/2247/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "37b7623cd65ed6b8700e73c3b7f227dcf9ba38a8254af08858697f5e153bbc1c",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2247E__post.cpp",
+    "codeHash": "64f17203010990d2c1e7b58446b8bf84d6906fc1f96eaa9918acbe288c703e1d"
+  },
+  "CF1704F": {
+    "title": "CodeTON Round 2 (Div. 1 + Div. 2, Rated, Prizes!) F. Colouring Game（博弈 sg）",
+    "source": "https://zhuanlan.zhihu.com/p/2061109549101323566",
+    "author": "孤注一智",
+    "date": "2026-07-16",
+    "oj": "Codeforces",
+    "tags": [
+      "博弈",
+      "sg"
+    ],
+    "url": "https://codeforces.com/contest/1704/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "27ec336d7e4074940a5926d7985cacf0597bc8f9008f75b1e1c957a6eb4526c2",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1704F__post.cpp",
+    "codeHash": "ded46b7fccd6fcb70b47557d10f1e6f76ac9bcdac26a8d8f51a590e6d32c37d1"
+  },
+  "CF2038D": {
+    "title": "Divide OR Conquer",
+    "source": "https://zhuanlan.zhihu.com/p/2060737935792776329",
+    "author": "孤注一智",
+    "date": "2026-07-15",
+    "oj": "Codeforces",
+    "tags": [
+      "计数 DP",
+      "二维偏序"
+    ],
+    "url": "https://codeforces.com/contest/2038/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c74b8d685cf44d12e592d2c90c49e179305d234a3db4fa0630e927b07bba587a",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2038D__post.cpp",
+    "codeHash": "e1d552ea232f06573f340d29d24cf9da2f466c47e1c493a244a37ef7a5647511"
+  },
+  "CF2246F": {
+    "title": "Codeforces Round 1108 (Div. 2) F. Whoname and Unsorted Array（构造）",
+    "source": "https://zhuanlan.zhihu.com/p/2060337217814450521",
+    "author": "孤注一智",
+    "date": "2026-07-14",
+    "oj": "Codeforces",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://codeforces.com/contest/2246/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "4cccb9038ea08a9ff31c27415dc21e93fb8bed2e0818cc0cfdc668555744a640",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2246F__post.cpp",
+    "codeHash": "58d399510718eb3277d29f828d89cb5264095b940b316f57fed662cf9f22e542"
+  },
+  "CF2246E": {
+    "title": "Codeforces Round 1108 (Div. 2) E. lce4113 and Security Game（交互 思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/2060030085164438113",
+    "author": "孤注一智",
+    "date": "2026-07-13",
+    "oj": "Codeforces",
+    "tags": [
+      "交互",
+      "思维题"
+    ],
+    "url": "https://codeforces.com/contest/2246/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e4164e3b3af18df2c59210811bfc4459d5a0472756d4b19782903043e2e45dc7",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2246E__post.cpp",
+    "codeHash": "eb9e2228dd9b8fb1153d07c3db4d026328629b8460da0c8580a7fcbee3390210"
+  },
+  "CF938F": {
+    "title": "Erasing Substrings",
+    "source": "https://zhuanlan.zhihu.com/p/2057834466828104669",
+    "author": "孤注一智",
+    "date": "2026-07-07",
+    "oj": "Codeforces",
+    "tags": [
+      "状态压缩 DP",
+      "贪心",
+      "字符串删除"
+    ],
+    "url": "https://codeforces.com/contest/938/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ee7a17f8e9936f2338ed256f38e2eb64d54775de11cff6753e4f67d180a0dacd",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF938F__post.cpp",
+    "codeHash": "03531cc8b5a1388e06368231afcb1ca14de988d3a0f83b44c00e26d60ab78233"
+  },
+  "CF690A3": {
+    "title": "Helvetic Coding Contest 2016 online mirror (teams, unrated) A3. Collective Mindsets (hard)（同余 思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/2057528555932743201",
+    "author": "孤注一智",
+    "date": "2026-07-06",
+    "oj": "Codeforces",
+    "tags": [
+      "同余",
+      "思维题"
+    ],
+    "url": "https://codeforces.com/contest/690/problem/A3",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1757f8aa4e05543cdc2da8faaa833b850370b98431f77e1660ea4dac7df881d4",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF690A3__post.cpp",
+    "codeHash": "28751c665bdc1901ffcd18e2c2e6f752e75cf05ccb1cf319b9deb8bc8dad5347"
+  },
+  "CF1946F": {
+    "title": "Nobody is needed",
+    "source": "https://zhuanlan.zhihu.com/p/2057471713684805232",
+    "author": "孤注一智",
+    "date": "2026-07-06",
+    "oj": "Codeforces",
+    "tags": [
+      "线性 DP",
+      "离线",
+      "树状数组"
+    ],
+    "url": "https://codeforces.com/contest/1946/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "dab0f084055739896f146f8b26a88094cccdd647d50dd8e6faa68c57b781361e",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1946F__post.cpp",
+    "codeHash": "5acbff68736d6a9fd688e15062936c4d7ddff887f22af4d807a7691ddc20ad86"
+  },
+  "CF1843F2": {
+    "title": "Omsk Metro (hard version)",
+    "source": "https://zhuanlan.zhihu.com/p/2057223454517153803",
+    "author": "孤注一智",
+    "date": "2026-07-05",
+    "oj": "Codeforces",
+    "tags": [
+      "树上查询"
+    ],
+    "url": "https://codeforces.com/contest/1843/problem/F2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "fa07b12476e7eac1bf892629243aac0d94d15c3cd6f9d4dbfe1e56c9ebf019fd",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1843F2__post.cpp",
+    "codeHash": "cbea4759c6fa1fe3914b00540555850e76b4882c65e1ffb87435def43a8e4ea1"
+  },
+  "CF1545C": {
+    "title": "AquaMoon and Permutations",
+    "source": "https://zhuanlan.zhihu.com/p/2057122102038246312",
+    "author": "孤注一智",
+    "date": "2026-07-05",
+    "oj": "Codeforces",
+    "tags": [
+      "拉丁方转二分图"
+    ],
+    "url": "https://codeforces.com/problemset/problem/1545/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "02834adcde65bff482a4aa7559399061aa8f6096bd21fdf1b6483d9750875b75",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1545C__post.cpp",
+    "codeHash": "83f555cfc45f695769807e2d4e4eacbc47399bc692c02c0eef59176a80d184ab"
+  },
+  "ABC465G": {
+    "title": "AtCoder Beginner Contest 465 G. Sum of Mex of Mod of Linear（mex 线段树二分）",
+    "source": "https://zhuanlan.zhihu.com/p/2057111398388346944",
+    "author": "孤注一智",
+    "date": "2026-07-05",
+    "oj": "AtCoder",
+    "tags": [
+      "mex",
+      "线段树二分"
+    ],
+    "url": "https://atcoder.jp/contests/abc465/tasks/abc465_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "bf6813ca29ab5fb7a619d9301e3173698bcafc74b7019f48482642c834ed876c",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC465G__post.cpp",
+    "codeHash": "688724b37e6526116147f6da8ef533126278b4aa58f24c925da0c2068f289d9b"
+  },
+  "ABC442G": {
+    "title": "JPRS Programming Contest 2026#1 (AtCoder Beginner Contest 442) G. Lightweight Knapsack（小权重经典背包问题）",
+    "source": "https://zhuanlan.zhihu.com/p/1998567026386556285",
+    "author": "孤注一智",
+    "date": "2026-07-05",
+    "oj": "AtCoder",
+    "tags": [
+      "小权重经典背包问题"
+    ],
+    "url": "https://atcoder.jp/contests/abc442/tasks/abc442_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6e7f2d2a325a499b23cd8ad06aededc8d87968451b8e3c468dbf0d15f26d5d10",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC442G__post.cpp",
+    "codeHash": "b14e9401ae8994020e55763d2e3a448d90fa3e1182618900e64adfa8ffb520f9"
+  },
+  "CF2030F": {
+    "title": "Codeforces Round 979 (Div. 2) F. Orangutan Approved Subarrays（线段树 双指针）",
+    "source": "https://zhuanlan.zhihu.com/p/2053898316694434630",
+    "author": "孤注一智",
+    "date": "2026-06-26",
+    "oj": "Codeforces",
+    "tags": [
+      "线段树",
+      "双指针"
+    ],
+    "url": "https://codeforces.com/contest/2030/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f54651b7333fe3d469a8b88ed0f82f8daff699c0829a26f0ad0b26936d77f37b",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2030F__post.cpp",
+    "codeHash": "e38c68811ca7b04e513bdf095b4e9bf39601e89a89f75867b05a711a5c35544a"
+  },
+  "CF11E": {
+    "title": "Codeforces Beta Round 11 E. Forward, march!（二分 01分数规划+dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2053850998515429633",
+    "author": "孤注一智",
+    "date": "2026-06-26",
+    "oj": "Codeforces",
+    "tags": [
+      "二分",
+      "01分数规划",
+      "dp"
+    ],
+    "url": "https://codeforces.com/contest/11/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5393e5ef9dde4d0e0bf2c10f7609e97df9d2d5e936646bf7b90a94e3fda3d7b4",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF11E__post.cpp",
+    "codeHash": "8b9cda23ed66d40c319002d3355b729f0128ead82f711e406602962240e28a40"
+  },
+  "P4175": {
+    "title": "洛谷P4175 [CTSC2008] 网络管理（树状数组+主席树二分 差分思想）",
+    "source": "https://zhuanlan.zhihu.com/p/2053845722349539538",
+    "author": "孤注一智",
+    "date": "2026-06-26",
+    "oj": "洛谷",
+    "tags": [
+      "树状数组",
+      "主席树二分",
+      "差分思想"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P4175",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6c550eb1474f97d68c1bbb802e2a29dfe03907e75a39a7783ee86ad5cbe27db0",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P4175__post.cpp",
+    "codeHash": "62379c974e4395fc73f3ae96a8b7a180f14abca49035d49ade21597f67c3b78b"
+  },
+  "CF297C": {
+    "title": "Splitting the Uniqueness",
+    "source": "https://zhuanlan.zhihu.com/p/2053581230944286167",
+    "author": "孤注一智",
+    "date": "2026-06-25",
+    "oj": "Codeforces",
+    "tags": [
+      "三段构造"
+    ],
+    "url": "https://codeforces.com/problemset/problem/297/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b4a9c5774e3bb8052c5e9c15e08aaabe8c6a7e8daba9ee18aab99ad9b211a50a",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF297C__post.cpp",
+    "codeHash": "dad64535448d6f9ff32a81c805ff607efd5bb6471c5a23089e6a8bc5f58c1146"
+  },
+  "CF2237F": {
+    "title": "Paint the Array",
+    "source": "https://zhuanlan.zhihu.com/p/2053544212642239959",
+    "author": "孤注一智",
+    "date": "2026-06-25",
+    "oj": "Codeforces",
+    "tags": [
+      "线性 DP",
+      "数组染色",
+      "状态压缩"
+    ],
+    "url": "https://codeforces.com/contest/2237/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e558ca0981f1c161c9f3489097b1186cf3ec67b0dd3e9eb02b949019384887cc",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2237F__post.cpp",
+    "codeHash": "830b07022dbb2fe882ab4fe335ca352fd97963df332aaaf6cc97b21d71062041"
+  },
+  "CF1261E": {
+    "title": "Not Same",
+    "source": "https://zhuanlan.zhihu.com/p/2053461740596286300",
+    "author": "孤注一智",
+    "date": "2026-06-25",
+    "oj": "Codeforces",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://codeforces.com/contest/1261/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "98f9a7ea89d0ad69f6e63e54d55216bf3d1a76c018ef9da6be0c1517cfb52aad",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1261E__post.cpp",
+    "codeHash": "3a9dbc7ee8bfafd5dc93afd748d604bd0466daef2c3c77549921aa9bfcf8df82"
+  },
+  "CF658D": {
+    "title": "VK Cup 2016 - Round 1 (Div. 2 Edition) D. Bear and Polynomials（二进制思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/2053448717953394329",
+    "author": "孤注一智",
+    "date": "2026-06-25",
+    "oj": "Codeforces",
+    "tags": [
+      "二进制思维题"
+    ],
+    "url": "https://codeforces.com/contest/658/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "73e39685c53e872730eef320e7c6f321712d5b1fc863bc5a9343a6c9bb035070",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF658D__post.cpp",
+    "codeHash": "a8400c5148f7ec150407aeaadea790bff49c9b8275858ac9ee5e6b74111b1584"
+  },
+  "CF1438E": {
+    "title": "Codeforces Round 682 (Div. 2) E. Yurii Can Do Everything（优雅暴力）",
+    "source": "https://zhuanlan.zhihu.com/p/2053442887359132608",
+    "author": "孤注一智",
+    "date": "2026-06-25",
+    "oj": "Codeforces",
+    "tags": [
+      "优雅暴力"
+    ],
+    "url": "https://codeforces.com/contest/1438/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7736612a200b03d2e750ab75beda6d6165d041828378b0915b489efadfcd1576",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1438E__post.cpp",
+    "codeHash": "a2d449ed9cefd6fb54edab3ccdf57aac00b2d10ab6264ddaff5c3e56d5888dcc"
+  },
+  "CF2131H": {
+    "title": "Codeforces Round 1042 (Div. 3) H. Sea, You & copriMe（容斥 图匹配思想）",
+    "source": "https://zhuanlan.zhihu.com/p/2053192343839413239",
+    "author": "孤注一智",
+    "date": "2026-06-24",
+    "oj": "Codeforces",
+    "tags": [
+      "容斥",
+      "图匹配思想"
+    ],
+    "url": "https://codeforces.com/contest/2131/problem/H",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e4d565a6f95591c1ae52111933aeef0543c8f2762be099cac5b8607b8a50d76f",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2131H__post.cpp",
+    "codeHash": "38778153dbbfcbee40669e475f917a40fbda466d7645ca1287caf7e5c5a4aa35"
+  },
+  "CF1717D": {
+    "title": "Codeforces Round 818 (Div. 2) D. Madoka and The Corruption Scheme（思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/2053168772098298476",
+    "author": "孤注一智",
+    "date": "2026-06-24",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题"
+    ],
+    "url": "https://codeforces.com/contest/1717/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2140af34213e67cc196cf72935878daf50ef5af980b2b4131f721b190037b3cc",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1717D__post.cpp",
+    "codeHash": "b322a8cf7eb3ea9d049f0be33e5acc0d3c54c32248932dbc7fab16cb9da1c0df"
+  },
+  "CF1832E": {
+    "title": "Combinatorics Problem",
+    "source": "https://zhuanlan.zhihu.com/p/2053167799665701269",
+    "author": "孤注一智",
+    "date": "2026-06-24",
+    "oj": "Codeforces",
+    "tags": [
+      "线性 DP",
+      "组合数递推",
+      "多阶前缀和"
+    ],
+    "url": "https://codeforces.com/contest/1832/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "bab79fe04a207ee355dc2e2ce268ea4cea39c6e4145e67f88c1c2f7ad404ba5b",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1832E__post.cpp",
+    "codeHash": "1a62d490ddc4d6de75e740697fe024c3ca1810546ba52b8f65aa61e55c797902"
+  },
+  "CF325E": {
+    "title": "MemSQL start[c]up Round 1 E. The Red Button（构造/欧拉回路）",
+    "source": "https://zhuanlan.zhihu.com/p/2052416580680783649",
+    "author": "孤注一智",
+    "date": "2026-06-22",
+    "oj": "Codeforces",
+    "tags": [
+      "构造",
+      "欧拉回路"
+    ],
+    "url": "https://codeforces.com/contest/325/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "dbb08bf9ca183880e2657a22aa2d54581a143ae88677f6da5fc23af79c466552",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF325E__post.cpp",
+    "codeHash": "348785d53b6146c3120bf65761f958d4e861142a90484c61211a048bbf534b3a"
+  },
+  "CF632E": {
+    "title": "Educational Codeforces Round 9 E. Thief in a Shop（背包）",
+    "source": "https://zhuanlan.zhihu.com/p/2052144772006023472",
+    "author": "孤注一智",
+    "date": "2026-06-21",
+    "oj": "Codeforces",
+    "tags": [
+      "背包"
+    ],
+    "url": "https://codeforces.com/contest/632/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0208096cbb550f40d77e51966764fbde06b934ebf963d402966cbd7c13a7156f",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF632E__post.cpp",
+    "codeHash": "1e089e29725b4ac52a48ed59c22e873cee308219c25fbc9a2d8d6be0c545f5f3"
+  },
+  "P5999": {
+    "title": "kangaroo",
+    "source": "https://zhuanlan.zhihu.com/p/2050743938642981229",
+    "author": "孤注一智",
+    "date": "2026-06-18",
+    "oj": "洛谷",
+    "tags": [
+      "计数 DP",
+      "插入 DP",
+      "排列"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P5999",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "3ac9c6ad5dfc7efff350ab4f92c9a77a0121486cb01dfa69e7e8f2006ded7b8e",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P5999__post.cpp",
+    "codeHash": "cc9a144fbf7f1374cff8b676a21541293600e785b43cb672c2514cc93990768b"
+  },
+  "ZHIHU-2050625322798921308": {
+    "title": "A Collection by Little_Sheep_Yawn - Games（小羊博弈26题P-Y题部分）",
+    "source": "https://zhuanlan.zhihu.com/p/2050625322798921308",
+    "author": "孤注一智",
+    "date": "2026-06-17",
+    "oj": "XCPC",
+    "tags": [
+      "小羊博弈26题P-Y题部分"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "54414abda1834c7b2a57c59f21487826d9d28c3dcbca331ee61bef627c2af90c",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "ZHIHU-2049911592985351743": {
+    "title": "大连海事大学2026海风杯程序设计竞赛正式赛",
+    "source": "https://zhuanlan.zhihu.com/p/2049911592985351743",
+    "author": "孤注一智",
+    "date": "2026-06-15",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f4581419b7423afa5e5eb66e97cd5e2d3f248ce89a36d18bf410a0d76e9c21e9",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF2122E": {
+    "title": "Greedy Grid Counting",
+    "source": "https://zhuanlan.zhihu.com/p/2047083081794954761",
+    "author": "孤注一智",
+    "date": "2026-06-07",
+    "oj": "Codeforces",
+    "tags": [
+      "线性 DP",
+      "网格计数",
+      "组合递推"
+    ],
+    "url": "https://codeforces.com/contest/2122/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "bee933b5b4eb7933af804a9842d512a0db5175e7dfb5b999704a25d596a2e582",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2122E__post.cpp",
+    "codeHash": "8807160895b5067f3d55237fbb68fa42db83223d3e3a539a193eb3aafaf9db11"
+  },
+  "CAMPUS-THUBOOTCAMP2026-E": {
+    "title": "Tsinghua University Bootcamp 2026 E. XOR Fibonacci（线性基思想+斐波那契性质+暴力枚举）",
+    "source": "https://zhuanlan.zhihu.com/p/2046814087628248704",
+    "author": "孤注一智",
+    "date": "2026-06-07",
+    "oj": "XCPC",
+    "tags": [
+      "线性基思想",
+      "斐波那契性质",
+      "暴力枚举"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ae0f57be2657e4f6efacca0da1cd3553d501aa5acfc41b8228ad40de0f585698",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CAMPUS-THUBOOTCAMP2026-E__post.cpp",
+    "codeHash": "9d8656c50dfbe194fc869f675061440fa182df3963ba381a574a7bc9511208b8"
+  },
+  "CF609F": {
+    "title": "Educational Codeforces Round 3 F. Frogs and mosquitoes（模拟 维护若干不相交区间 map二分set二分）",
+    "source": "https://zhuanlan.zhihu.com/p/2046800917987583000",
+    "author": "孤注一智",
+    "date": "2026-06-07",
+    "oj": "Codeforces",
+    "tags": [
+      "模拟",
+      "维护若干不相交区间",
+      "map二分set二分"
+    ],
+    "url": "https://codeforces.com/contest/609/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1bf9d71f2c148f839839ee5864c176a9b450ff193b69c85eeddd413d6e0410e2",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF609F__post.cpp",
+    "codeHash": "7025dd01ecb54b24d97e97fb852d5443911a428ee81254cc042459750f02a65d"
+  },
+  "CF1837F": {
+    "title": "Educational Codeforces Round 149 (Rated for Div. 2) F. Editorial for Two（优先队列 前后缀 二分）",
+    "source": "https://zhuanlan.zhihu.com/p/2046784684558921915",
+    "author": "孤注一智",
+    "date": "2026-06-07",
+    "oj": "Codeforces",
+    "tags": [
+      "优先队列",
+      "前后缀",
+      "二分"
+    ],
+    "url": "https://codeforces.com/contest/1837/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1f56d7feaa3f89814eb4a662e1a99ad55b128dea0a27f215961e23b1a03cc2f6",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1837F__post.cpp",
+    "codeHash": "2ef386b9b6eca023b1056393f73a86ce0b1f6428354e3628c7325ea2fec2999a"
+  },
+  "ABC461G": {
+    "title": "AtCoder Beginner Contest 461 G - Graph Problem 2026（二分图最大独立集 最大流）",
+    "source": "https://zhuanlan.zhihu.com/p/2046782891569442839",
+    "author": "孤注一智",
+    "date": "2026-06-07",
+    "oj": "AtCoder",
+    "tags": [
+      "二分图最大独立集",
+      "最大流"
+    ],
+    "url": "https://atcoder.jp/contests/abc461/tasks/abc461_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ced9a7026ca5c1db803d7ffbb179f0ef2c2ab4ad10d0d9e1bd6caaee13bb4242",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC461G__post.cpp",
+    "codeHash": "ee418f28279e60131974e30f7f48bc53ffb817435e4a04a294fadca457bd00ce"
+  },
+  "CAMPUS-THUBOOTCAMP2026-K": {
+    "title": "Tsinghua University Bootcamp 2026 K. Fitting Keys（分类讨论）",
+    "source": "https://zhuanlan.zhihu.com/p/2046782060640088599",
+    "author": "孤注一智",
+    "date": "2026-06-07",
+    "oj": "XCPC",
+    "tags": [
+      "分类讨论"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "03f3dd888ad5d03d1393457bdad67aba43ac5b5ed8929c4eb6e671ee3c04a882",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CAMPUS-THUBOOTCAMP2026-K__post.cpp",
+    "codeHash": "d19429f557a24330fea27792f7c615647d07f00b9d8656798cc01d0c19585a77"
+  },
+  "CF780F": {
+    "title": "Технокубок 2017 - Финал (только для онсайт-финалистов) F. Axel and Marston in Bitland（倍增 bitset优化dp）",
+    "source": "https://zhuanlan.zhihu.com/p/2046640650200917975",
+    "author": "孤注一智",
+    "date": "2026-06-06",
+    "oj": "Codeforces",
+    "tags": [
+      "倍增",
+      "bitset优化dp"
+    ],
+    "url": "https://codeforces.com/contest/780/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6e7110701483421869f10ee33637fa8f7c1184d8bc6209364b3acbe4273c2686",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF780F__post.cpp",
+    "codeHash": "27db3776de34375967cfb2b04e7c620444dca4d57f8e63e3ba7fe8bdeeb1429c"
+  },
+  "CF2230E": {
+    "title": "Educational Codeforces Round 190 (Rated for Div. 2) E. Minimum Influence（dp 最小值 松弛思想）",
+    "source": "https://zhuanlan.zhihu.com/p/2045551276411326503",
+    "author": "孤注一智",
+    "date": "2026-06-03",
+    "oj": "Codeforces",
+    "tags": [
+      "dp",
+      "最小值",
+      "松弛思想"
+    ],
+    "url": "https://codeforces.com/contest/2230/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5d1fd0b35384fd24bd91542dabefcb4401b73d2e5f05f1a818d090329b63fce2",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2230E__post.cpp",
+    "codeHash": "b3d1903ce3b74c1d1df4f04f9a5caa491cf4294073e67773ad90743507fcdb2e"
+  },
+  "HDU-CHUN6-1010": {
+    "title": "2026“钉耙编程”中国大学生算法设计春季联赛（6）1010. 白潘（fwt+生成函数）",
+    "source": "https://zhuanlan.zhihu.com/p/2031856077952775733",
+    "author": "孤注一智",
+    "date": "2026-04-26",
+    "oj": "XCPC",
+    "tags": [
+      "fwt",
+      "生成函数"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "8ba602d4e66e316d9970da7859989f3b221b7f4e82da2bdb56f4017b48d02fc2",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/HDU-CHUN6-1010__post.cpp",
+    "codeHash": "997c460d12e5c3159e7782f6c5e91eaaf3fd906daff221c5580e5d30ab432e29"
+  },
+  "CF1646E": {
+    "title": "Codeforces Round #774 (Div. 2) E. Power Board（暴力预处理/容斥原理）",
+    "source": "https://zhuanlan.zhihu.com/p/2009096188922704649",
+    "author": "孤注一智",
+    "date": "2026-02-23",
+    "oj": "Codeforces",
+    "tags": [
+      "暴力预处理",
+      "容斥原理"
+    ],
+    "url": "https://codeforces.com/contest/1646/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "498e7ed7154bddc19da77057a9ced3c1b85f608edf27c9ea1b7320cd6b50b3af",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1646E__post.cpp",
+    "codeHash": "6d7cbe90ee29c018c30a2faab99c0c78d467b33fb192e232b6fa68866d04f30a"
+  },
+  "P3447": {
+    "title": "KRY-Crystals",
+    "source": "https://zhuanlan.zhihu.com/p/2009081118369023725",
+    "author": "孤注一智",
+    "date": "2026-02-23",
+    "oj": "洛谷",
+    "tags": [
+      "数位 DP",
+      "进制表示",
+      "计数"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P3447",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a6dcb405b5e6172a172b03034e9c6d50f47b7938ad2c59e24448c334b51bbcec",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P3447__post.cpp",
+    "codeHash": "cd0643021cd2840ccfbc8f743a6e9b7d100527d5a4bf6b812bbcef9c1493f22b"
+  },
+  "ARC215D": {
+    "title": "AtCoder Regular Contest 215 D. cresc.（组合数学）",
+    "source": "https://zhuanlan.zhihu.com/p/2009061376165949558",
+    "author": "孤注一智",
+    "date": "2026-02-23",
+    "oj": "AtCoder",
+    "tags": [
+      "组合数学"
+    ],
+    "url": "https://atcoder.jp/contests/arc215/tasks/arc215_d",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "832a6d2dbd22ca684009ce10ba988f213eaea75d690529f6490a7f421af204f9",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ARC215D__post.cpp",
+    "codeHash": "b366fad3c51f1cab37c4e8c529bd2b7e63076a3e9c125f8d64ad4a249dbb5e34"
+  },
+  "CF2196C2": {
+    "title": "Codeforces Round 1079 (Div. 1) C2. Interactive Graph (Hard Version)（交互 拓扑排序思想）",
+    "source": "https://zhuanlan.zhihu.com/p/2006915233583736764",
+    "author": "孤注一智",
+    "date": "2026-02-17",
+    "oj": "Codeforces",
+    "tags": [
+      "交互",
+      "拓扑排序思想"
+    ],
+    "url": "https://codeforces.com/contest/2196/problem/C2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "11806964d3ea3353da9edfb094b00e87bf3f9bc43e895d152563f83f5e2fba73",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2196C2__post.cpp",
+    "codeHash": "210e5bcd35b3dfba5730bb12904bbda2067bbff2f9bc5670fbdcc6c1dfecd4f8"
+  },
+  "NC-WHALICACUP-B": {
+    "title": "Whalica Cup (Round 2) B. 华黎卡的排列构造（构造）",
+    "source": "https://zhuanlan.zhihu.com/p/2006913292984149497",
+    "author": "孤注一智",
+    "date": "2026-02-17",
+    "oj": "牛客",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/128674/B",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1006a6c3bcfffe290b58640083be3a16c48e0d25c190052b5823ef9e388f6b35",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC-WHALICACUP-B__post.cpp",
+    "codeHash": "a30834e5b31f198a05b55a25fb6077c255b3089a33d8b09a288692de2a81b365"
+  },
+  "CF2195H": {
+    "title": "Codeforces Round 1080 (Div. 3) H. Codeforces Heuristic Contest 001（构造）",
+    "source": "https://zhuanlan.zhihu.com/p/2006910894211355318",
+    "author": "孤注一智",
+    "date": "2026-02-17",
+    "oj": "Codeforces",
+    "tags": [
+      "构造"
+    ],
+    "url": "https://codeforces.com/contest/2195/problem/H",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f461fcd34347b53ff54fc69fb757eaf8178496e29bb5f68191f6ac550f30a2b9",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2195H__post.cpp",
+    "codeHash": "26bc211b4c7a1c801a97012243cda9b1c50aa6bf9c2188bf2f662f264daa4dfc"
+  },
+  "CF1715E": {
+    "title": "Long Way Home",
+    "source": "https://zhuanlan.zhihu.com/p/2006899847589011664",
+    "author": "孤注一智",
+    "date": "2026-02-17",
+    "oj": "Codeforces",
+    "tags": [
+      "斜率优化",
+      "最短路"
+    ],
+    "url": "https://codeforces.com/contest/1715/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "8222f18d9874c6ce2c94cfbb4b61f408fcf4f3179c7ea0017a3ef8d7ac733f42",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1715E__post.cpp",
+    "codeHash": "b30be037f39b438fd993b17d2806ce4c8138c72d7621b07d23e9d8eb789d3ad8"
+  },
+  "ABC444F": {
+    "title": "AtCoder Beginner Contest 444 F. Half and Median（二分中位数+贪心）",
+    "source": "https://zhuanlan.zhihu.com/p/2004019793183913890",
+    "author": "孤注一智",
+    "date": "2026-02-09",
+    "oj": "AtCoder",
+    "tags": [
+      "二分中位数",
+      "贪心"
+    ],
+    "url": "https://atcoder.jp/contests/abc444/tasks/abc444_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b9ddea56ac0b3c65fb7b27caeb5f5b4f14021f256d755c9fc11812a9f57fd776",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC444F__post.cpp",
+    "codeHash": "7cf22248e533d3686a83a0f4be9faf3f006a4a9c0eb36207050f3e94b0ecd5e6"
+  },
+  "NC-HANJIA2-G": {
+    "title": "2026牛客寒假算法基础集训营2 G. 宝藏拾取（treap模板题）",
+    "source": "https://zhuanlan.zhihu.com/p/2003994131131814542",
+    "author": "孤注一智",
+    "date": "2026-02-09",
+    "oj": "牛客",
+    "tags": [
+      "treap模板题"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "dddefd3da8e418ddcc8434bac0cd10082676a76a696839161e2b0f3035fc287d",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC-HANJIA2-G__post.cpp",
+    "codeHash": "dec843ed1adb546af6639264c52b6ae1f50c5ba2b419bcef9742e4fe2cd7b02b"
+  },
+  "ABC444G": {
+    "title": "AtCoder Beginner Contest 444 G. Kyoen（高斯素数）",
+    "source": "https://zhuanlan.zhihu.com/p/2003965783416525150",
+    "author": "孤注一智",
+    "date": "2026-02-09",
+    "oj": "AtCoder",
+    "tags": [
+      "高斯素数"
+    ],
+    "url": "https://atcoder.jp/contests/abc444/tasks/abc444_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "2cd35d07cc596234611853eb34f663be6e25ff9ae32388734d6ccc98c0778984",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC444G__post.cpp",
+    "codeHash": "16ef0d85c28be8b9b9a952fcf14142fb35f8c900459eeee594ddcb5e022934d9"
+  },
+  "ZHIHU-2001475178547414449": {
+    "title": "关于斜率优化的两种理解方式",
+    "source": "https://zhuanlan.zhihu.com/p/2001475178547414449",
+    "author": "孤注一智",
+    "date": "2026-02-02",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "aed8bddf0e73bc46b0bb57f3a2859701a83821221416993d65b353be0a290832",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "ABC443G": {
+    "title": "Denso Create Programming Contest 2026（AtCoder Beginner Contest 443）G.Another Mod of Linear Problem类欧",
+    "source": "https://zhuanlan.zhihu.com/p/2001472680046646143",
+    "author": "孤注一智",
+    "date": "2026-02-02",
+    "oj": "AtCoder",
+    "tags": [],
+    "url": "https://atcoder.jp/contests/abc443/tasks/abc443_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "22c7a6064019c56a2359045dfffca01f69402131b20d9454f8565bbd1a92fafc",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC443G__post.cpp",
+    "codeHash": "22860e3f52c9fe1b8f1e2cfc5fda8de5d0c69f4f5bacecf769b45128b2f3dacd"
+  },
+  "CF1545B": {
+    "title": "Codeforces Round 732 (Div. 1) B. AquaMoon and Chess（组合数学好题）",
+    "source": "https://zhuanlan.zhihu.com/p/1998964008162719584",
+    "author": "孤注一智",
+    "date": "2026-01-26",
+    "oj": "Codeforces",
+    "tags": [
+      "组合数学好题"
+    ],
+    "url": "https://codeforces.com/contest/1545/problem/B",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b59a516384a653032ed673c128547f6f0667ad71d27de94e470a82c9537a5c1a",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1545B__post.cpp",
+    "codeHash": "5fb1a654e63b4c2680b3196fe413bc471e486e0d1528c32f112a15c4a55287d1"
+  },
+  "CF1824B2": {
+    "title": "Codeforces Round 872 (Div. 1) B2. LuoTianyi and the Floating Islands (Hard Version)（期望线性性）",
+    "source": "https://zhuanlan.zhihu.com/p/1998953643836196578",
+    "author": "孤注一智",
+    "date": "2026-01-26",
+    "oj": "Codeforces",
+    "tags": [
+      "期望线性性"
+    ],
+    "url": "https://codeforces.com/contest/1824/problem/B2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d1831094d9159f2bbf97da5aeb8756dd1b3561d75abd35ad985e085338026cbb",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1824B2__post.cpp",
+    "codeHash": "30b75fae4f1dc3fcbc00cab2b26999f43ad6aabd1b935ffd63e00bcede62bd5d"
+  },
+  "CF2193H": {
+    "title": "Codeforces Round 1076 (Div. 3) H. Remove the Grail Tree（奇偶性分析 拓扑排序）",
+    "source": "https://zhuanlan.zhihu.com/p/1998948533118719220",
+    "author": "孤注一智",
+    "date": "2026-01-26",
+    "oj": "Codeforces",
+    "tags": [
+      "奇偶性分析",
+      "拓扑排序"
+    ],
+    "url": "https://codeforces.com/contest/2193/problem/H",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e5a1b796c74b53b7d5d3b90f03d6a0f4b4005783b908e66afabbe44ecbede11a",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2193H__post.cpp",
+    "codeHash": "e57f42ac98c27a98a4d18a0d16244c8cb3e7120973bb584df9a2cc8b850f3dbf"
+  },
+  "CF1770C": {
+    "title": "Good Bye 2022: 2023 is NEAR C. Koxia and Number Theory（鸽巢原理/中国剩余定理）",
+    "source": "https://zhuanlan.zhihu.com/p/1998812729100763658",
+    "author": "孤注一智",
+    "date": "2026-01-25",
+    "oj": "Codeforces",
+    "tags": [
+      "鸽巢原理",
+      "中国剩余定理"
+    ],
+    "url": "https://codeforces.com/contest/1770/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "63febf6902e85c22a875e8d48a37aee2d20398bd4063311c33557c2373f41966",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1770C__post.cpp",
+    "codeHash": "cdee7e4162c1a6c9ed61c5445837ad01972ae189f72e7b0b8597b66981f9e246"
+  },
+  "CF2189E": {
+    "title": "Codeforces Round 1075 (Div. 2) E. Majority Wins?（分类讨论/dp）",
+    "source": "https://zhuanlan.zhihu.com/p/1998785626514952419",
+    "author": "孤注一智",
+    "date": "2026-01-25",
+    "oj": "Codeforces",
+    "tags": [
+      "分类讨论",
+      "dp"
+    ],
+    "url": "https://codeforces.com/contest/2189/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "81da94f8f2a7f070b877b362ee383b4f1f838ae3f708d79760fc54b5d4002690",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2189E__post.cpp",
+    "codeHash": "5d17a1d50ea4f54abaebc249def193b5b036832dd866d59ddd7c338718689163"
+  },
+  "CF2190D": {
+    "title": "Codeforces Round 1073 (Div. 1) D. Prufer Vertex（prufer序列性质 cayley森林公式）",
+    "source": "https://zhuanlan.zhihu.com/p/1996429909619385965",
+    "author": "孤注一智",
+    "date": "2026-01-19",
+    "oj": "Codeforces",
+    "tags": [
+      "prufer序列性质",
+      "cayley森林公式"
+    ],
+    "url": "https://codeforces.com/contest/2190/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ebd20d4f31b4d12ea67ecd4dfba6d43cef753a429643b2c1c43229c05383b676",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2190D__post.cpp",
+    "codeHash": "586edfcabf13e50efce12b4e7b26c3eed2729ed13bb876064f6c4385fffb1d96"
+  },
+  "CF2190C": {
+    "title": "Codeforces Round 1073 (Div. 1) C. Comparable Permutations（交互题 归并排序 next_permutation）",
+    "source": "https://zhuanlan.zhihu.com/p/1996426455169643158",
+    "author": "孤注一智",
+    "date": "2026-01-19",
+    "oj": "Codeforces",
+    "tags": [
+      "交互题",
+      "归并排序"
+    ],
+    "url": "https://codeforces.com/contest/2190/problem/C",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d2737e9e750daa27c02ccf4524d35bac1ca8d59f293287603e275970a8a34864",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2190C__post.cpp",
+    "codeHash": "8084467972f62dc251ed912e6e5ef19da0e39584c7df4cb522c1e40649ff0b60"
+  },
+  "CF2185H": {
+    "title": "Codeforces Round 1074 (Div. 4) H. BattleCows 2（思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/1996419539848689062",
+    "author": "孤注一智",
+    "date": "2026-01-19",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题"
+    ],
+    "url": "https://codeforces.com/contest/2185/problem/H",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f648d0a6e9c4814c040a77a31a0224ad2f88ce65a50687fcf029cec612704169",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2185H__post.cpp",
+    "codeHash": "57c2100923b4ced3210ea598235afbc931bc8c384b52a0045e7b798351fa609f"
+  },
+  "ZHIHU-1993882841130500955": {
+    "title": "USACO2026JAN Silver",
+    "source": "https://zhuanlan.zhihu.com/p/1993882841130500955",
+    "author": "孤注一智",
+    "date": "2026-01-18",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7669610dee54cf932264bbdf2e0b5d81383ba0100f2019ba4af63415dfc63364",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "ZHIHU-1993878631089459350": {
+    "title": "USACO2026JAN Bronze",
+    "source": "https://zhuanlan.zhihu.com/p/1993878631089459350",
+    "author": "孤注一智",
+    "date": "2026-01-18",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f349b108bd24b16fab43bc44bef0e33516a0b13b72916d2fa0730dc23cb1a56b",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF2183D2": {
+    "title": "Hello 2026 D2. Tree Coloring (Hard Version)（思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/1993489912670999788",
+    "author": "孤注一智",
+    "date": "2026-01-11",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题"
+    ],
+    "url": "https://codeforces.com/contest/2183/problem/D2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "01bc6b8e374a3050a398e03d5f591c9a3ec0cdf0bda7ff74eda1cb9daba12b3d",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2183D2__post.cpp",
+    "codeHash": "10c0510dec460b7d58be2a7a6c29c0e5cd222a1958a614b0adaad6f9f9d2eb79"
+  },
+  "CAMPUS-SSDUT2025-SILLY_TREE": {
+    "title": "2025-2026学年大连理工大学开发区校区程序设计竞赛新生赛 H. Silly Tree（树生成函数）",
+    "source": "https://zhuanlan.zhihu.com/p/1993449125333730729",
+    "author": "孤注一智",
+    "date": "2026-01-11",
+    "oj": "XCPC",
+    "tags": [
+      "树生成函数"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1a0ba94f500be039ca1ec7a9c9db5da4b1cddfeeea2c42b392aada833848ab19",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF2157F": {
+    "title": "Git Gud",
+    "source": "https://zhuanlan.zhihu.com/p/1990976739988480540",
+    "author": "孤注一智",
+    "date": "2026-01-04",
+    "oj": "Codeforces",
+    "tags": [
+      "构造",
+      "同余"
+    ],
+    "url": "https://codeforces.com/contest/2157/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e8c4e57c3404ea0629d57e9987580e58ad90710c2c95e1dcccfb2cd732f50f88",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2157F__post.cpp",
+    "codeHash": "a5cfa80098b69dc5ef75e5467483b40fad2a31ed7d5650b3c18ed916e71e5ee4"
+  },
+  "CF2170E": {
+    "title": "Educational Codeforces Round 185 (Rated for Div. 2) E. Binary Strings and Blocks（dp）",
+    "source": "https://zhuanlan.zhihu.com/p/1990936018229142397",
+    "author": "孤注一智",
+    "date": "2026-01-04",
+    "oj": "Codeforces",
+    "tags": [
+      "动态规划"
+    ],
+    "url": "https://codeforces.com/contest/2170/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d25714aee412c6c98cde67168ccfe899dbe5ea10e91b1f3773cf67d4b04912af",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2170E__post.cpp",
+    "codeHash": "a957ea7977fbdfe3298c30ba0979eb787705ade82efa4fef2cbe5fb88ecd50e2"
+  },
+  "CF2176F": {
+    "title": "Omega Numbers",
+    "source": "https://zhuanlan.zhihu.com/p/1990905858247381851",
+    "author": "孤注一智",
+    "date": "2026-01-03",
+    "oj": "Codeforces",
+    "tags": [
+      "线性/计数 DP",
+      "GCD",
+      "经典容斥"
+    ],
+    "url": "https://codeforces.com/contest/2176/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "563640451f7b13e508973a2da0ab599782f39672f4b976852cda91ea7d6ed346",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2176F__post.cpp",
+    "codeHash": "8a0f9db536dafe0df8d8036ec01baf8a5721f4a6279d64d79004ae52ced965a6"
+  },
+  "CF2180E": {
+    "title": "Codeforces Global Round 31 (Div. 1 + Div. 2) E. No Effect XOR（思维题 计数 二进制位递归）",
+    "source": "https://zhuanlan.zhihu.com/p/1990818936183337091",
+    "author": "孤注一智",
+    "date": "2026-01-03",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "计数",
+      "二进制位递归"
+    ],
+    "url": "https://codeforces.com/contest/2180/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6770d991c2bdfa44a038066efe8b0fd697da290559452f020de502db68eb3e39",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2180E__post.cpp",
+    "codeHash": "18b18d29ef05ffacf5d15233f330a9c22a44bf931ca8db6d5d10f3368e8e61b7"
+  },
+  "CAMPUS-BCPC2025-K": {
+    "title": "BCPC2025预赛 K. Forgotten（点分治+01字典树）",
+    "source": "https://zhuanlan.zhihu.com/p/1990603884952049250",
+    "author": "孤注一智",
+    "date": "2026-01-03",
+    "oj": "XCPC",
+    "tags": [
+      "点分治",
+      "01字典树"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "a0b8aa37285d7818e1bc92c99d4444432e78934cf928bdba54f7c835cf8d00ae",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CAMPUS-BCPC2025-K__post.cpp",
+    "codeHash": "d1693cabf0ff16a93fd8686e37d3ce07b9e1649ba304cc48922c61aa34cf38c1"
+  },
+  "CAMPUS-BCPC2025-I": {
+    "title": "BCPC2025预赛 I.Euler（线段树分治+可撤销并查集）",
+    "source": "https://zhuanlan.zhihu.com/p/1990602877870286834",
+    "author": "孤注一智",
+    "date": "2026-01-03",
+    "oj": "XCPC",
+    "tags": [
+      "线段树分治",
+      "可撤销并查集"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6d131bd3c79c55f477c5852aad8ec82824e0ed4f7af1bc294fd0fcb2085562e8",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CAMPUS-BCPC2025-I__post.cpp",
+    "codeHash": "f97eae0e6e7db82482eed064253fdaebccdf8f3d37bd2f709927ad7c327f5ace"
+  },
+  "ZHIHU-1990531362378245409": {
+    "title": "Educational Codeforces Round 186 (Rated for Div. 2) F. Christmas Reindeer（思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/1990531362378245409",
+    "author": "孤注一智",
+    "date": "2026-01-02",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "79849028660a9e5e53bd48d6382b8bae5bb69c56292c58e6a057d72c9ac39ad4",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CAMPUS-DALIANHAISHI-A": {
+    "title": "2025年大连海事大学程序设计竞赛 A. Noita（模拟）",
+    "source": "https://zhuanlan.zhihu.com/p/1983680791411171390",
+    "author": "孤注一智",
+    "date": "2025-12-14",
+    "oj": "XCPC",
+    "tags": [
+      "模拟"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/125351/A",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "585c19141cf33a9fddfa9a83442935cd54cbddab3613a505d60c14b02b7c6a5c",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CAMPUS-DALIANHAISHI-A__post.py",
+    "codeHash": "6125620457aadc898a01b8d7757575a2974ba6b5a541b553cb668a8f3bc90521"
+  },
+  "CSP202509-AUTHOR": {
+    "title": "第三十九次CSP认证 CSP202509 造题计划（下）（Author）（满分做法 wqs二分+反悔贪心）",
+    "source": "https://zhuanlan.zhihu.com/p/1956313109221343654",
+    "author": "孤注一智",
+    "date": "2025-10-08",
+    "oj": "CSP",
+    "tags": [
+      "满分做法",
+      "wqs二分",
+      "反悔贪心"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "1dbd99d3e797ebf7937a0ed2c0e837a5a34104297aeaec41b10b4896cf9cad7e",
+    "summary": "原文存档",
+    "file": "csp/solutions/CSP202509-AUTHOR__post.cpp",
+    "codeHash": "02c16464e9059376b16fc3670560afcf94af4135ddb7c8b1e1fd08cb99d99757"
+  },
+  "UCUP-S3-28-C": {
+    "title": "The 3rd Universal Cup. Stage 28: Haidian Huangzhuang C. Currency（最小割）",
+    "source": "https://zhuanlan.zhihu.com/p/21080741587",
+    "author": "孤注一智",
+    "date": "2025-02-03",
+    "oj": "XCPC",
+    "tags": [
+      "最小割"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5b07fc0a3dcdb6085816abd5fc195c16a6ee296576164867c2ceb100ad245e1a",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/UCUP-S3-28-C__post.cpp",
+    "codeHash": "3b8517c63738914187ba259e3660d91555c4efa4f6f6dd3bede8f4b46b1c4dec"
+  },
+  "ABC391G": {
+    "title": "Many LCS",
+    "source": "https://zhuanlan.zhihu.com/p/21079011670",
+    "author": "孤注一智",
+    "date": "2025-02-03",
+    "oj": "AtCoder",
+    "tags": [
+      "状态压缩 DP",
+      "LCS 数组性质",
+      "自动机式转移"
+    ],
+    "url": "https://atcoder.jp/contests/abc391/tasks/abc391_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "72fd4b0cfed6f19232e096a9774ac9bfd61bc92c3b5e62dfb72440d2fb399734",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC391G__post.cpp",
+    "codeHash": "74bde5efaa437a659643c1528aef525df5d6bda211470516ad971633993a61e4"
+  },
+  "BD202433": {
+    "title": "2024百度之星决赛 BD202433. 路径规划（树形dp）",
+    "source": "https://zhuanlan.zhihu.com/p/20845724622",
+    "author": "孤注一智",
+    "date": "2025-01-31",
+    "oj": "XCPC",
+    "tags": [
+      "树形dp"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "236b8d4b870aedce6f444feda22d33808ad9936e13fb67057e8e4b3803fdbe32",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/BD202433__post.cpp",
+    "codeHash": "99385f8c2487d8d12e86b42b35f6a35ed0193897393fd9ca7e8cebaf2e4d4a55"
+  },
+  "CF526F": {
+    "title": "ZeptoLab Code Rush 2015 F. Pudding Monsters（分治 单调性）",
+    "source": "https://zhuanlan.zhihu.com/p/17828438612",
+    "author": "孤注一智",
+    "date": "2025-01-12",
+    "oj": "Codeforces",
+    "tags": [
+      "分治",
+      "单调性"
+    ],
+    "url": "https://codeforces.com/contest/526/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9795099fc3de89d2b6c9a67873cd59ba9ee4a71a5d96362995c375cf09b5e197",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF526F__post.cpp",
+    "codeHash": "6be36a51976a96803178db9abe730da952610207df8fcc7f9c07095774c3df36"
+  },
+  "CF2057E2": {
+    "title": "Hello 2025 E2. Another Exercise on Graphs (hard version)（floyd 并查集 思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/16551708208",
+    "author": "孤注一智",
+    "date": "2025-01-06",
+    "oj": "Codeforces",
+    "tags": [
+      "floyd",
+      "并查集",
+      "思维题"
+    ],
+    "url": "https://codeforces.com/contest/2057/problem/E2",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c77a169fe82f39421ded659bd06b008f9d09c7edad414d48a3721827ce0a390a",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2057E2__post.cpp",
+    "codeHash": "5f8eaebd19b1e87e8b16af065b76797fd0706b72bc3f49719b746c8f174bbb64"
+  },
+  "CF2039E": {
+    "title": "Shohag Loves Inversions",
+    "source": "https://zhuanlan.zhihu.com/p/16504033556",
+    "author": "孤注一智",
+    "date": "2025-01-05",
+    "oj": "Codeforces",
+    "tags": [
+      "线性 DP",
+      "组合数学",
+      "逆序对计数"
+    ],
+    "url": "https://codeforces.com/contest/2039/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "fa96c3cc056352d86521c3be481f05adf31bf9b2af2c0d3f3888638dbea08e03",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2039E__post.cpp",
+    "codeHash": "79f664df8f0085d8ce5a73732a486724f2a0b697f25bba42e1e63724e340c058"
+  },
+  "CF2049F": {
+    "title": "Codeforces Round 994 (Div. 2) F. MEX OR Mania（离线 并查集 优雅的暴力）",
+    "source": "https://zhuanlan.zhihu.com/p/16501631601",
+    "author": "孤注一智",
+    "date": "2025-01-05",
+    "oj": "Codeforces",
+    "tags": [
+      "离线",
+      "并查集",
+      "优雅的暴力"
+    ],
+    "url": "https://codeforces.com/contest/2049/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "07d9893b6ad6159be66a2ea1e74d4c7eeff6c0ceae56abeace602aa84dea7608",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2049F__post.cpp",
+    "codeHash": "9330e2039f4aaf6a8bef83cf236e71fd2b556b04d8595187ef99d99c835248d4"
+  },
+  "P11487": {
+    "title": "洛谷P11487 「Cfz Round 5」Gnirts 10（组合数学思维题）",
+    "source": "https://zhuanlan.zhihu.com/p/15368782570",
+    "author": "孤注一智",
+    "date": "2024-12-30",
+    "oj": "洛谷",
+    "tags": [
+      "组合数学思维题"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P11487",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "72d13d36a2870d54ebf675458b76f2ffedd55bdfbf30bd4cd37f1a4f739d7427",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P11487__post.cpp",
+    "codeHash": "67a112da491fc4c7349b331375919d8bf5206108e7a6b6cfc200eff25abf24bd"
+  },
+  "ZHIHU-14071308552": {
+    "title": "SYSU Collegiate Programming Contest 2024 (SYSUCPC 2024), Final（8/9/13）",
+    "source": "https://zhuanlan.zhihu.com/p/14071308552",
+    "author": "孤注一智",
+    "date": "2024-12-29",
+    "oj": "XCPC",
+    "tags": [],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7f807ec33bbf54b7b17e466238817ea38816a421e7de3b6aff9dbc5b9539bb3a",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "P11453": {
+    "title": "洛谷P11453 [USACO24DEC] Deforestation S（贪心+扫描线思想）",
+    "source": "https://zhuanlan.zhihu.com/p/12790990693",
+    "author": "孤注一智",
+    "date": "2024-12-29",
+    "oj": "洛谷",
+    "tags": [
+      "贪心",
+      "扫描线思想"
+    ],
+    "url": "https://www.luogu.com.cn/problem/P11453",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7d47667a39537bb726b3c349ea8fb6386c29fb7326af38b0c9d7468dad4e0c21",
+    "summary": "原文存档",
+    "file": "luogu/solutions/P11453__post.cpp",
+    "codeHash": "48decd4e3f98a51342700c6d94d16f4a626d1fec694971754710823bbb496b44"
+  },
+  "ABC231G": {
+    "title": "Balls in Boxes",
+    "source": "https://zhuanlan.zhihu.com/p/14748125814",
+    "author": "孤注一智",
+    "date": "2024-12-26",
+    "oj": "AtCoder",
+    "tags": [
+      "概率",
+      "期望 DP",
+      "盒子模型"
+    ],
+    "url": "https://atcoder.jp/contests/abc231/tasks/abc231_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "8be3bde40f774f0e1339e93fa1709ef24413017c21ac7695918ea809e5399cc5",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC231G__post.cpp",
+    "codeHash": "8e93021fb795b29308faaa244f4636dbc66c05dbc13e9eafb56ceb13157e76bb"
+  },
+  "ICPC-HONGKONG2024-H": {
+    "title": "The 2024 ICPC Asia Hong Kong Regional Contest H. Mah-jong（dfs+状态映射+离线）",
+    "source": "https://zhuanlan.zhihu.com/p/14071203364",
+    "author": "孤注一智",
+    "date": "2024-12-23",
+    "oj": "ICPC",
+    "tags": [
+      "dfs",
+      "状态映射",
+      "离线"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c3c9747c830e0e8e535e0407eaee4352ba9cefa831ed3d0a89cef23b83d5d4cf",
+    "summary": "原文存档",
+    "file": "icpc/solutions/ICPC-HONGKONG2024-H__post.cpp",
+    "codeHash": "49d89f3a5deef1c9fb7ce11dd75b35fc431d46f637c3506110e81e27e1c436bf"
+  },
+  "CF2041H": {
+    "title": "2024 ICPC Asia Taichung Regional Contest H. Sheet Music（dp+组合数学）",
+    "source": "https://zhuanlan.zhihu.com/p/13958779430",
+    "author": "孤注一智",
+    "date": "2024-12-22",
+    "oj": "Codeforces",
+    "tags": [
+      "dp",
+      "组合数学"
+    ],
+    "url": "https://codeforces.com/contest/2041/problem/H",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f51fe2c6c60bcf831d325522a3817c65eca3cdfc7616e0c18c41d94840e91372",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2041H__post.cpp",
+    "codeHash": "15ae87f0b31e249f97864c833dd743f2dfcf2c88036950e417cfac1f46c4a302"
+  },
+  "CF105588G": {
+    "title": "GCD",
+    "source": "https://zhuanlan.zhihu.com/p/13958375418",
+    "author": "孤注一智",
+    "date": "2024-12-22",
+    "oj": "Codeforces",
+    "tags": [
+      "线性 DP",
+      "DFS",
+      "GCD"
+    ],
+    "url": "https://codeforces.com/gym/105588/problem/G",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "0cf98c628f9a0db50bc0cb2f5ce6510bc8c60ea737e6960229e33171ec6fd652",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF105588G__post.cpp",
+    "codeHash": "07b492da4bfa13709f49496be73c72b845bf19cd667dbf4583fe4fbd7758707d"
+  },
+  "ABC384G": {
+    "title": "Toyota Programming Contest 2024#12（AtCoder Beginner Contest 384）G. Abs Sum（树状数组+二维莫队）",
+    "source": "https://zhuanlan.zhihu.com/p/13956563508",
+    "author": "孤注一智",
+    "date": "2024-12-22",
+    "oj": "AtCoder",
+    "tags": [
+      "树状数组",
+      "二维莫队"
+    ],
+    "url": "https://atcoder.jp/contests/abc384/tasks/abc384_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "77f88e5def662d5f5945a306000da147f1d3c30fd19d543f96aa271b1a0f1cbc",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC384G__post.cpp",
+    "codeHash": "a89cbd6e9147b6d502abad11c3fcf1159c7098b90ace3beeb799496523dbe1c7"
+  },
+  "CAMPUS-PKU-DS2024-D": {
+    "title": "北京大学 2024 年《数据结构与算法A（实验班）》期末考试 D. 最小生成树（线段树随机化哈希+二分+并查集）",
+    "source": "https://zhuanlan.zhihu.com/p/13955315451",
+    "author": "孤注一智",
+    "date": "2024-12-22",
+    "oj": "XCPC",
+    "tags": [
+      "线段树随机化哈希",
+      "二分",
+      "并查集"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7fcb4456d59393a9b86f222a14c2ba4fd3a94bb6629a129f708ba205a475f9c2",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/CAMPUS-PKU-DS2024-D__post.cpp",
+    "codeHash": "1443c65a451e4521d91df0461bbd529cd3ed0cd02a3b4942529d249855496c64"
+  },
+  "ABC385G": {
+    "title": "Counting",
+    "source": "https://zhuanlan.zhihu.com/p/13949808866",
+    "author": "孤注一智",
+    "date": "2024-12-22",
+    "oj": "AtCoder",
+    "tags": [
+      "分治",
+      "NTT"
+    ],
+    "url": "https://atcoder.jp/contests/abc385/tasks/abc385_g",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9d094cf3407eb23f0be23ca809b2f09ce7a8d8d84bfe20e3ad90de9ff0be4eaa",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC385G__post.cpp",
+    "codeHash": "93d973100833e2ebda644b740d2b878a08c0947577d1bb0db499bf0b22e19715"
+  },
+  "CF1830B": {
+    "title": "Codeforces Round 875 (Div. 1) B. The BOSS Can Count Pairs（思维题 根号分治 补写法）",
+    "source": "https://zhuanlan.zhihu.com/p/1493911988",
+    "author": "孤注一智",
+    "date": "2024-12-22",
+    "oj": "Codeforces",
+    "tags": [
+      "思维题",
+      "根号分治",
+      "补写法"
+    ],
+    "url": "https://codeforces.com/contest/1830/problem/B",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "f5ab6e5129c34ba83e87bcef7404a0363bfe4aff8d97bd26e60f441b2516bf74",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1830B__post.cpp",
+    "codeHash": "d3959cf4f15e95032f411983ff6b2284c1c26571a23e94b7a48a5b3cdca39105"
+  },
+  "HDU6289": {
+    "title": "寻宝游戏",
+    "source": "https://zhuanlan.zhihu.com/p/12794712918",
+    "author": "孤注一智",
+    "date": "2024-12-16",
+    "oj": "HDU",
+    "tags": [
+      "线性 DP",
+      "背包 DP",
+      "网格"
+    ],
+    "url": "https://acm.hdu.edu.cn/showproblem.php?pid=6289",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "e6d306318cb593d71f4863c22257ca62f5a1ece9971b56bb38c3c3e82db62a45",
+    "summary": "原文存档",
+    "file": "hdu/solutions/HDU6289__post.cpp",
+    "codeHash": "e779a6c3587e8df96e3c49604a054675c26310033c3fafe2e4cd262982cb5542"
+  },
+  "QOJ9110": {
+    "title": "Zayin and Tree",
+    "source": "https://zhuanlan.zhihu.com/p/12793542634",
+    "author": "孤注一智",
+    "date": "2024-12-16",
+    "oj": "QOJ",
+    "tags": [
+      "树",
+      "松弛",
+      "复杂度分析"
+    ],
+    "url": "https://qoj.ac/problem/9110",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6174af0bfb8c7b4f1cbb65887176953b71db474e50f1cd7d91288c70a9463dbb",
+    "summary": "原文存档",
+    "file": "qoj/solutions/QOJ9110__post.cpp",
+    "codeHash": "ea1340da5d91190c681e1d772c55124f14c706a04fce0fb4eb27f8bef175690a"
+  },
+  "U513711": {
+    "title": "第36次CCF计算机软件能力认证 E. 梦魔（笛卡尔树+单调栈）",
+    "source": "https://zhuanlan.zhihu.com/p/12791587145",
+    "author": "孤注一智",
+    "date": "2024-12-16",
+    "oj": "洛谷",
+    "tags": [
+      "笛卡尔树",
+      "单调栈"
+    ],
+    "url": "https://www.luogu.com.cn/problem/U513711",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "150a57b716f1edae1c3e6b32be3070655d6a13146dcb55714d8e08846c7a8684",
+    "summary": "原文存档",
+    "file": "luogu/solutions/U513711__post.cpp",
+    "codeHash": "7894e7302e708ca4cceab9bdaaf02634a6c56a6bf705427736efdc1f8ae6829a"
+  },
+  "CF104128E": {
+    "title": "The 2022 ICPC Asia Nanjing Regional Contest E. Color the Tree（长链剖分+st表）",
+    "source": "https://zhuanlan.zhihu.com/p/12641727963",
+    "author": "孤注一智",
+    "date": "2024-12-14",
+    "oj": "Codeforces",
+    "tags": [
+      "长链剖分",
+      "st表"
+    ],
+    "url": "https://codeforces.com/gym/104128/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d213e72f5993f6dbb41a41ce42a383a5ec6e1b5776d6b9da45470f403a5ba1c8",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF104128E__post.cpp",
+    "codeHash": "1e27f1305aab454e7b64c1b5566e7a6cec7c09c73c69b1233b3e977c2536c0e9"
+  },
+  "UCUP-S3-14-E": {
+    "title": "The 3rd Universal Cup. Stage 14: Harbin E. Marble Race（枚举+回滚背包）",
+    "source": "https://zhuanlan.zhihu.com/p/7417395552",
+    "author": "孤注一智",
+    "date": "2024-11-18",
+    "oj": "XCPC",
+    "tags": [
+      "枚举",
+      "回滚背包"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "5e369f2cd46812426ea42683f9d891519ab28aab5b581840a24423438b3759b4",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/UCUP-S3-14-E__post.cpp",
+    "codeHash": "94f15a87504a26b144006b20d1702401aef5ebd96e34318c0875ed30579a6738"
+  },
+  "UCUP-S3-17-E": {
+    "title": "The 3rd Universal Cup. Stage 17: Jinan E. The Chariot（分类讨论 乱搞ac）",
+    "source": "https://zhuanlan.zhihu.com/p/7414847581",
+    "author": "孤注一智",
+    "date": "2024-11-18",
+    "oj": "XCPC",
+    "tags": [
+      "分类讨论",
+      "乱搞ac"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7bef2b2b1186771b81d4df9fc4a7c4167dc6097fdbdfc9100cdeaf6b5e7a1377",
+    "summary": "原文存档",
+    "file": "xcpc/solutions/UCUP-S3-17-E__post.py",
+    "codeHash": "58700b2641631d311fa246a097df09d0e8080cf9327c6688a48236823bb9109e"
+  },
+  "CF2028E": {
+    "title": "Codeforces Round 986 (Div. 2) E. Alice's Adventures in the Rabbit Hole（双吸收壁链上随机游走被吸收概率 树形dp）",
+    "source": "https://zhuanlan.zhihu.com/p/7264435971",
+    "author": "孤注一智",
+    "date": "2024-11-16",
+    "oj": "Codeforces",
+    "tags": [
+      "双吸收壁链上随机游走被吸收概率",
+      "树形dp"
+    ],
+    "url": "https://codeforces.com/contest/2028/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "b7702bb3146886b8055b2a34d555fe193bd86c31e2d23dfa4d99c694523f5327",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF2028E__post.cpp",
+    "codeHash": "d6b1ac87b6a05ecb7140efc0389548a9430dec5c5896aa92bc0ec4e21fb56203"
+  },
+  "ZHIHU-6082484994": {
+    "title": "Accepted极限代码巅峰赛 （补题 D哈希+dp E斐波那契数列+背包）",
+    "source": "https://zhuanlan.zhihu.com/p/6082484994",
+    "author": "孤注一智",
+    "date": "2024-11-10",
+    "oj": "XCPC",
+    "tags": [
+      "补题",
+      "D哈希",
+      "dp",
+      "E斐波那契数列",
+      "背包"
+    ],
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "39d6ec9b6979a2fbdc2dddc2c5e5db995c067436a7e3ff3b512882452b6d9871",
+    "summary": "原文存档",
+    "standalone": true
+  },
+  "CF105481H": {
+    "title": "2024 CCPC 辽宁省赛 · 划分数字等 H、I、K 补题",
+    "source": "https://zhuanlan.zhihu.com/p/6078125026",
+    "author": "孤注一智",
+    "date": "2024-11-10",
+    "oj": "Codeforces",
+    "tags": [
+      "数位 DP",
+      "数字划分",
+      "计数"
+    ],
+    "url": "https://codeforces.com/gym/105481/problem/H",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "de1719290805468eb79934071682201b94d413e0a929b65037e21da64a693c85",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF105481H__post.cpp",
+    "codeHash": "53863e867768c7547081a750945cfab1e8ab99abc20de1ffd9c1afaf2e31f82b"
+  },
+  "CF1778D": {
+    "title": "Flexible String Revisit",
+    "source": "https://zhuanlan.zhihu.com/p/2116350159",
+    "author": "孤注一智",
+    "date": "2024-10-20",
+    "oj": "Codeforces",
+    "tags": [
+      "概率",
+      "期望 DP",
+      "距离状态"
+    ],
+    "url": "https://codeforces.com/contest/1778/problem/D",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "9bca291a6c05ba749ce3900410db2245ae8dbca3f3a2fe3ef420514c1a759cef",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1778D__post.cpp",
+    "codeHash": "a65b0f4345c510a15c765086b1d3090c8ee7ec44fdc9a056fc8b765de26c4618"
+  },
+  "CF105386K": {
+    "title": "The 2024 ICPC Kunming Invitational Contest K. Permutation（交互 期望）",
+    "source": "https://zhuanlan.zhihu.com/p/855872221",
+    "author": "孤注一智",
+    "date": "2024-10-08",
+    "oj": "Codeforces",
+    "tags": [
+      "交互",
+      "期望"
+    ],
+    "url": "https://codeforces.com/gym/105386/problem/K",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "007a03fd7401ac8d7ab5f32d5c897c34c0c391cb81073c6dc7bc7dd3b3626b5a",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF105386K__post.cpp",
+    "codeHash": "4e7f68a100a60c7f03d5fe516e50d4e0e07df6b0f7eed29c155d7036f29bdd08"
+  },
+  "CF105386F": {
+    "title": "The 2024 ICPC Kunming Invitational Contest F. Collect the Coins（二分）",
+    "source": "https://zhuanlan.zhihu.com/p/855408954",
+    "author": "孤注一智",
+    "date": "2024-10-07",
+    "oj": "Codeforces",
+    "tags": [
+      "二分"
+    ],
+    "url": "https://codeforces.com/gym/105386/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "16ebe35278e938e749d05cd7c30ced9c8f4a6cb466bfbbbe7cf4ee1767c81501",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF105386F__post.cpp",
+    "codeHash": "bf38eedd0bc9d1dcfb2cabafb9ee6c0c8e766ca62d98873e0d8b7d381def17a2"
   }
 }
