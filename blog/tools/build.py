@@ -44,6 +44,10 @@ def main():
     legacy=read('legacy.json')
     articles=read('articles.json')
     links=read('links.json')
+    aliases=read('aliases.json')
+    for post in [*articles.values(),*links]:
+        keys=aliases.get(post.get('source'))
+        if keys:post['aliases']=keys
     activity=read('activity.json')
     catalog={}
     sources={}
@@ -82,6 +86,7 @@ def main():
             entry=catalog[key]
             if 'article' in entry:raise ValueError(f'{key} 已关联其他文章')
             entry.update(article=k,tags=x['tags'])
+            if x.get('aliases'):entry['aliases']=list(dict.fromkeys(entry.get('aliases',[])+x['aliases']))
             if x.get('file') in entry['files']:
                 entry['files'].remove(x['file'])
                 entry['files'].insert(0,x['file'])
@@ -115,6 +120,7 @@ def main():
             if x.get('url'):entry['url']=x['url']
             if 'article' in entry:continue
             entry['source']=x['source']
+            if x.get('aliases'):entry['aliases']=list(dict.fromkeys(entry.get('aliases',[])+x['aliases']))
             entry['tags']=x.get('tags',[])
         external.append(x)
     for x in catalog.values():

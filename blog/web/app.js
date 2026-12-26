@@ -62,9 +62,13 @@ function subTitle(s){
 }
 const verdict=s=>url(subURL(s),esc(s.row[5]),'verdict '+(s.row[5]==='AC'?'ok':''));
 const feed=rows=>rows.map(s=>`<div class="feeditem"><div>${subTitle(s)}<small>${s.cf?'Codeforces':'AtCoder'}　${s.time.slice(5)}</small></div>${verdict(s)}</div>`).join('');
+function labelID(p){
+ const ids=p.aliases||[];
+ return /^(CSDN|ZHIHU)-/.test(p.id)&&ids.length?ids.join(' / '):p.id
+}
 function articleRow(a,compact=false){
  const out=!a.ids,source=platform(a.source),p=problems.get(a.id);
- let body=`<div><span class="id">${esc(a.id)}</span><h3>${esc(a.title)}</h3> ${out&&!p?ico('arrow-up-right',15):''}</div>
+ let body=`<div><span class="id">${esc(labelID(a))}</span><h3>${esc(a.title)}</h3> ${out&&!p?ico('arrow-up-right',15):''}</div>
  ${!compact&&a.summary?`<p class="summary">${esc(a.summary)}</p>`:''}
  <div class="tags"><span class="oj">${esc(a.oj)}</span>${(a.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}${a.source?`<span>${source}${out?' 原文':''}</span>`:''}<time>${esc(a.date||'')}</time></div>`;
  return out&&!p?url(a.source,body,'listrow'):`<a class="listrow" href="#/problem/${enc(a.ids?.[0]||a.id)}">${body}</a>`;
@@ -185,7 +189,7 @@ function articleIndex(param){
  main.innerHTML=section('题解',`${db.articles.length} 篇站内题解 · ${db.links.length} 篇外站原文`)+`<div class="card pad">${field('搜索题号、题名、算法或平台',param.get('q')||'')}<div class="filters"><div class="flexfill" id="modes"></div><select aria-label="筛选标签" id="tags">${options(['全部标签',...labels],tag)}</select></div><div id="items"></div></div>`;
  function draw(){
  $('#modes').innerHTML=tabs({'全部':'全部','本站':'站内全文','CSDN':'CSDN','知乎':'知乎'},mode);
- let q=norm($('#query').value),a=all.filter(x=>(mode==='全部'||(mode==='本站'?x.ids:mode===platform(x.source)))&&(tag==='全部标签'||x.tags.includes(tag))&&norm([x.id,...(x.ids||[]),x.title,x.summary,x.oj,...x.tags,platform(x.source)].join(' ')).includes(q));
+ let q=norm($('#query').value),a=all.filter(x=>(mode==='全部'||(mode==='本站'?x.ids:mode===platform(x.source)))&&(tag==='全部标签'||x.tags.includes(tag))&&norm([x.id,...(x.ids||[]),...(x.aliases||[]),x.title,x.summary,x.oj,...x.tags,platform(x.source)].join(' ')).includes(q));
  page=Math.min(Math.max(1,Math.floor(page)),Math.ceil(a.length/25)||1);
  const params=new URLSearchParams();
  if($('#query').value)params.set('q',$('#query').value);
@@ -230,10 +234,10 @@ function searchIndex(param){
    if((only&&!p.article&&!p.source)||(oj!=='全部平台'&&p.oj!==oj)||(!needle&&!p.files.length&&!p.blocks&&!only)||(mode==='code'&&!p.files.length&&!p.blocks))continue;
    let score=needle?0:1,file=p.files[0],preview='',line=0,block='';
    if(needle&&mode!=='code'){
-    const keys=[p.id,...(p.aliases||[]),p.id.replace(/^CF/,''),...(p.files.map(f=>f.replace(/^[^/]+\//,'').replace(/\.\w+$/,'')))];
+    const keys=[p.id,...(p.aliases||[]).flatMap(k=>[k,k.replace(/^CF/,'')]),p.id.replace(/^CF/,''),...(p.files.map(f=>f.replace(/^[^/]+\//,'').replace(/\.\w+$/,'')))];
     if(key&&norm(p.id)===key)score=110;
     else if(key&&keys.some(k=>norm(k)===key))score=100;
-    else if(key&&norm(p.id).includes(key))score=70;
+    else if(key&&[p.id,...(p.aliases||[])].some(k=>norm(k).includes(key)))score=70;
     else if([p.title,p.oj,...(p.tags||[]),...p.files].some(t=>index(t)!==-1))score=45;
     else if(key&&p.files.some(t=>norm(t).includes(key)))score=30
    }
@@ -252,7 +256,7 @@ function searchIndex(param){
  }
  hits.sort((a,b)=>b.score-a.score);
  $('#results').innerHTML=`<div class="between"><h2>${needle?'搜索结果':'代码归档'}</h2><span class="muted">${sources?'':'正在加载源码 · '}${hits.length} 条</span></div>`+hits.slice((page-1)*20,page*20).map(({p,file,line,preview,block})=>{
- let info=`<div class="between"><div class="squeeze"><span class="id">${esc(p.id)}</span><b>${esc(p.title)}</b></div><span class="chip ${p.article||p.source?'green':''}">${p.article?(p.files.length||p.blocks?'代码 + 题解':'题解'):p.source?(p.files.length?'代码 + ':'')+platform(p.source):p.files.length?(p.files.length>1?p.files.length+' 份源码':'源码'):'OJ 提交 ↗'}</span></div><div class="fileinfo">${esc(p.oj)}　${esc(file||p.url||'')}</div>${preview}`;
+ let info=`<div class="between"><div class="squeeze"><span class="id">${esc(labelID(p))}</span><b>${esc(p.title)}</b></div><span class="chip ${p.article||p.source?'green':''}">${p.article?(p.files.length||p.blocks?'代码 + 题解':'题解'):p.source?(p.files.length?'代码 + ':'')+platform(p.source):p.files.length?(p.files.length>1?p.files.length+' 份源码':'源码'):'OJ 提交 ↗'}</span></div><div class="fileinfo">${esc(p.oj)}　${esc(file||p.url||'')}</div>${preview}`;
  return (p.files.length||p.article)?`<a class="listrow" href="#/problem/${enc(p.id)}${line?(block?'?block='+block:'?file='+enc(file))+'&line='+line:''}">${info}</a>`:url(p.source||p.sub,info,'listrow')
  }).join('')+(hits.length?pager(hits.length,page,20):empty('没有找到匹配内容。试试更短的关键词或切换搜索范围。'));
  bind('[data-page]',el=>{page=+el.dataset.page;show();scrollTo(0,0)})
@@ -333,12 +337,12 @@ function markdown(md,root,p,param){
  })
 }
 async function problem(id,param,token){
- const p=problems.get(id)||problems.get(articles.get(id)?.ids[0]);
+ const p=problems.get(id)||problems.get(articles.get(id)?.ids[0])||db.problems.find(x=>x.aliases?.includes(id));
  if(!p)return main.innerHTML=empty('没有找到该题号');
  const a=articles.get(p.article),asCode=p.files.length>0&&(!a||param.has('file')||param.get('view')==='code'),file=p.files.includes(param.get('file'))?param.get('file'):p.files[0];
  const base='#/problem/'+enc(p.id),src=a?.source||p.source;
- document.title=p.id+' '+p.title+' · '+title;
- main.innerHTML=`<div class="crumb"><a href="#/${a?'articles':'search'}">${ico('arrow-left',16)}${a?'题解':'代码归档'}</a> / ${esc(p.oj)} / ${esc(p.id)}</div>
+ document.title=labelID(p)+' '+p.title+' · '+title;
+ main.innerHTML=`<div class="crumb"><a href="#/${a?'articles':'search'}">${ico('arrow-left',16)}${a?'题解':'代码归档'}</a> / ${esc(p.oj)} / ${esc(labelID(p))}</div>
  <div class="sectionTitle"><div><h1>${esc(p.title)}</h1><div class="tags">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}${a?.date?esc(a.date):''}${(a?.format||a?.imported)==='richtext'?'<span>原文整理版</span>':''}</div></div><div class="actions">${url(problemURL(p),'原题 '+ico('arrow-up-right',14),'btn')}${url(src,platform(src)+' 原文 '+ico('arrow-up-right',14),'btn')}${a?`<a class="btn" href="content/${enc(a.id)}.md" download>${ico('download',15)} Markdown</a>`:''}</div></div>
  <div class="between bar" ${p.files.length?'':'hidden'}><div class="tabs">${a?`<a class="btn ${asCode?'':'primary'}" href="${base}">${ico('book-open',16)}题解</a>`:''}${p.files.length?`<a class="btn ${asCode?'primary':''}" href="${base}?view=code">${ico('code-xml',16)}源码 ${p.files.length}</a>`:''}
  ${a?.ids.length>1?a.ids.filter(k=>k!==p.id).map(k=>`<a class="btn" href="#/problem/${k}?view=code">${k} 源码</a>`).join(''):''}</div>
