@@ -322,10 +322,11 @@ function markdown(md,root,p,param){
   let t=el.textContent;
   if(/language-(cpp|c\+\+|python|py)\s*$/i.test(el.className)){
     const div=document.createElement('div'),name=p.id+(/language-py/i.test(el.className)?'.py':'.cpp');
-    block++;
-    const raw=original[block-1]?.[1];
+    const quoted=!!el.closest('blockquote');
+    if(!quoted)block++;
+    const raw=!quoted&&original[block-1]?.[1];
     if(raw&&raw.replace(/\s/g,'')===t.replace(/\s/g,''))t=raw;
-    const line=block===Number(param.get('block'))?Number(param.get('line')):0;
+    const line=!quoted&&block===Number(param.get('block'))?Number(param.get('line')):0;
     const filename=block>1?name.replace('.', '-'+block+'.'):name;
     div.innerHTML=codeBox(t,filename,line);wireCode(div,t,filename);el.parentElement.replaceWith(div)
   }
