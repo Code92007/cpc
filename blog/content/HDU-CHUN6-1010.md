@@ -16,7 +16,7 @@ gemini3.1pro
 
 我们构造二元多项式生成函数：
 
-$P(y, X) = \prod_{i=1}^{n} (1 + yX^{a_i})$
+$$P(y, X) = \prod_{i=1}^{n} (1 + yX^{a_i})$$
 
 ### 关键点解析
 
@@ -48,11 +48,11 @@ $P(y, X) = \prod_{i=1}^{n} (1 + yX^{a_i})$
 
 根据 XOR FWT 的定义式：
 
-$FWT(A)_j = \sum_{i=0}^{L-1} A_i \cdot (-1)^{popcount(i \text{ AND } j)}$
+$$FWT(A)_j = \sum_{i=0}^{L-1} A_i \cdot (-1)^{popcount(i \text{ AND } j)}$$
 
 在频率数组 `freq` 中，我们将满足 $popcount(i \text{ AND } j)$ 为偶数的数值出现次数记为 $E_j$，奇数记为 $O_j$。 则系数对应为 $1$ 和 $-1$：
 
-$FWT(freq)_j = 1 \cdot E_j + (-1) \cdot O_j = E_j - O_j$
+$$FWT(freq)_j = 1 \cdot E_j + (-1) \cdot O_j = E_j - O_j$$
 
 结合总数 $E_j + O_j = n$（数组长度），我们可以轻松解出 $E_j$。
 
@@ -60,15 +60,15 @@ $FWT(freq)_j = 1 \cdot E_j + (-1) \cdot O_j = E_j - O_j$
 
 根据 XOR IFWT 的逆变换公式：
 
-$IFWT(C)_i = \frac{1}{L} \sum_{j=0}^{L-1} C_j \cdot (-1)^{popcount(i \text{ AND } j)}$
+$$IFWT(C)_i = \frac{1}{L} \sum_{j=0}^{L-1} C_j \cdot (-1)^{popcount(i \text{ AND } j)}$$
 
 当我们需要求“异或和为 0”的方案数时，即计算 $i=0$ 的项：
 
-$Ans = IFWT(C)_0 = \frac{1}{L} \sum_{j=0}^{L-1} C_j \cdot (-1)^{popcount(0 \text{ AND } j)}$
+$$Ans = IFWT(C)_0 = \frac{1}{L} \sum_{j=0}^{L-1} C_j \cdot (-1)^{popcount(0 \text{ AND } j)}$$
 
 由于任何数与 0 做 AND 运算都是 0，且 $popcount(0) = 0$，故 $(-1)^0 = 1$。
 
-$Ans = \frac{1}{L} \sum_{j=0}^{L-1} C_j$
+$$Ans = \frac{1}{L} \sum_{j=0}^{L-1} C_j$$
 
 这就是“点值域所有元素之和除以长度”，即**算术平均值**。
 

@@ -30,7 +30,7 @@ gpt
 
 设 $\operatorname{lose}[j]$ 为选手 $j$ 已经输掉的场数。选手 $i$ 在上述假设下的最终胜场数为：
 
-$W=N-1-\operatorname{lose}[i].$
+$$W=N-1-\operatorname{lose}[i].$$
 
 为了让 $i$ 成为唯一冠军，其他所有选手的最终胜场数都必须不超过 $W-1$。
 
@@ -55,7 +55,7 @@ $W=N-1-\operatorname{lose}[i].$
 
 设 $P_j$ 表示选手 $j$。定义他的最终胜场上限：
 
-$\operatorname{cap}[j]= \begin{cases} W,&j=i,\\ \min\bigl(N-1-\operatorname{lose}[j],W-1\bigr),&j\ne i. \end{cases}$
+$$\operatorname{cap}[j]= \begin{cases} W,&j=i,\\ \min\bigl(N-1-\operatorname{lose}[j],W-1\bigr),&j\ne i. \end{cases}$$
 
 其中，$N-1-\operatorname{lose}[j]$ 是选手 $j$ 自身的胜场上限，$W-1$ 是唯一冠军条件要求的上限。
 
@@ -63,7 +63,7 @@ $\operatorname{cap}[j]= \begin{cases} W,&j=i,\\ \min\bigl(N-1-\operatorname{lose
 
 对每名选手 $j$，连边：
 
-$S\rightarrow P_j,\qquad \text{容量为 }\operatorname{cap}[j].$
+$$S\rightarrow P_j,\qquad \text{容量为 }\operatorname{cap}[j].$$
 
 从 $S$ 流入 $P_j$ 的流量，就表示选手 $j$ 的最终胜场数。
 
@@ -71,7 +71,7 @@ $S\rightarrow P_j,\qquad \text{容量为 }\operatorname{cap}[j].$
 
 对于已知选手 $u$ 战胜选手 $v$ 的比赛，连边：
 
-$P_u\rightarrow T,\qquad \text{容量为 }1.$
+$$P_u\rightarrow T,\qquad \text{容量为 }1.$$
 
 这个胜场只能分配给已经确定的胜者 $u$。
 
@@ -79,7 +79,7 @@ $P_u\rightarrow T,\qquad \text{容量为 }1.$
 
 对于选手 $i$ 参与的每一场未结束比赛，按照“剩余全胜”的假设，连边：
 
-$P_i\rightarrow T,\qquad \text{容量为 }1.$
+$$P_i\rightarrow T,\qquad \text{容量为 }1.$$
 
 这场比赛的胜场必须分配给 $i$。
 
@@ -87,11 +87,11 @@ $P_i\rightarrow T,\qquad \text{容量为 }1.$
 
 对于两名选手 $u,v$ 之间尚未结束、且双方都不是 $i$ 的比赛，新建比赛点 $G_{u,v}$，连边：
 
-$P_u\rightarrow G_{u,v},\qquad \text{容量为 }1,$
+$$P_u\rightarrow G_{u,v},\qquad \text{容量为 }1,$$
 
-$P_v\rightarrow G_{u,v},\qquad \text{容量为 }1,$
+$$P_v\rightarrow G_{u,v},\qquad \text{容量为 }1,$$
 
-$G_{u,v}\rightarrow T,\qquad \text{容量为 }1.$
+$$G_{u,v}\rightarrow T,\qquad \text{容量为 }1.$$
 
 比赛点向汇点最多流出一单位流量；当这条边满流时，就表示这场比赛恰好选择了一名胜者。流量从 $P_u$ 进入，就表示 $u$ 获胜；从 $P_v$ 进入，就表示 $v$ 获胜。
 
@@ -99,7 +99,7 @@ $G_{u,v}\rightarrow T,\qquad \text{容量为 }1.$
 
 记总比赛数为：
 
-$C=\frac{N(N-1)}2.$
+$$C=\frac{N(N-1)}2.$$
 
 上述建图为**每一场比赛**都保留了一条容量为 $1$ 的入汇边：胜者确定的比赛直接连向 $T$，胜者未定的比赛则由比赛点连向 $T$。
 
@@ -111,7 +111,7 @@ $C=\frac{N(N-1)}2.$
 
 于是：
 
-$\boxed{\operatorname{maxflow}(S,T)=C\iff i\text{ 可以成为唯一冠军}}$
+$$\boxed{\operatorname{maxflow}(S,T)=C\iff i\text{ 可以成为唯一冠军}}$$
 
 这也解释了原代码为什么判断最大流是否等于 $N(N-1)/2$，而不是只和未结束比赛的场数比较：
 
@@ -123,7 +123,7 @@ $\boxed{\operatorname{maxflow}(S,T)=C\iff i\text{ 可以成为唯一冠军}}$
 
 设这些比赛共有 $X$ 场，其他选手 $j$ 当前已有 $\operatorname{win}[j]$ 个胜场，则他至多还能赢：
 
-$\operatorname{up}[j]=W-1-\operatorname{win}[j].$
+$$\operatorname{up}[j]=W-1-\operatorname{win}[j].$$
 
 若某个上限为负，直接判定不可行。否则连边：
 

@@ -1313,7 +1313,7 @@
     "url": "https://codeforces.com/contest/1630/problem/D"
   },
   {
-    "id": "CSDN-135591846",
+    "id": "CF1658D2",
     "title": "Codeforces Round 779 (Div. 2) D2. 388535（思维题 二进制性质/trie树上最大最小异或）",
     "source": "https://blog.csdn.net/Code92007/article/details/135591846",
     "author": "小衣同学",
@@ -1322,7 +1322,8 @@
     "tags": [
       "字符串",
       "思维"
-    ]
+    ],
+    "url": "https://codeforces.com/contest/1658/problem/D2"
   },
   {
     "id": "CF1913D",
@@ -5274,7 +5275,7 @@
     ]
   },
   {
-    "id": "CSDN-106622634",
+    "id": "CF1361C",
     "title": "Codeforces Round #647 (Div. 1) C - Necklace(欧拉回路+异或性质+虚点+缩点+lambda表达式的写法)",
     "source": "https://blog.csdn.net/Code92007/article/details/106622634",
     "author": "小衣同学",
@@ -5282,7 +5283,8 @@
     "oj": "Codeforces",
     "tags": [
       "图论"
-    ]
+    ],
+    "url": "https://codeforces.com/contest/1361/problem/C"
   },
   {
     "id": "HDU6275",
@@ -5440,7 +5442,7 @@
     "url": "https://codeforces.com/contest/11/problem/D"
   },
   {
-    "id": "CSDN-105942666",
+    "id": "CF920D",
     "title": "Educational Codeforces Round 37 (Rated for Div. 2) D.Tank（思维题-dp/背包+乱搞）",
     "source": "https://blog.csdn.net/Code92007/article/details/105942666",
     "author": "小衣同学",
@@ -5449,7 +5451,8 @@
     "tags": [
       "动态规划",
       "思维"
-    ]
+    ],
+    "url": "https://codeforces.com/contest/920/problem/D"
   },
   {
     "id": "P4161",
@@ -5983,7 +5986,7 @@
     "url": "https://vjudge.net/problem/HDU-4126"
   },
   {
-    "id": "CSDN-104231511",
+    "id": "CF346B",
     "title": "Codeforces Round #201 (Div. 1) A.Lucky Common Subsequence(子序列dp+kmp)",
     "source": "https://blog.csdn.net/Code92007/article/details/104231511",
     "author": "小衣同学",
@@ -5992,7 +5995,8 @@
     "tags": [
       "动态规划",
       "字符串"
-    ]
+    ],
+    "url": "https://codeforces.com/contest/346/problem/B"
   },
   {
     "id": "CF167B",
@@ -9227,7 +9231,7 @@
     "url": "https://vjudge.net/problem/HDU-6447"
   },
   {
-    "id": "CSDN-88119098",
+    "id": "ARC100D",
     "title": "AtCoder Regular Contest 100 B.Equal Cut(思维题 枚举+单增性质)",
     "source": "https://blog.csdn.net/Code92007/article/details/88119098",
     "author": "小衣同学",
@@ -9236,10 +9240,11 @@
     "tags": [
       "搜索",
       "思维"
-    ]
+    ],
+    "url": "https://atcoder.jp/contests/arc100/tasks/arc100_b"
   },
   {
-    "id": "CSDN-88098861",
+    "id": "ARC100C",
     "title": "AtCoder Regular Contest 100 A.Linear Approximation(思维题 中位数变形/三分)",
     "source": "https://blog.csdn.net/Code92007/article/details/88098861",
     "author": "小衣同学",
@@ -9247,7 +9252,8 @@
     "oj": "AtCoder",
     "tags": [
       "思维"
-    ]
+    ],
+    "url": "https://atcoder.jp/contests/arc100/tasks/arc100_a"
   },
   {
     "id": "CSDN-88083144",

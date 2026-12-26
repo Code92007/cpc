@@ -4,7 +4,7 @@
 
 每次可以选择一个位置 $i$，要求它左边至少有一个数比它大，即
 
-$P_i<\max(P_1,P_2,\ldots,P_{i-1}).$
+$$P_i<\max(P_1,P_2,\ldots,P_{i-1}).$$
 
 把 $P_i$ 移到排列最前面，其他数的相对顺序保持不变。
 
@@ -22,7 +22,7 @@ $P_i<\max(P_1,P_2,\ldots,P_{i-1}).$
 
 数据范围为
 
-$1\le T\le 10^5,\qquad 1\le K\le N,\qquad 1\le A_i\le N,\qquad \sum N\le 5\times 10^5.$
+$$1\le T\le 10^5,\qquad 1\le K\le N,\qquad 1\le A_i\le N,\qquad \sum N\le 5\times 10^5.$$
 
 每组输出一行一个整数，表示所求的总和。
 
@@ -74,7 +74,7 @@ $cnt$ 表示当前后缀长度 $r$（代码中对应 $len$ ），
 
 $c$ 表示让新元素产生贡献的空位数（代码中对应 $cnt$ ），当前要插入的数字是 $x$ 、前缀最大值是 $M$ 时满足：
 
-$c=\begin{cases} r+1,&x<M,\\ r,&x>M. \end{cases}$
+$$c=\begin{cases} r+1,&x<M,\\ r,&x>M. \end{cases}$$
 
 ### 题解
 
@@ -100,7 +100,7 @@ $c=\begin{cases} r+1,&x<M,\\ r,&x>M. \end{cases}$
 
 对每个数值 $x$，用 $b_x$ 表示它当前能不能移动。能移动就记为 $1$，否则记为 $0$。将这些位按数值从大到小排成一个二进制数
 
-$B=(b_Nb_{N-1}\cdots b_2b_1)_2.$
+$$B=(b_Nb_{N-1}\cdots b_2b_1)_2.$$
 
 注意，最低位始终对应**数值 $1$**，与它在排列中的位置无关。
 
@@ -120,7 +120,7 @@ $B=(b_Nb_{N-1}\cdots b_2b_1)_2.$
 
 任意一次合法操作都会把某个 $b_x$ 从 $1$ 变成 $0$，比它更高的位完全不变。即使低位全部从 $0$ 变成 $1$，也补不回这一位损失的权值，因为
 
-$2^{x-1}-\sum_{i=1}^{x-1}2^{i-1}=1.$
+$$2^{x-1}-\sum_{i=1}^{x-1}2^{i-1}=1.$$
 
 所以每次操作都让 $B$ 至少减少 $1$。又因为 $B$ 不会小于 $0$，操作次数不可能超过初始的 $B$。
 
@@ -132,7 +132,7 @@ $2^{x-1}-\sum_{i=1}^{x-1}2^{i-1}=1.$
 
 于是得到一个很有用的结论。
 
-$\boxed{f(P)=\sum_{x\text{ 在初始排列中可移动}}2^{x-1}}$
+$$\boxed{f(P)=\sum_{x\text{ 在初始排列中可移动}}2^{x-1}}$$
 
 即使同一个数在操作过程中可能被反复移动，计算答案时也只需要看初始排列。
 
@@ -155,7 +155,7 @@ $\boxed{f(P)=\sum_{x\text{ 在初始排列中可移动}}2^{x-1}}$
 
 例如固定前缀为 $(2,1,7)$，当前后缀为 $(10,9)$，用方框标出可以插入的位置。
 
-$(2,1,7)\quad \square\quad 10\quad \square\quad 9\quad \square$
+$$(2,1,7)\quad \square\quad 10\quad \square\quad 9\quad \square$$
 
 **如果 $x<M$**，无论插在哪里，前缀中的 $M$ 都在 $x$ 左边。所以全部 $r+1$ 个位置都能让 $x$ 产生贡献。
 
@@ -165,7 +165,7 @@ $(2,1,7)\quad \square\quad 10\quad \square\quad 9\quad \square$
 
 因此，每个已有排列中，能让 $x$ 产生贡献的插入位置数都是
 
-$c=\begin{cases} r+1,&x<M,\\ r,&x>M. \end{cases}$
+$$c=\begin{cases} r+1,&x<M,\\ r,&x>M. \end{cases}$$
 
 由于 $M$ 已经出现在固定前缀里，不会遇到 $x=M$ 的情况。
 
@@ -182,7 +182,7 @@ $c=\begin{cases} r+1,&x<M,\\ r,&x>M. \end{cases}$
 
 合起来就是
 
-$\boxed{ \begin{aligned} \mathrm{ans}'&=(r+1)\mathrm{ans}+\mathrm{ways}\cdot c\cdot 2^{x-1},\\ \mathrm{ways}'&=(r+1)\mathrm{ways}. \end{aligned} }$
+$$\boxed{ \begin{aligned} \mathrm{ans}'&=(r+1)\mathrm{ans}+\mathrm{ways}\cdot c\cdot 2^{x-1},\\ \mathrm{ways}'&=(r+1)\mathrm{ways}. \end{aligned} }$$
 
 实现时要先更新 `ans`，因为用到的是插入之前的 `ways`。
 
@@ -206,7 +206,7 @@ $N=10$，固定前缀为 $(2,1,7)$，最大值 $M=7$。只有 $1$ 能移动，�
 
 重点看插入 $8$ 的这一行。此时已有两种后缀 $(10,9)$ 和 $(9,10)$。每种后缀有三个空位，其中两个能让 $8$ 移动，所以
 
-$\mathrm{ans}'=258\times 3+2\times 2\times 2^7=1286.$
+$$\mathrm{ans}'=258\times 3+2\times 2\times 2^7=1286.$$
 
 接下来插入的 $6$ 已经小于前缀最大值 $7$，从这一行开始，所有空位都能产生贡献。最终答案为 $1382640$。
 

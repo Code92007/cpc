@@ -28,7 +28,7 @@ gpt
 
 固定位置 $i$，把其他数与 $P_i$ 比较，得到符号序列
 
-$b_j= \begin{cases} -1,&P_j<P_i,\\ 0,&j=i,\\ +1,&P_j>P_i. \end{cases}$
+$$b_j= \begin{cases} -1,&P_j<P_i,\\ 0,&j=i,\\ +1,&P_j>P_i. \end{cases}$$
 
 对一个包含 $i$ 的奇数区间，$P_i$ 是中位数，当且仅当大于它和小于它的数一样多，即区间和为 $0$。
 
@@ -55,7 +55,7 @@ $b_j= \begin{cases} -1,&P_j<P_i,\\ 0,&j=i,\\ +1,&P_j>P_i. \end{cases}$
 
 若设 $S_j=\sum_{k=1}^j b_k$，$S_0=0$，那么确实可以寻找满足下式的两个前缀下标。
 
-$0\le u<i\le v\le n,\qquad S_v-S_u=\pm2.$
+$$0\le u<i\le v\le n,\qquad S_v-S_u=\pm2.$$
 
 这里区间是 $[u+1,v]$。
 
@@ -96,7 +96,7 @@ $0\le u<i\le v\le n,\qquad S_v-S_u=\pm2.$
 
 左侧同理。统一记 $j$ 为同号对中离 $i$ 较远的下标，令 $d=|j-i|+1$，候选长度为
 
-$L= \begin{cases} d,&d\text{ 为奇数},\\ d+1,&d\text{ 为偶数}. \end{cases}$
+$$L= \begin{cases} d,&d\text{ 为奇数},\\ d+1,&d\text{ 为偶数}. \end{cases}$$
 
 代码 1 中的 `w+(w%2==0)` 和代码 2 中的 `len|1` 都实现了这一步。
 
@@ -197,7 +197,7 @@ $i=n$ 时从右往左同理。
 
 考虑每次交替取剩余最小值和最大值得到的排列，例如
 
-$P=(1,8,2,7,3,6,4,5).$
+$$P=(1,8,2,7,3,6,4,5).$$
 
 每个内部位置都是局部极值点，答案都为 $3$。假如已经记下答案 $3$ 还继续向左扫，对任意 $i$，左边的数相对于 $P_i$ 都是大小交替的，找不到同号对，只能一直扫到开头。
 
@@ -271,11 +271,11 @@ int main(){
 
 令
 
-$mn=\min(P_x,P_y),\qquad mx=\max(P_x,P_y).$
+$$mn=\min(P_x,P_y),\qquad mx=\max(P_x,P_y).$$
 
 对于之前的某个位置 $i<x$，这对数相对于 $P_i$ 同号，当且仅当
 
-$P_i<mn\quad\text{或}\quad P_i>mx.$
+$$P_i<mn\quad\text{或}\quad P_i>mx.$$
 
 做法一固定 $i$，逐对检查右侧相邻元素。
 

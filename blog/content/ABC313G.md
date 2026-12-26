@@ -45,11 +45,11 @@ sort不影响答案，然后序列不存在（放，取），不然可以抵消�
 
 取完 $t$ 次后，第 $i$ 个盘子剩下 $\max(a_i-t,0)$ 颗石子，一共有
 
-$C(t)=\sum_{i=1}^{n}\min(a_i,t)$
+$$C(t)=\sum_{i=1}^{n}\min(a_i,t)$$
 
 颗石子进了袋子。每放一次消耗 $n$ 颗，所以
 
-$0\le s\le \left\lfloor\frac{C(t)}n\right\rfloor, \qquad b_i=\max(a_i-t,0)+s.$
+$$0\le s\le \left\lfloor\frac{C(t)}n\right\rfloor, \qquad b_i=\max(a_i-t,0)+s.$$
 
 固定 $t$ 时，每多放一次，所有位置都加一。
 
@@ -68,15 +68,15 @@ $0\le s\le \left\lfloor\frac{C(t)}n\right\rfloor, \qquad b_i=\max(a_i-t,0)+s.$
 
 当 $p\le t\le q$ 时，取完后最少的盘子已经空了，最多的盘子还剩 $q-t$ 颗。再放 $s$ 次，有
 
-$\min_i b_i=s,\qquad \max_i b_i=q-t+s.$
+$$\min_i b_i=s,\qquad \max_i b_i=q-t+s.$$
 
 因此给定最终序列，就能唯一反推出
 
-$s=\min_i b_i,\qquad t=q-\bigl(\max_i b_i-\min_i b_i\bigr).$
+$$s=\min_i b_i,\qquad t=q-\bigl(\max_i b_i-\min_i b_i\bigr).$$
 
 也就是说，**最小值确定放了几次，极差确定取了几次**。现在可以直接把各个 $t$ 的贡献相加。
 
-$\boxed{\displaystyle \mathrm{ans}=\sum_{t=p}^{q} \left(1+\left\lfloor\frac{C(t)}n\right\rfloor\right)}$
+$$\boxed{\displaystyle \mathrm{ans}=\sum_{t=p}^{q} \left(1+\left\lfloor\frac{C(t)}n\right\rfloor\right)}$$
 
 ### 3. 用样例核对计数
 
@@ -108,19 +108,19 @@ $t$ 最多能取到 $10^9$，不能逐个枚举。
 
 剩下 $n-i$ 个盘子各贡献 $t$ 颗，所以
 
-$C(t)=P_i+(n-i)t.$
+$$C(t)=P_i+(n-i)t.$$
 
 令 $L=a_{i+1}-a_i$，把 $t$ 写成 $a_i+x$，其中 $0\le x<L$。
 
 这个区间对答案的贡献就是
 
-$L+\sum_{x=0}^{L-1} \left\lfloor\frac{(n-i)x+P_i+(n-i)a_i}{n}\right\rfloor.$
+$$L+\sum_{x=0}^{L-1} \left\lfloor\frac{(n-i)x+P_i+(n-i)a_i}{n}\right\rfloor.$$
 
 前面的 $L$ 来自每个 $t$ 的那一项 $+1$。
 
 剩下是一个标准的向下取整求和，记为
 
-$F(L,m,k,b)=\sum_{x=0}^{L-1}\left\lfloor\frac{kx+b}{m}\right\rfloor.$
+$$F(L,m,k,b)=\sum_{x=0}^{L-1}\left\lfloor\frac{kx+b}{m}\right\rfloor.$$
 
 因此代码中传入 $m=n$、$k=n-i$、$b=P_i+(n-i)a_i$，
 
@@ -141,7 +141,7 @@ $F(L,m,k,b)=\sum_{x=0}^{L-1}\left\lfloor\frac{kx+b}{m}\right\rfloor.$
 
 把 $k$ 和 $b$ 分别除以 $m$，拆成商和余数。商的部分可以直接求和。
 
-$\begin{aligned} F(L,m,k,b) &=\frac{L(L-1)}2\left\lfloor\frac{k}{m}\right\rfloor +L\left\lfloor\frac{b}{m}\right\rfloor\\ &\quad+F(L,m,k\bmod m,b\bmod m). \end{aligned}$
+$$\begin{aligned} F(L,m,k,b) &=\frac{L(L-1)}2\left\lfloor\frac{k}{m}\right\rfloor +L\left\lfloor\frac{b}{m}\right\rfloor\\ &\quad+F(L,m,k\bmod m,b\bmod m). \end{aligned}$$
 
 前两项就是代码中的 `res`。接下来用 $k,b$ 表示取余后的值，此时 $0\le k,b<m$。
 
@@ -164,13 +164,13 @@ $\begin{aligned} F(L,m,k,b) &=\frac{L(L-1)}2\left\lfloor\frac{k}{m}\right\rfloor
 
 第 $j$ 行第 $x$ 列有格子，当且仅当
 
-$mj\le kx+b.$
+$$mj\le kx+b.$$
 
 从右往左给列重新编号，令 $d=L-x$，则 $d$ 从 $1$ 到 $L$。
 
 代入上式，有
 
-$kd\le kL+b-mj=m(Y-j)+R.$
+$$kd\le kL+b-mj=m(Y-j)+R.$$
 
 于是第 $j$ 行的格子数就是 $\lfloor(m(Y-j)+R)/k\rfloor$。
 
@@ -178,7 +178,7 @@ $kd\le kL+b-mj=m(Y-j)+R.$
 
 让 $j$ 从 $Y$ 递减到 $1$，则 $Y-j$ 正好从 $0$ 增加到 $Y-1$，所以剩余贡献为
 
-$\sum_{z=0}^{Y-1}\left\lfloor\frac{mz+R}{k}\right\rfloor =F(Y,k,m,R).$
+$$\sum_{z=0}^{Y-1}\left\lfloor\frac{mz+R}{k}\right\rfloor =F(Y,k,m,R).$$
 
 在刚才的例子里，$2\times 5+1=3\times 3+2$，所以 $F(5,3,2,1)=F(3,2,3,2)$，新式子的三项正好是图中从上到下的 $1,2,4$。
 

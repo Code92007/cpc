@@ -6,15 +6,15 @@
 
 给定长度为 $n$ 的非负整数序列 $a$，定义
 
-$V_a=a_1+a_n+\sum_{i=1}^{n-1}(a_i\oplus a_{i+1}).$
+$$V_a=a_1+a_n+\sum_{i=1}^{n-1}(a_i\oplus a_{i+1}).$$
 
 一次操作可以选择一个位置，把该位置改成任意非负整数，代价为 $C$。设一共操作了 $p$ 次，操作后的序列为 $a'$，要求最小化
 
-$pC+V_{a'}.$
+$$pC+V_{a'}.$$
 
 数据范围：
 
-$2\le n\le 10^5,\qquad 0\le a_i<2^{18},\qquad 0\le C<2^{19},$
+$$2\le n\le 10^5,\qquad 0\le a_i<2^{18},\qquad 0\le C<2^{19},$$
 
 多组数据的 $n$ 之和不超过 $2\times 10^5$。
 
@@ -28,11 +28,11 @@ gpt
 
 令
 
-$a_0=a_{n+1}=0.$
+$$a_0=a_{n+1}=0.$$
 
 因为 $0\oplus x=x$，原来的序列价值可以统一写成
 
-$V_a=\sum_{i=0}^{n}(a_i\oplus a_{i+1}).$
+$$V_a=\sum_{i=0}^{n}(a_i\oplus a_{i+1}).$$
 
 这样，开头的 $a_1$、结尾的 $a_n$ 和中间相邻项的异或都变成了同一种边权。两个哨兵只是为了描述边界，不允许修改，也不产生操作费用。
 
@@ -40,7 +40,7 @@ $V_a=\sum_{i=0}^{n}(a_i\oplus a_{i+1}).$
 
 异或可以看作带权汉明距离。逐个二进制位考虑可得
 
-$x\oplus z\le (x\oplus y)+(y\oplus z).$
+$$x\oplus z\le (x\oplus y)+(y\oplus z).$$
 
 原因是：如果 $x,z$ 的某一位不同，那么从 $x$ 经过 $y$ 到 $z$ 时，这一位至少要变化一次；
 
@@ -48,11 +48,11 @@ $x\oplus z\le (x\oplus y)+(y\oplus z).$
 
 更一般地，对于任意一条数值链
 
-$x=b_0,b_1,\ldots,b_k=y,$
+$$x=b_0,b_1,\ldots,b_k=y,$$
 
 都有
 
-$\sum_{t=0}^{k-1}(b_t\oplus b_{t+1})\ge x\oplus y.$
+$$\sum_{t=0}^{k-1}(b_t\oplus b_{t+1})\ge x\oplus y.$$
 
 假设位置 $j$ 和 $i$ 保留原值，而中间的 $i-j-1$ 个位置全部被修改。它们形成的异或链至少贡献 $a_j\oplus a_i$。
 
@@ -66,7 +66,7 @@ $\sum_{t=0}^{k-1}(b_t\oplus b_{t+1})\ge x\oplus y.$
 
 定义
 
-$dp_i=\text{处理到位置 }i\text{，并保留 }a_i\text{ 时的最小总代价}.$
+$$dp_i=\text{处理到位置 }i\text{，并保留 }a_i\text{ 时的最小总代价}.$$
 
 这里把两个哨兵也看作必选位置，并令 $dp_0=0$。若上一个保留的位置是 $j<i$，则：
 
@@ -75,7 +75,7 @@ $dp_i=\text{处理到位置 }i\text{，并保留 }a_i\text{ 时的最小总代�
 
 所以
 
-$\boxed{ dp_i=\min_{0\le j<i} \left(dp_j+(i-j-1)C+(a_i\oplus a_j)\right) }$
+$$\boxed{ dp_i=\min_{0\le j<i} \left(dp_j+(i-j-1)C+(a_i\oplus a_j)\right) }$$
 
 最终答案是 $dp_{n+1}$。
 
@@ -87,15 +87,15 @@ $\boxed{ dp_i=\min_{0\le j<i} \left(dp_j+(i-j-1)C+(a_i\oplus a_j)\right) }$
 
 整理转移式：
 
-$\begin{aligned} dp_i &=\min_{j<i}\left(dp_j+(i-j-1)C+(a_i\oplus a_j)\right)\\ &=(i-1)C+\min_{j<i}\left(dp_j-jC+(a_i\oplus a_j)\right). \end{aligned}$
+$$\begin{aligned} dp_i &=\min_{j<i}\left(dp_j+(i-j-1)C+(a_i\oplus a_j)\right)\\ &=(i-1)C+\min_{j<i}\left(dp_j-jC+(a_i\oplus a_j)\right). \end{aligned}$$
 
 对于相同的值 $v=a_j$，历史位置 $j$ 对未来的区别只剩下 $dp_j-jC$。可以定义
 
-$F_v=\min_{j:a_j=v}(dp_j-jC),$
+$$F_v=\min_{j:a_j=v}(dp_j-jC),$$
 
 于是
 
-$dp_i=(i-1)C+\min_v\left(F_v+(a_i\oplus v)\right).$
+$$dp_i=(i-1)C+\min_v\left(F_v+(a_i\oplus v)\right).$$
 
 值域大小是 $2^{18}$。每次枚举整个值域仍然需要 $O(n2^{18})$，但现在瓶颈已经完全转移到了值域上，可以利用 18 位这一特殊限制继续优化。
 
@@ -103,27 +103,27 @@ $dp_i=(i-1)C+\min_v\left(F_v+(a_i\oplus v)\right).$
 
 令
 
-$B=2^9=512.$
+$$B=2^9=512.$$
 
 任意值 $x<2^{18}$ 都可以唯一写成
 
-$x=x_HB+x_L,\qquad 0\le x_H,x_L<B,$
+$$x=x_HB+x_L,\qquad 0\le x_H,x_L<B,$$
 
 其中 $x_H$ 是高 9 位，$x_L$ 是低 9 位。高低位互不重叠，因此
 
-$x\oplus y =B(x_H\oplus y_H)+(x_L\oplus y_L).$
+$$x\oplus y =B(x_H\oplus y_H)+(x_L\oplus y_L).$$
 
 对于当前值 $a_i=hB+l$，如果固定历史值的高 9 位为 $H$，低 9 位记为 $L$，这一部分的最优转移是
 
-$\min_L\left(F_{HB+L}+(L\oplus l)\right)+B(H\oplus h).$
+$$\min_L\left(F_{HB+L}+(L\oplus l)\right)+B(H\oplus h).$$
 
 定义二维数组
 
-$G_{H,q}=\min_{0\le L<B}\left(F_{HB+L}+(L\oplus q)\right).$
+$$G_{H,q}=\min_{0\le L<B}\left(F_{HB+L}+(L\oplus q)\right).$$
 
 这里 $q$ 表示未来查询值的低 9 位。于是转移变成
 
-$\boxed{ dp_i=(i-1)C+ \min_{0\le H<B} \left(G_{H,l}+B(H\oplus h)\right) }$
+$$\boxed{ dp_i=(i-1)C+ \min_{0\le H<B} \left(G_{H,l}+B(H\oplus h)\right) }$$
 
 查询时只需枚举历史值的高 9 位 $H$，共 512 种。
 
@@ -131,11 +131,11 @@ $\boxed{ dp_i=(i-1)C+ \min_{0\le H<B} \left(G_{H,l}+B(H\oplus h)\right) }$
 
 算出 $dp_i$ 后，位置 $i$ 可以作为以后转移的上一个保留位置。记
 
-$w=dp_i-iC,\qquad a_i=hB+l.$
+$$w=dp_i-iC,\qquad a_i=hB+l.$$
 
 它只会影响高位为 $h$ 的那一行。枚举未来查询的低位 $q$，执行
 
-$\boxed{ G_{h,q}\gets \min\left(G_{h,q},\ w+(l\oplus q)\right) }$
+$$\boxed{ G_{h,q}\gets \min\left(G_{h,q},\ w+(l\oplus q)\right) }$$
 
 同样只需 512 次更新。
 
@@ -147,11 +147,11 @@ $\boxed{ G_{h,q}\gets \min\left(G_{h,q},\ w+(l\oplus q)\right) }$
 
 初始哨兵满足
 
-$a_0=0,\qquad dp_0=0,\qquad dp_0-0\cdot C=0.$
+$$a_0=0,\qquad dp_0=0,\qquad dp_0-0\cdot C=0.$$
 
 它的高低位都是 0，所以初始化
 
-$G_{0,q}=q\qquad(0\le q<B),$
+$$G_{0,q}=q\qquad(0\le q<B),$$
 
 因为 $0+(0\oplus q)=q$。其余位置设为无穷大。
 
@@ -179,7 +179,7 @@ $G_{0,q}=q\qquad(0\le q<B),$
 
 朴素转移
 
-$dp_i=\min_{j<i}\left(dp_j+(i-j-1)C+(a_i\oplus a_j)\right)$
+$$dp_i=\min_{j<i}\left(dp_j+(i-j-1)C+(a_i\oplus a_j)\right)$$
 
 正确计算了保留位置 $i$ 时的最小代价。
 
@@ -203,7 +203,7 @@ $dp_i=\min_{j<i}\left(dp_j+(i-j-1)C+(a_i\oplus a_j)\right)$
 
 对任意历史位置 $j$，把 $a_j$ 拆成高位 $H$ 和低位 $L$。它对当前 $a_i=hB+l$ 的贡献为
 
-$(dp_j-jC)+(L\oplus l)+B(H\oplus h).$
+$$(dp_j-jC)+(L\oplus l)+B(H\oplus h).$$
 
 对于固定的 $H$，前两项关于所有低位 $L$ 的最小值按定义就是 $G_{H,l}$；再枚举全部高位 $H$，就覆盖了所有历史值，也就覆盖了所有 $j<i$。因此优化式与朴素式取到完全相同的最小值。引理得证。
 

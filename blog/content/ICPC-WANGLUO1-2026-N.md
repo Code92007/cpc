@@ -10,17 +10,17 @@ upd：qoj出比赛链接了，<https://qoj.ac/contest/4071/problem/20029>
 
 对每个位置定义
 
-$x_i=a_i-b_i,\qquad y_i=a_i-c_i,$
+$$x_i=a_i-b_i,\qquad y_i=a_i-c_i,$$
 
 以及前缀差
 
-$X_i=\sum_{j=1}^i x_j,\qquad Y_i=\sum_{j=1}^i y_j,$
+$$X_i=\sum_{j=1}^i x_j,\qquad Y_i=\sum_{j=1}^i y_j,$$
 
 其中 $(X_0,Y_0)=(0,0)$。
 
 区间 $[l,r]$ 是 R 主导区间，当且仅当
 
-$X_r-X_{l-1}\ge0,\qquad Y_r-Y_{l-1}\ge0.$
+$$X_r-X_{l-1}\ge0,\qquad Y_r-Y_{l-1}\ge0.$$
 
 ### 2. 只需考虑等号边界
 
@@ -28,7 +28,7 @@ $X_r-X_{l-1}\ge0,\qquad Y_r-Y_{l-1}\ge0.$
 
 若一个 R 主导区间同时满足
 
-$R>G,\qquad R>B,$
+$$R>G,\qquad R>B,$$
 
 则两个差至少都是 $1$。只要它的左边还有位置，向左多包含一个位置后，两个差仍然非负，所以扩展后的区间仍然 R 主导。
 
@@ -53,7 +53,7 @@ $R>G,\qquad R>B,$
 
 若最后一个计分区间为 $[t+1,i]$，转移值为
 
-$dp[t]+i-t=i+(dp[t]-t).$
+$$dp[t]+i-t=i+(dp[t]-t).$$
 
 所以对每个相同的 $X$，需要支持：
 
@@ -66,7 +66,7 @@ $dp[t]+i-t=i+(dp[t]-t).$
 
 于是转移为
 
-$dp[i]=\max\left\{ dp[i-1], i\ [X_i\ge0\land Y_i\ge0], i+\max_{X_t=X_i,Y_t\le Y_i}(dp[t]-t), i+\max_{Y_t=Y_i,X_t\le X_i}(dp[t]-t) \right\}.$
+$$dp[i]=\max\left\{ dp[i-1], i\ [X_i\ge0\land Y_i\ge0], i+\max_{X_t=X_i,Y_t\le Y_i}(dp[t]-t), i+\max_{Y_t=Y_i,X_t\le X_i}(dp[t]-t) \right\}.$$
 
 ### 4. 分组 Fenwick 树
 

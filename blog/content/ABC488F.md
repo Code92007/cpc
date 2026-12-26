@@ -16,7 +16,7 @@ gpt
 
 令 $I_u$ 表示数字 $u$ 是否出现，则
 
-$X^2=\left(\sum_u I_u\right)^2=\sum_u I_u+2\sum_{u<v}I_uI_v.$
+$$X^2=\left(\sum_u I_u\right)^2=\sum_u I_u+2\sum_{u<v}I_uI_v.$$
 
 直接枚举所有数对需要 $O(N^2)$。但两个数字只有写在同一张牌的两面时，才可能因那张牌的朝向而互相影响。这样的无序数对最多只有 $N$ 个。
 
@@ -40,7 +40,7 @@ $X^2=\left(\sum_u I_u\right)^2=\sum_u I_u+2\sum_{u<v}I_uI_v.$
 
 于是
 
-$\boxed{\mathbb E[X^2]=S^2+\sum_u p_uq_u-2\sum_{\{u,v\}\in E}q_uq_v.}$
+$$\boxed{\mathbb E[X^2]=S^2+\sum_u p_uq_u-2\sum_{\{u,v\}\in E}q_uq_v.}$$
 
 重复的牌在两个步骤里作用不同。算 $q_u$ 时每张牌都是一次独立翻面，必须逐张统计。修正数对时，只要有一张 $(u,v)$ 就能保证两者无法同时缺席，所以同一数对只扣一次。
 

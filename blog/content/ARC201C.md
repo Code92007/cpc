@@ -76,7 +76,7 @@ gpt
 
 两类方案互斥且包含所有可能，故有
 
-$dp[u]=dp[l]\cdot dp[r]+ \begin{cases} 2^{sz[u]-1}, & ed[u]=1,\\ 0, & ed[u]=0. \end{cases}$
+$$dp[u]=dp[l]\cdot dp[r]+ \begin{cases} 2^{sz[u]-1}, & ed[u]=1,\\ 0, & ed[u]=0. \end{cases}$$
 
 根节点代表空串。每个长串都以空串开头，且空串不能被选，所以根节点的 $dp$ 就是答案。
 

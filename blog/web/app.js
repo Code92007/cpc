@@ -248,10 +248,21 @@ function searchIndex(param){
 }
 const loaded={};
 function lib(name){return loaded[name]??=new Promise((resolve,reject)=>{const el=document.createElement('script');el.onload=resolve;el.onerror=reject;el.src='vendor/'+name+'.min.js';document.head.append(el)})}
+// A highlighted comment or string can cross line boundaries. Keep each line's HTML balanced.
+function highlightedLines(html){
+ const stack=[];
+ return html.trimEnd().split('\n').map(line=>{
+   const prefix=stack.join('');
+   for(const [tag] of line.matchAll(/<span\b[^>]*>|<\/span>/g)){
+     if(tag==='</span>')stack.pop();else stack.push(tag)
+   }
+   return prefix+line+'</span>'.repeat(stack.length)
+ })
+}
 function codeBox(code,name,ln=0){
  let lang=name.endsWith('.py')?'python':'cpp',html=esc(code);
  try{if(window.hljs?.getLanguage(lang))html=hljs.highlight(code,{language:lang}).value}catch{}
- return `<div class="codebox"><div class="codehead"><span class="cut">${esc(name)}</span><button class="copy">${ico('copy',15)}复制</button><button class="save">${ico('download',15)}下载</button></div><pre><code>${html.trimEnd().split('\n').map((s,i)=>`<span class="codeline ${i+1===ln?'found':''}" data-line="${i+1}">${s}</span>`).join('\n')}</code></pre></div>`
+ return `<div class="codebox"><div class="codehead"><span class="cut">${esc(name)}</span><button class="copy">${ico('copy',15)}复制</button><button class="save">${ico('download',15)}下载</button></div><pre><code>${highlightedLines(html).map((s,i)=>`<span class="codeline ${i+1===ln?'found':''}" data-line="${i+1}">${s}</span>`).join('\n')}</code></pre></div>`
 }
 function wireCode(root,code,name){
  root.querySelector('.copy').onclick=()=>copyText(code);
@@ -268,11 +279,12 @@ function markdown(md,root,p){
    let id=eq.push([s.slice(n,-n),display])-1;
    return `<span data-math="${id}"></span>`
  });
- root.innerHTML=DOMPurify.sanitize(marked.parse(md),{USE_PROFILES:{html:true},FORBID_TAGS:['style','form','input'],FORBID_ATTR:['style','id','name']});
+ const fragment=DOMPurify.sanitize(marked.parse(md),{RETURN_DOM_FRAGMENT:true,USE_PROFILES:{html:true},FORBID_TAGS:['style','form','input'],FORBID_ATTR:['style','id','name']});
+ fragment.querySelectorAll('img').forEach(el=>{el.referrerPolicy='no-referrer';el.loading='lazy'});
+ root.replaceChildren(fragment);
  root.querySelectorAll('[data-math]').forEach(el=>{
   const pair=eq[+el.dataset.math];if(pair)katex.render(pair[0],el,{displayMode:pair[1],throwOnError:false,strict:'ignore',trust:false})
  });
- root.querySelectorAll('img').forEach(el=>{el.referrerPolicy='no-referrer';el.loading='lazy'});
  root.querySelectorAll('a').forEach(a=>{
   const href=a.getAttribute('href')||'';
   if(href.endsWith('.cpp'))a.href='#/problem/'+p.id+'?view=code';

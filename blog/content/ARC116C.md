@@ -18,11 +18,11 @@
 
 令相邻两项的比值为
 
-$b_i=\frac{a_i}{a_{i-1}},\qquad 1\le i<n.$
+$$b_i=\frac{a_i}{a_{i-1}},\qquad 1\le i<n.$$
 
 由整除条件可知，每个 $b_i$ 都是正整数。记这些比值的乘积为
 
-$t=\prod_{i=1}^{n-1}b_i,$
+$$t=\prod_{i=1}^{n-1}b_i,$$
 
 则末项为 $a_{n-1}=a_0t$。
 
@@ -30,29 +30,29 @@ $t=\prod_{i=1}^{n-1}b_i,$
 
 固定一组乘积为 $t$ 的比值后，首项 $a_0$ 可以取 $1$ 到 $\lfloor m/t\rfloor$，共有 $\lfloor m/t\rfloor$ 种选择。设 $f(t)$ 表示把 $t$ 写成 $n-1$ 个正整数的有序乘积的方案数，因子允许为 $1$，则答案为
 
-$\boxed{\operatorname{ans}=\sum_{t=1}^{m}f(t)\left\lfloor\frac{m}{t}\right\rfloor}.$
+$$\boxed{\operatorname{ans}=\sum_{t=1}^{m}f(t)\left\lfloor\frac{m}{t}\right\rfloor}.$$
 
 ### 计算每个质因子的贡献
 
 设 $t$ 的质因数分解为
 
-$t=\prod_{j=1}^{r}p_j^{e_j}.$
+$$t=\prod_{j=1}^{r}p_j^{e_j}.$$
 
 对于其中一个质因子 $p^e$，需要将它的 $e$ 个指数分配到 $n-1$ 个有序因子中。设分配到各个因子中的指数为 $x_1,x_2,\ldots,x_{n-1}$，则
 
-$x_1+x_2+\cdots+x_{n-1}=e,\qquad x_i\ge 0.$
+$$x_1+x_2+\cdots+x_{n-1}=e,\qquad x_i\ge 0.$$
 
 由隔板法，方案数为
 
-$c_e=\binom{e+n-2}{n-2}=\binom{e+n-2}{e}.$
+$$c_e=\binom{e+n-2}{n-2}=\binom{e+n-2}{e}.$$
 
 不同质因子的指数分配相互独立，因此
 
-$f(t)=\prod_{j=1}^{r}c_{e_j},\qquad f(1)=1.$
+$$f(t)=\prod_{j=1}^{r}c_{e_j},\qquad f(1)=1.$$
 
 令 $k=n-2$，组合数可以按下面的递推预处理：
 
-$c_0=1,\qquad c_e=c_{e-1}\cdot(k+e)\cdot e^{-1}\pmod{998244353}.$
+$$c_0=1,\qquad c_e=c_{e-1}\cdot(k+e)\cdot e^{-1}\pmod{998244353}.$$
 
 因为 $2^{18}>2\times 10^5$，所需指数最大为 $17$。
 
@@ -68,7 +68,7 @@ $c_0=1,\qquad c_e=c_{e-1}\cdot(k+e)\cdot e^{-1}\pmod{998244353}.$
 
 筛到质数 $i$ 时，初始化
 
-$p[i]=i,\qquad \operatorname{cnt}[i]=1,\qquad \operatorname{pw}[i]=i.$
+$$p[i]=i,\qquad \operatorname{cnt}[i]=1,\qquad \operatorname{pw}[i]=i.$$
 
 在线性筛中，用质数 $v$ 生成 $w=i\cdot v$。此时 $v$ 是 $w$ 的最小质因子：
 
@@ -79,13 +79,13 @@ $p[i]=i,\qquad \operatorname{cnt}[i]=1,\qquad \operatorname{pw}[i]=i.$
 
 剩余部分与该质因子幂互质，所以可以直接递推：
 
-$\boxed{f(i)=f\left(\frac{i}{\operatorname{pw}[i]}\right)\cdot c_{\operatorname{cnt}[i]}\pmod{998244353}}.$
+$$\boxed{f(i)=f\left(\frac{i}{\operatorname{pw}[i]}\right)\cdot c_{\operatorname{cnt}[i]}\pmod{998244353}}.$$
 
 由于 $i/\operatorname{pw}[i]<i$，按 $i$ 从小到大计算即可。最后代入求和式得到答案。
 
 例如 $n=3,m=4$ 时，需要把 $t$ 分成两个有序因子，有 $f(1),f(2),f(3),f(4)=1,2,2,3$，因此
 
-$\operatorname{ans}=1\cdot4+2\cdot2+2\cdot1+3\cdot1=13.$
+$$\operatorname{ans}=1\cdot4+2\cdot2+2\cdot1+3\cdot1=13.$$
 
 ### 正确性
 

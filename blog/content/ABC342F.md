@@ -16,7 +16,7 @@
 
 输入一行三个整数 $N,L,D$，满足
 
-$1\le L\le N\le 2\times 10^5,\qquad 1\le D\le N.$
+$$1\le L\le N\le 2\times 10^5,\qquad 1\le D\le N.$$
 
 输出最大获胜概率，绝对误差或相对误差不超过 $10^{-6}$ 即可。
 
@@ -75,7 +75,7 @@ ${ f_x=\max\left(g_x,\ \frac{f_{x+1}+\cdots+f_{x+D}}D\right) }$ ，其中， $f_
 
 庄家有 $1/2$ 的概率到达 $1$ 分，却绝不可能停在 $1$ 分。到了 $2$ 分或 $3$ 分就必须停下，所以
 
-$\Pr(y=2)=p_2=\frac34,\qquad \Pr(y=3)=p_3=\frac14.$
+$$\Pr(y=2)=p_2=\frac34,\qquad \Pr(y=3)=p_3=\frac14.$$
 
 一般地，考虑庄家到达 $i$ 分之前的最后一掷。设掷之前有 $j$ 分，那么 $j$ 必须同时满足两个条件。
 
@@ -86,7 +86,7 @@ $\Pr(y=2)=p_2=\frac34,\qquad \Pr(y=3)=p_3=\frac14.$
 
 不同的上一站互斥，因此对 $i\ge 1$ 有
 
-$p_i=\frac1D \sum_{j=\max(0,i-D)}^{\min(i-1,L-1)}p_j.$
+$$p_i=\frac1D \sum_{j=\max(0,i-D)}^{\min(i-1,L-1)}p_j.$$
 
 这里上界的 $L-1$ 很重要。比如样例中，庄家只有从 $1$ 分掷出 $2$ 才能到达 $3$ 分。虽然从 $2$ 分再掷出 $1$ 也能凑出 $3$，但庄家在 $2$ 分时已经停手了。
 
@@ -96,11 +96,11 @@ $p_i=\frac1D \sum_{j=\max(0,i-D)}^{\min(i-1,L-1)}p_j.$
 
 庄家必须没有爆掉，而且分数至少和你一样高。再加上庄家停手时至少有 $L$ 分，输掉的条件恰好是
 
-$\max(x,L)\le y\le N.$
+$$\max(x,L)\le y\le N.$$
 
 这个范围内的 $p_y$ 都是最终停在 $y$ 分的概率。因此停手胜率为
 
-$\boxed{g_x=1-\sum_{y=\max(x,L)}^N p_y}.$
+$$\boxed{g_x=1-\sum_{y=\max(x,L)}^N p_y}.$$
 
 这个写法有两个好处。平局 $y=x$ 已经算进了输的情况，庄家爆掉的概率也自然留在了胜率里，所以庄家那一遍只需要算到 $N$。
 
@@ -116,7 +116,7 @@ $\boxed{g_x=1-\sum_{y=\max(x,L)}^N p_y}.$
 
 两种选择取较大值，得到
 
-$\boxed{ f_x=\max\left(g_x,\ \frac{f_{x+1}+\cdots+f_{x+D}}D\right) }.$
+$$\boxed{ f_x=\max\left(g_x,\ \frac{f_{x+1}+\cdots+f_{x+D}}D\right) }.$$
 
 你能选择的是**掷不掷**，掷出的点数由骰子决定。所以要先把继续掷的所有结果取平均，再和停手比较。即使有些点数会让你爆掉，它们也只是贡献 $0$，分母仍然是 $D$。
 
@@ -168,7 +168,7 @@ $\boxed{ f_x=\max\left(g_x,\ \frac{f_{x+1}+\cdots+f_{x+D}}D\right) }.$
 
 算完 $f_i$，下一轮需要的窗口变成
 
-$\underbrace{f_{i+1}+\cdots+f_{i+D}}_{\text{当前窗口}} \quad\xrightarrow{\ +f_i\;-\;f_{i+D}\ }\quad \underbrace{f_i+\cdots+f_{i+D-1}}_{\text{下一轮窗口}}.$
+$$\underbrace{f_{i+1}+\cdots+f_{i+D}}_{\text{当前窗口}} \quad\xrightarrow{\ +f_i\;-\;f_{i+D}\ }\quad \underbrace{f_i+\cdots+f_{i+D-1}}_{\text{下一轮窗口}}.$$
 
 如果 $i+D>N$，移出的值就是 $0$，跳过即可。
 

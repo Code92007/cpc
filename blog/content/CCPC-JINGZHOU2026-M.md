@@ -10,7 +10,7 @@
 
 从位置 $s$ 开始的循环移位是
 
-$(a_s,a_{s+1},\ldots,a_N,a_1,\ldots,a_{s-1}).$
+$$(a_s,a_{s+1},\ldots,a_N,a_1,\ldots,a_{s-1}).$$
 
 循环移位按起点位置计数：即使两个起点得到的序列相同，它们仍算两个移位。答案统计原始有序序列，不把旋转后相同的序列合并。
 
@@ -18,7 +18,7 @@ $(a_s,a_{s+1},\ldots,a_N,a_1,\ldots,a_{s-1}).$
 
 一行三个整数 $N,M,k$，其中
 
-$1\le N,M,k\le 2000.$
+$$1\le N,M,k\le 2000.$$
 
 **输出格式**
 
@@ -89,23 +89,23 @@ gpt
 
 如果没有好移位，结论显然成立。否则选一个好移位作为当前序列，记前缀和为
 
-$S_0=0,\qquad S_i=\sum_{j=1}^{i}a_j,\qquad S_N=k.$
+$$S_0=0,\qquad S_i=\sum_{j=1}^{i}a_j,\qquad S_N=k.$$
 
 设所有好移位分别从以下位置之后开始：
 
-$0=p_0<p_1<\cdots<p_{r-1}<N.$
+$$0=p_0<p_1<\cdots<p_{r-1}<N.$$
 
 因为从 $p_j+1$ 开始的移位是好的，所以它向后走到任意 $p_\ell>p_j$ 时，经过部分的和都为正，即
 
-$S_{p_\ell}-S_{p_j}>0.$
+$$S_{p_\ell}-S_{p_j}>0.$$
 
 同理，走到原序列末尾也有 $S_N-S_{p_j}>0$。于是
 
-$0=S_{p_0}<S_{p_1}<\cdots<S_{p_{r-1}}<k.$
+$$0=S_{p_0}<S_{p_1}<\cdots<S_{p_{r-1}}<k.$$
 
 这些前缀和都是整数，只能取 $0,1,\ldots,k-1$ 中的值，因此
 
-$\boxed{r\le k.}$
+$$\boxed{r\le k.}$$
 
 特别地，若 $k>N$，不可能存在 $k$ 个好移位，答案直接为 $0$。
 
@@ -113,11 +113,11 @@ $\boxed{r\le k.}$
 
 若 $r=k$，上述 $k$ 个严格递增的整数只能恰好是
 
-$S_{p_j}=j\qquad(0\le j<k).$
+$$S_{p_j}=j\qquad(0\le j<k).$$
 
 补上 $p_k=N$，则 $S_{p_k}=k$，所以每一段
 
-$(a_{p_{j-1}+1},\ldots,a_{p_j})\qquad(1\le j\le k)$
+$$(a_{p_{j-1}+1},\ldots,a_{p_j})\qquad(1\le j\le k)$$
 
 的总和都是 $1$。
 
@@ -129,7 +129,7 @@ $(a_{p_{j-1}+1},\ldots,a_{p_j})\qquad(1\le j\le k)$
 
 从任意一个块的开头出发，循环遍历这些块。若已经走完 $q$ 个完整块，再走到下一个块的某个非空前缀，则当前总和为
 
-$q+\text{该块的非空前缀和}>0.$
+$$q+\text{该块的非空前缀和}>0.$$
 
 所以每个块的开头都是好移位，一共有至少 $k$ 个。
 
@@ -139,7 +139,7 @@ $q+\text{该块的非空前缀和}>0.$
 
 例如
 
-$(2,-1)\mid(1,1,-1)$
+$$(2,-1)\mid(1,1,-1)$$
 
 是两个正前缀块的拼接，总和为 $2$，恰好有两个好移位，起点分别是第 $1$ 项和第 $3$ 项。
 
@@ -147,7 +147,7 @@ $(2,-1)\mid(1,1,-1)$
 
 设
 
-$f_t=\#\{\text{长度为 }t\text{ 的正前缀块}\},$
+$$f_t=\#\{\text{长度为 }t\text{ 的正前缀块}\},$$
 
 再设 $A_t$ 为只要求长度为 $t$、每项在 $[-M,M]$ 内、总和为 $1$ 的序列数，暂时不要求前缀和为正。
 
@@ -158,7 +158,7 @@ $f_t=\#\{\text{长度为 }t\text{ 的正前缀块}\},$
 
 因此
 
-$\boxed{f_t=\frac{A_t}{t}.}$
+$$\boxed{f_t=\frac{A_t}{t}.}$$
 
 ### 5. Raney 引理在这里的一个简短证明
 
@@ -181,11 +181,11 @@ $\boxed{f_t=\frac{A_t}{t}.}$
 
 令
 
-$b_i=a_i+M.$
+$$b_i=a_i+M.$$
 
 则 $A_t$ 等于以下有界非负整数方程的解数：
 
-$\begin{cases} 0\le b_i\le2M,\\ b_1+\cdots+b_t=Mt+1. \end{cases}$
+$$\begin{cases} 0\le b_i\le2M,\\ b_1+\cdots+b_t=Mt+1. \end{cases}$$
 
 这正是“每个数有取值区间，且总和固定”的计数。
 
@@ -193,11 +193,11 @@ $\begin{cases} 0\le b_i\le2M,\\ b_1+\cdots+b_t=Mt+1. \end{cases}$
 
 利用容斥，选择 $j$ 个变量违反上界，对这些变量分别减去 $2M+1$，得到
 
-$\boxed{ A_t= \sum_{j=0}^{\left\lfloor\frac{Mt+1}{2M+1}\right\rfloor} (-1)^j\binom{t}{j} \binom{(M+1)t-(2M+1)j}{t-1}. }$
+$$\boxed{ A_t= \sum_{j=0}^{\left\lfloor\frac{Mt+1}{2M+1}\right\rfloor} (-1)^j\binom{t}{j} \binom{(M+1)t-(2M+1)j}{t-1}. }$$
 
 所以
 
-$\boxed{ f_t= \frac1t \sum_{j=0}^{\left\lfloor\frac{Mt+1}{2M+1}\right\rfloor} (-1)^j\binom{t}{j} \binom{(M+1)t-(2M+1)j}{t-1}. }$
+$$\boxed{ f_t= \frac1t \sum_{j=0}^{\left\lfloor\frac{Mt+1}{2M+1}\right\rfloor} (-1)^j\binom{t}{j} \binom{(M+1)t-(2M+1)j}{t-1}. }$$
 
 实现时预处理阶乘、逆阶乘，每个组合数即可 $O(1)$ 求出。所有除法都使用模 $998244353$ 意义下的逆元。
 
@@ -207,13 +207,13 @@ $\boxed{ f_t= \frac1t \sum_{j=0}^{\left\lfloor\frac{Mt+1}{2M+1}\right\rfloor} (-
 
 定义普通生成函数
 
-$F(x)=\sum_{t\ge1}f_t x^t.$
+$$F(x)=\sum_{t\ge1}f_t x^t.$$
 
 记 $B$ 为“原序列自身前缀和全正，且恰有 $k$ 个好移位”的序列数。
 
 由第 3 节的唯一拆分，$B$ 就是顺次拼接 $k$ 个正前缀块、总长度为 $N$ 的方案数。因此
 
-$B=[x^N]F(x)^k.$
+$$B=[x^N]F(x)^k.$$
 
 其中 $[x^N]$ 表示取 $x^N$ 的系数。
 
@@ -221,7 +221,7 @@ $B=[x^N]F(x)^k.$
 
 设题目答案为 $\mathrm{Ans}$。对二元组
 
-$(\text{满足题目条件的原序列},\ \text{它的一个好起点})$
+$$(\text{满足题目条件的原序列},\ \text{它的一个好起点})$$
 
 进行双计数：
 
@@ -230,7 +230,7 @@ $(\text{满足题目条件的原序列},\ \text{它的一个好起点})$
 
 于是
 
-$\boxed{\mathrm{Ans}=\frac Nk[x^N]F(x)^k.}$
+$$\boxed{\mathrm{Ans}=\frac Nk[x^N]F(x)^k.}$$
 
 这里统计的是“序列、起点位置”二元组，因此即使某些序列存在周期，双计数仍然成立，不需要单独处理周期。
 
@@ -240,43 +240,43 @@ $\boxed{\mathrm{Ans}=\frac Nk[x^N]F(x)^k.}$
 
 先令
 
-$D=N-k.$
+$$D=N-k.$$
 
 因为每个块至少长 $1$，在 $k$ 个块中，单个块的长度至多为 $N-k+1=D+1$，只需计算 $f_1,\ldots,f_{D+1}$。
 
 提出每个块至少占用的一个位置，令
 
-$F(x)=xG(x),\qquad G(x)=\sum_{i\ge0}g_i x^i,\qquad g_i=f_{i+1}.$
+$$F(x)=xG(x),\qquad G(x)=\sum_{i\ge0}g_i x^i,\qquad g_i=f_{i+1}.$$
 
 长度为 $1$ 的正前缀块只有 $(1)$，所以 $g_0=f_1=1$。
 
 再令
 
-$H(x)=G(x)^k=\sum_{d\ge0}h_d x^d.$
+$$H(x)=G(x)^k=\sum_{d\ge0}h_d x^d.$$
 
 那么
 
-$[x^N]F(x)^k=[x^{N-k}]G(x)^k=h_D,$
+$$[x^N]F(x)^k=[x^{N-k}]G(x)^k=h_D,$$
 
 只需计算到 $h_D$。
 
 对 $H=G^k$ 求导，得到
 
-$GH'=kG'H.$
+$$GH'=kG'H.$$
 
 比较两边 $x^{d-1}$ 的系数：
 
-$\sum_{i=0}^{d-1}(d-i)g_i h_{d-i} =k\sum_{i=1}^{d}i g_i h_{d-i}.$
+$$\sum_{i=0}^{d-1}(d-i)g_i h_{d-i} =k\sum_{i=1}^{d}i g_i h_{d-i}.$$
 
 因为 $g_0=1$，把左侧的 $d h_d$ 单独提出并移项，得到
 
-$\boxed{ \begin{aligned} h_0&=1,\\ h_d&=\frac1d\sum_{i=1}^{d}\big((k+1)i-d\big)g_i h_{d-i} \qquad(1\le d\le D). \end{aligned} }$
+$$\boxed{ \begin{aligned} h_0&=1,\\ h_d&=\frac1d\sum_{i=1}^{d}\big((k+1)i-d\big)g_i h_{d-i} \qquad(1\le d\le D). \end{aligned} }$$
 
 右侧只用到已经计算出的 $h_0,\ldots,h_{d-1}$，可以按 $d$ 从小到大递推。
 
 最终答案为
 
-$\boxed{\mathrm{Ans}=N\cdot k^{-1}\cdot h_{N-k}\pmod{998244353}.}$
+$$\boxed{\mathrm{Ans}=N\cdot k^{-1}\cdot h_{N-k}\pmod{998244353}.}$$
 
 ### 9. 算法步骤与复杂度
 
@@ -288,7 +288,7 @@ $\boxed{\mathrm{Ans}=N\cdot k^{-1}\cdot h_{N-k}\pmod{998244353}.}$
 
 组合数上标不超过
 
-$L=(M+1)(D+1)\le4\,002\,000<998244353,$
+$$L=(M+1)(D+1)\le4\,002\,000<998244353,$$
 
 因此可以直接预处理到 $L$ 的阶乘和逆阶乘。所有需要求逆的整数也都小于模数。
 

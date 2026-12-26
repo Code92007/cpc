@@ -40,27 +40,27 @@
 
 从最初方程：
 
-$\left( X - \frac{A}{C} \right)^2 + \left( Y - \frac{B}{C} \right)^2 = \frac{N}{C^2}$
+$$\left( X - \frac{A}{C} \right)^2 + \left( Y - \frac{B}{C} \right)^2 = \frac{N}{C^2}$$
 
 乘 $C^2$ 得：
 
-$(CX - A)^2 + (CY - B)^2 = N$
+$$(CX - A)^2 + (CY - B)^2 = N$$
 
 设：
 
-$X' = CX - A, \quad Y' = CY - B$
+$$X' = CX - A, \quad Y' = CY - B$$
 
 那么 $X', Y'$ 是整数。方程是：
 
-$X'^2 + Y'^2 = N$
+$$X'^2 + Y'^2 = N$$
 
 并且：
 
-$X = \frac{X' + A}{C}, \quad Y = \frac{Y' + B}{C}$
+$$X = \frac{X' + A}{C}, \quad Y = \frac{Y' + B}{C}$$
 
 为了 $X, Y$ 是整数，必须有：
 
-$X' \equiv -A \pmod{C}, \quad Y' \equiv -B \pmod{C}$
+$$X' \equiv -A \pmod{C}, \quad Y' \equiv -B \pmod{C}$$
 
 ### 2. 高斯整数
 
@@ -68,15 +68,15 @@ $X' \equiv -A \pmod{C}, \quad Y' \equiv -B \pmod{C}$
 
 方程 $X'^2 + Y'^2 = N$ 就是：
 
-$g\bar{g} = CN$
+$$g\bar{g} = CN$$
 
 同余条件：
 
-$X' \equiv -A \pmod{C}, \quad Y' \equiv -B \pmod{C}$
+$$X' \equiv -A \pmod{C}, \quad Y' \equiv -B \pmod{C}$$
 
 可以合并为：
 
-$g \equiv -A - iB \pmod{C}$
+$$g \equiv -A - iB \pmod{C}$$
 
 不难发现 $g$ 和 $(X',Y')$ 一一对应，也就是和 $(X,Y)$ 一一对应，
 
@@ -123,7 +123,7 @@ $*i,*(-1),*(-i),*1$ 这四种操作可以看成是，分别逆时针旋转90、1
 
 所以两个平方数之和模 4 的可能值为：
 
-$0 + 0 = 0, \quad 0 + 1 = 1, \quad 1 + 0 = 1, \quad 1 + 1 = 2$
+$$0 + 0 = 0, \quad 0 + 1 = 1, \quad 1 + 0 = 1, \quad 1 + 1 = 2$$
 
 也就是 $X^2 + Y^2$ 模 4 只能是 0, 1, 2, 不能是 3。
 
@@ -147,7 +147,7 @@ $0 + 0 = 0, \quad 0 + 1 = 1, \quad 1 + 0 = 1, \quad 1 + 1 = 2$
 
 因此 $g$ 中 $q$ 的指数必须是 $a_q / 2$，并且 $\bar{g}$ 中也是 $a_q / 2$，这样：
 
-$q^{a_q} = q^{a_q / 2} \cdot q^{a_q / 2}$
+$$q^{a_q} = q^{a_q / 2} \cdot q^{a_q / 2}$$
 
 ### 4. 高斯素数分解
 

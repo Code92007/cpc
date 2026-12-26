@@ -40,7 +40,7 @@ gpt
 
 若 $m=0$，橙点已经数完，直接返回蓝点数。这也包括 $A$ 是完全平方数的情形。其余情况下，$r$ 是无理数，第 $j$ 行的交点 $j/r$ 一定落在两列之间，交点左侧恰有 $\lfloor j/r\rfloor$ 个空圈。把图 2 的数法写出来就是
 
-$F(n,x)= \underbrace{k\frac{n(n+1)}2}_{\text{图 1 的蓝点}} +\underbrace{nm}_{\text{图 2 的所有位置}} -\underbrace{F(m,1/r)}_{\text{图 2 的空圈}}.$
+$$F(n,x)= \underbrace{k\frac{n(n+1)}2}_{\text{图 1 的蓝点}} +\underbrace{nm}_{\text{图 2 的所有位置}} -\underbrace{F(m,1/r)}_{\text{图 2 的空圈}}.$$
 
 若 $r\le1/2$，下一层长度 $m\le n/2$。若 $r>1/2$，下一层斜率 $1/r$ 的整数部分是 1，再往下一层的长度至多是 $nr(1/r-1)=n(1-r)<n/2$。所以最多两层长度就减半，每组时间和递归栈空间都是 $O(\log N)$。
 
@@ -48,7 +48,7 @@ $F(n,x)= \underbrace{k\frac{n(n+1)}2}_{\text{图 1 的蓝点}} +\underbrace{nm}_
 
 函数 `f(n,p,q)` 表示当前斜率 $x=(\sqrt A+p)/q$，初始时 $p=0,q=1$。拆完整数部分后令 $b=kq-p$，则
 
-$r=\frac{\sqrt A-b}{q},\qquad \frac1r=\frac{q}{\sqrt A-b}=\frac{\sqrt A+b}{(A-b^2)/q}.$
+$$r=\frac{\sqrt A-b}{q},\qquad \frac1r=\frac{q}{\sqrt A-b}=\frac{\sqrt A+b}{(A-b^2)/q}.$$
 
 因此递归时把 $p$ 换成 $b$，把 $q$ 换成 $(A-b^2)/q$ 即可。这个除法是整除的：初始时 $q=1$，而每次 $b\equiv-p\pmod q$，所以只要 $q$ 整除 $A-p^2$，它也整除 $A-b^2$。新分母作为 $A-b^2$ 的因子，又满足下一轮需要的条件。
 

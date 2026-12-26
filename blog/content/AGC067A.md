@@ -34,7 +34,7 @@ gpt
 
 取 $X$ 中点数较多的那一侧，就得到了一个团，大小为
 
-$\max(x,y)\ge \left\lceil\frac{x+y}{2}\right\rceil =\left\lceil\frac{|X|}{2}\right\rceil.$
+$$\max(x,y)\ge \left\lceil\frac{x+y}{2}\right\rceil =\left\lceil\frac{|X|}{2}\right\rceil.$$
 
 **若 $H$ 不是二分图**，则 $H$ 中存在一个长度为 $2k+1$ 的奇圈。
 
@@ -58,7 +58,7 @@ $\max(x,y)\ge \left\lceil\frac{x+y}{2}\right\rceil =\left\lceil\frac{|X|}{2}\rig
 
 这两部分在原图中各自构成一个团。只算两个团内部的边，就有
 
-$m\ge \binom a2+\binom b2 =\frac{(a+b)^2+(a-b)^2-2(a+b)}4 \ge \frac{n(n-2)}4.$
+$$m\ge \binom a2+\binom b2 =\frac{(a+b)^2+(a-b)^2-2(a+b)}4 \ge \frac{n(n-2)}4.$$
 
 因此，读入 $n,m$ 后，若 $n(n-2)>4m$，可以直接判 `No`。
 

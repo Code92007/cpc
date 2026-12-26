@@ -4,15 +4,15 @@
 
 给定 $n$，求：
 
-$\sum_{i=1}^{n}\sum_{j=i}^{n}\sum_{k=i}^{j} \gcd(i,k)\gcd(j,k)\binom{j}{k} \pmod {998244353}$
+$$\sum_{i=1}^{n}\sum_{j=i}^{n}\sum_{k=i}^{j} \gcd(i,k)\gcd(j,k)\binom{j}{k} \pmod {998244353}$$
 
 其中：
 
-$1 \le T \le 10,\qquad 1 \le \sum n \le 5\times 10^5$
+$$1 \le T \le 10,\qquad 1 \le \sum n \le 5\times 10^5$$
 
 模数为：
 
-$MOD = 998244353$
+$$MOD = 998244353$$
 
 ---
 
@@ -26,31 +26,31 @@ gpt
 
 原式的限制是：
 
-$1 \le i \le k \le j \le n$
+$$1 \le i \le k \le j \le n$$
 
 固定 $j,k$ 后，$i$ 的范围是：
 
-$1 \le i \le k$
+$$1 \le i \le k$$
 
 所以原式可以改写为：
 
-$Ans(n)= \sum_{j=1}^{n}\sum_{k=1}^{j} \gcd(j,k)\binom{j}{k} \sum_{i=1}^{k}\gcd(i,k)$
+$$Ans(n)= \sum_{j=1}^{n}\sum_{k=1}^{j} \gcd(j,k)\binom{j}{k} \sum_{i=1}^{k}\gcd(i,k)$$
 
 令：
 
-$H_k=\sum_{i=1}^{k}\gcd(i,k)$
+$$H_k=\sum_{i=1}^{k}\gcd(i,k)$$
 
 则：
 
-$Ans(n)= \sum_{j=1}^{n}\sum_{k=1}^{j} H_k\gcd(j,k)\binom{j}{k}$
+$$Ans(n)= \sum_{j=1}^{n}\sum_{k=1}^{j} H_k\gcd(j,k)\binom{j}{k}$$
 
 再令：
 
-$F_j=\sum_{k=1}^{j}H_k\gcd(j,k)\binom{j}{k}$
+$$F_j=\sum_{k=1}^{j}H_k\gcd(j,k)\binom{j}{k}$$
 
 那么：
 
-$Ans(n)=\sum_{j=1}^{n}F_j$
+$$Ans(n)=\sum_{j=1}^{n}F_j$$
 
 所以只要预处理出所有 $F_j$，最后做一遍前缀和即可回答所有询问。
 
@@ -60,33 +60,33 @@ $Ans(n)=\sum_{j=1}^{n}F_j$
 
 考虑：
 
-$H_k=\sum_{i=1}^{k}\gcd(i,k)$
+$$H_k=\sum_{i=1}^{k}\gcd(i,k)$$
 
 如果：
 
-$\gcd(i,k)=d$
+$$\gcd(i,k)=d$$
 
 那么：
 
-$i=d x,\qquad \gcd(x,k/d)=1$
+$$i=d x,\qquad \gcd(x,k/d)=1$$
 
 满足条件的 $x$ 有：
 
-$\varphi(k/d)$
+$$\varphi(k/d)$$
 
 个。
 
 所以：
 
-$H_k=\sum_{d\mid k}d\varphi(k/d)$
+$$H_k=\sum_{d\mid k}d\varphi(k/d)$$
 
 可以用类似筛法预处理：
 
-$H_{dm} \mathrel{+}= d\varphi(m)$
+$$H_{dm} \mathrel{+}= d\varphi(m)$$
 
 复杂度：
 
-$O(n\log n)$
+$$O(n\log n)$$
 
 ---
 
@@ -94,27 +94,27 @@ $O(n\log n)$
 
 使用经典恒等式：
 
-$x=\sum_{d\mid x}\varphi(d)$
+$$x=\sum_{d\mid x}\varphi(d)$$
 
 因此：
 
-$\gcd(j,k)=\sum_{d\mid \gcd(j,k)}\varphi(d)$
+$$\gcd(j,k)=\sum_{d\mid \gcd(j,k)}\varphi(d)$$
 
 代入 $F_j$：
 
-$F_j = \sum_{k=1}^{j}H_k\binom{j}{k} \sum_{d\mid \gcd(j,k)}\varphi(d)$
+$$F_j = \sum_{k=1}^{j}H_k\binom{j}{k} \sum_{d\mid \gcd(j,k)}\varphi(d)$$
 
 交换求和：
 
-$F_j = \sum_{d\mid j}\varphi(d) \sum_{\substack{1\le k\le j\\d\mid k}} H_k\binom{j}{k}$
+$$F_j = \sum_{d\mid j}\varphi(d) \sum_{\substack{1\le k\le j\\d\mid k}} H_k\binom{j}{k}$$
 
 令：
 
-$j=dm,\qquad k=dt$
+$$j=dm,\qquad k=dt$$
 
 则：
 
-$F_{dm} \mathrel{+}= \varphi(d)\sum_{t=1}^{m}H_{dt}\binom{dm}{dt}$
+$$F_{dm} \mathrel{+}= \varphi(d)\sum_{t=1}^{m}H_{dt}\binom{dm}{dt}$$
 
 ---
 
@@ -122,29 +122,29 @@ $F_{dm} \mathrel{+}= \varphi(d)\sum_{t=1}^{m}H_{dt}\binom{dm}{dt}$
 
 组合数展开：
 
-$\binom{dm}{dt} = \frac{(dm)!}{(dt)!(d(m-t))!}$
+$$\binom{dm}{dt} = \frac{(dm)!}{(dt)!(d(m-t))!}$$
 
 也就是：
 
-$\binom{dm}{dt} = fac_{dm}\cdot ifac_{dt}\cdot ifac_{d(m-t)}$
+$$\binom{dm}{dt} = fac_{dm}\cdot ifac_{dt}\cdot ifac_{d(m-t)}$$
 
 因此：
 
-$\sum_{t=1}^{m}H_{dt}\binom{dm}{dt} = fac_{dm} \sum_{t=1}^{m} \left(H_{dt}ifac_{dt}\right) ifac_{d(m-t)}$
+$$\sum_{t=1}^{m}H_{dt}\binom{dm}{dt} = fac_{dm} \sum_{t=1}^{m} \left(H_{dt}ifac_{dt}\right) ifac_{d(m-t)}$$
 
 固定 $d$，定义两个序列：
 
-$A_t= \begin{cases} 0,&t=0\\ H_{dt}ifac_{dt},&t\ge 1 \end{cases}$
+$$A_t= \begin{cases} 0,&t=0\\ H_{dt}ifac_{dt},&t\ge 1 \end{cases}$$
 
-$B_t=ifac_{dt}$
+$$B_t=ifac_{dt}$$
 
 那么：
 
-$(A*B)_m = \sum_{t=1}^{m} \left(H_{dt}ifac_{dt}\right) ifac_{d(m-t)}$
+$$(A*B)_m = \sum_{t=1}^{m} \left(H_{dt}ifac_{dt}\right) ifac_{d(m-t)}$$
 
 所以：
 
-$F_{dm} \mathrel{+}= \varphi(d)\cdot fac_{dm}\cdot (A*B)_m$
+$$F_{dm} \mathrel{+}= \varphi(d)\cdot fac_{dm}\cdot (A*B)_m$$
 
 这就是固定 $d$ 后的一次普通卷积，可以用 NTT。
 
@@ -154,7 +154,7 @@ $F_{dm} \mathrel{+}= \varphi(d)\cdot fac_{dm}\cdot (A*B)_m$
 
 对每个 $d$，令：
 
-$m=\left\lfloor \frac{n}{d}\right\rfloor$
+$$m=\left\lfloor \frac{n}{d}\right\rfloor$$
 
 当 $m$ 较大时，用 NTT 计算卷积。
 
@@ -162,11 +162,11 @@ $m=\left\lfloor \frac{n}{d}\right\rfloor$
 
 总复杂度可以看成：
 
-$O(n\log^2 n)$
+$$O(n\log^2 n)$$
 
 可以通过：
 
-$\sum n \le 5\times 10^5$
+$$\sum n \le 5\times 10^5$$
 
 ---
 

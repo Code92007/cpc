@@ -37,7 +37,7 @@ gpt
 
 一般地，设当前的数为 $a$，之后掷出的数的乘积为 $t$。游戏还在继续，当且仅当
 
-$at\le M \quad\Longleftrightarrow\quad t\le \left\lfloor\frac{M}{a}\right\rfloor.$
+$$at\le M \quad\Longleftrightarrow\quad t\le \left\lfloor\frac{M}{a}\right\rfloor.$$
 
 因此，已知当前的数是 $a$，就相当于**重新从 $1$ 开始玩，把上限换成 $\lfloor M/a\rfloor$**。
 
@@ -51,17 +51,17 @@ $at\le M \quad\Longleftrightarrow\quad t\le \left\lfloor\frac{M}{a}\right\rfloor
 
 把所有可能的点数取平均，得到
 
-$f(x)=1+\frac{1}{N}\sum_{i=1}^{N} f\left(\left\lfloor\frac{x}{i}\right\rfloor\right).$
+$$f(x)=1+\frac{1}{N}\sum_{i=1}^{N} f\left(\left\lfloor\frac{x}{i}\right\rfloor\right).$$
 
 这里有一项比较特殊。
 
 掷到 $1$ 时，乘积不变，右边又出现了 $f(x)$。把等式两边同乘 $N$，再把这一项单独写出来。
 
-$Nf(x)=N+f(x)+\sum_{i=2}^{N} f\left(\left\lfloor\frac{x}{i}\right\rfloor\right).$
+$$Nf(x)=N+f(x)+\sum_{i=2}^{N} f\left(\left\lfloor\frac{x}{i}\right\rfloor\right).$$
 
 把这个 $f(x)$ 移到左边。再注意到 $i>x$ 时这一掷就结束了，后续贡献为 $f(0)=0$，于是
 
-$\boxed{ f(x)=\frac{N+\displaystyle\sum_{i=2}^{\min(N,x)} f\left(\left\lfloor x/i\right\rfloor\right)}{N-1} }$
+$$\boxed{ f(x)=\frac{N+\displaystyle\sum_{i=2}^{\min(N,x)} f\left(\left\lfloor x/i\right\rfloor\right)}{N-1} }$$
 
 注意分子里的常数仍然是 **$N$**。即使掷出 $i>x$ 后立刻结束，这一次也已经掷了。
 
@@ -71,7 +71,7 @@ $\boxed{ f(x)=\frac{N+\displaystyle\sum_{i=2}^{\min(N,x)} f\left(\left\lfloor x/
 
 比如样例三中 $N=3,M=2$，有
 
-$f(1)=\frac{3}{2},\qquad f(2)=\frac{3+f(1)}{2}=\frac{9}{4}.$
+$$f(1)=\frac{3}{2},\qquad f(2)=\frac{3+f(1)}{2}=\frac{9}{4}.$$
 
 ### 3. 用整除分块合并相同的转移
 
@@ -91,11 +91,11 @@ $f(1)=\frac{3}{2},\qquad f(2)=\frac{3+f(1)}{2}=\frac{9}{4}.$
 
 令 $q=\lfloor x/l\rfloor$。从 $l$ 开始往右走，商只会减小或保持不变，所以要让商仍等于 $q$，只需保证它不小于 $q$，即
 
-$\left\lfloor\frac{x}{i}\right\rfloor\ge q \quad\Longleftrightarrow\quad i\le\left\lfloor\frac{x}{q}\right\rfloor.$
+$$\left\lfloor\frac{x}{i}\right\rfloor\ge q \quad\Longleftrightarrow\quad i\le\left\lfloor\frac{x}{q}\right\rfloor.$$
 
 骰子最多掷出 $N$，所以这一块的右端点为
 
-$r=\min\left(N,\left\lfloor\frac{x}{q}\right\rfloor\right).$
+$$r=\min\left(N,\left\lfloor\frac{x}{q}\right\rfloor\right).$$
 
 这一整块只需累加一次 $(r-l+1)f(q)$，然后跳到 $r+1$。
 
@@ -115,7 +115,7 @@ $r=\min\left(N,\left\lfloor\frac{x}{q}\right\rfloor\right).$
 
 无论是把剩下的上限除以 $i$，还是用原上限 $M$ 直接除以 $di$，得到的新上限都一样。
 
-$\left\lfloor\frac{\lfloor M/d\rfloor}{i}\right\rfloor =\left\lfloor\frac{M}{di}\right\rfloor.$
+$$\left\lfloor\frac{\lfloor M/d\rfloor}{i}\right\rfloor =\left\lfloor\frac{M}{di}\right\rfloor.$$
 
 所以递归中出现的所有状态，都是 **$M$ 除以某个正整数得到的整除商**。
 
@@ -139,11 +139,11 @@ $\left\lfloor\frac{\lfloor M/d\rfloor}{i}\right\rfloor =\left\lfloor\frac{M}{di}
 - 对于 $x\le B$ 的状态，最多有 $B$ 个，每个最多花 $O(\sqrt B)$，总计 $O(B\sqrt B)=O(M^{3/4})$。
 - 对于 $x>B$ 的状态，一定有 $x=\lfloor M/d\rfloor$ 且 $d\le B$。这部分的总分块数至多为下式的常数倍。
 
-$\sum_{d=1}^{B}\sqrt{\frac{M}{d}} =\sqrt M\sum_{d=1}^{B}\frac{1}{\sqrt d} \le 2\sqrt M\sqrt B =O(M^{3/4}).$
+$$\sum_{d=1}^{B}\sqrt{\frac{M}{d}} =\sqrt M\sum_{d=1}^{B}\frac{1}{\sqrt d} \le 2\sqrt M\sqrt B =O(M^{3/4}).$$
 
 其中的不等式可以用裂项求和得到。由
 
-$\frac{1}{\sqrt d}\le \frac{2}{\sqrt d+\sqrt{d-1}}=2(\sqrt d-\sqrt{d-1}),$
+$$\frac{1}{\sqrt d}\le \frac{2}{\sqrt d+\sqrt{d-1}}=2(\sqrt d-\sqrt{d-1}),$$
 
 两边从 $d=1$ 加到 $B$，右边中间各项恰好抵消，只剩下 $2\sqrt B$。
 

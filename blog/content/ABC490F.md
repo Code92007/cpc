@@ -30,13 +30,13 @@ gpt
 
 记这盏灯实际被操作的次数为 $S_i$，则需要满足
 
-$S_i=x_{i-k+1}+\cdots+x_i\equiv d_i\pmod 8.$
+$$S_i=x_{i-k+1}+\cdots+x_i\equiv d_i\pmod 8.$$
 
 从第 $i-1$ 盏灯移到第 $i$ 盏灯，覆盖它们的起点只换了一个。
 
 把两式相减，得到
 
-$S_i-S_{i-1}=x_i-x_{i-k}\equiv d_i-d_{i-1}\pmod 8.$
+$$S_i-S_{i-1}=x_i-x_{i-k}\equiv d_i-d_{i-1}\pmod 8.$$
 
 于是知道 $x_{i-k}$，就能唯一确定 $x_i$。
 
@@ -52,7 +52,7 @@ $S_i-S_{i-1}=x_i-x_{i-k}\equiv d_i-d_{i-1}\pmod 8.$
 
 每次从 $u$ 跳到 $v$ 时，按下式递推，取值始终落在 $[0,7]$ 内。
 
-$x_v=(x_u+d_v-d_{v-1})\bmod 8.$
+$$x_v=(x_u+d_v-d_{v-1})\bmod 8.$$
 
 绕完一圈得到的值必须仍为 $s$。
 
@@ -68,7 +68,7 @@ $x_v=(x_u+d_v-d_{v-1})\bmod 8.$
 
 选第 $k-1$ 盏灯，覆盖它的起点刚好是 $0$ 到 $k-1$，需要满足
 
-$x_0+x_1+\cdots+x_{k-1}\equiv d_{k-1}\pmod 8.$
+$$x_0+x_1+\cdots+x_{k-1}\equiv d_{k-1}\pmod 8.$$
 
 ### 用 8 个状态合并各环
 
@@ -82,7 +82,7 @@ $R$ 是环内满足 $i<k$ 的 $x_i$ 之和对 $8$ 取模，表示这个环对上
 
 每加入一个环，清空新数组 $f$，枚举这个环的 $8$ 种初值，对每个旧状态 $j$ 更新
 
-$f[(j+R)\bmod 8] =\min\bigl(f[(j+R)\bmod 8],\ dp[j]+C\bigr).$
+$$f[(j+R)\bmod 8] =\min\bigl(f[(j+R)\bmod 8],\ dp[j]+C\bigr).$$
 
 处理完这个环再用 $f$ 替换 $dp$。
 

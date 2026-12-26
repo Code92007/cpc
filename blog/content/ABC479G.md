@@ -19,11 +19,11 @@ gpt
 
 令移动后的点为
 
-$(x_i,y_i)=(A_i+c_i,\ B_i+d_i).$
+$$(x_i,y_i)=(A_i+c_i,\ B_i+d_i).$$
 
 题目条件就变成
 
-$x_i y_j=x_j y_i\qquad(\forall i,j).$
+$$x_i y_j=x_j y_i\qquad(\forall i,j).$$
 
 也就是任意两个向量 $(x_i,y_i)$、$(x_j,y_j)$ 的叉积为零。
 
@@ -35,7 +35,7 @@ $x_i y_j=x_j y_i\qquad(\forall i,j).$
 
 点 $i$ 的移动代价为
 
-$|c_i|+|d_i|,$
+$$|c_i|+|d_i|,$$
 
 恰好是曼哈顿距离。
 
@@ -45,31 +45,31 @@ $|c_i|+|d_i|,$
 
 先只考虑
 
-$y=kx,\qquad -1\le k\le 1.$
+$$y=kx,\qquad -1\le k\le 1.$$
 
 暂时把一个点记为 $(a,b)$，把移动向量记为 $(c,d)$。终点在直线上，等价于
 
-$b+d=k(a+c),$
+$$b+d=k(a+c),$$
 
 即
 
-$b-ka=kc-d.$
+$$b-ka=kc-d.$$
 
 由三角不等式以及 $|k|\le 1$，得到
 
-$|b-ka|=|kc-d| \le |k|\,|c|+|d| \le |c|+|d|.$
+$$|b-ka|=|kc-d| \le |k|\,|c|+|d| \le |c|+|d|.$$
 
 这说明：**无论怎么移动，代价都至少是 $|b-ka|$。**
 
 另一方面，只沿竖直方向移动，令
 
-$c=0,\qquad d=ka-b,$
+$$c=0,\qquad d=ka-b,$$
 
 就能到达 $(a,ka)$，代价恰好是 $|b-ka|$。
 
 下界能够取到，因此
 
-$\boxed{\operatorname{dist}_1\bigl((a,b),\ y=kx\bigr)=|b-ka|\quad(|k|\le 1).}$
+$$\boxed{\operatorname{dist}_1\bigl((a,b),\ y=kx\bigr)=|b-ka|\quad(|k|\le 1).}$$
 
 例如点 $(2,3)$ 到直线 $y=\frac12x$：竖直移动到 $(2,1)$，代价为 $2$；
 
@@ -77,7 +77,7 @@ $\boxed{\operatorname{dist}_1\bigl((a,b),\ y=kx\bigr)=|b-ka|\quad(|k|\le 1).}$
 
 于是，在这一类直线中，我们要求
 
-$\boxed{\min_{-1\le k\le 1}F(k),\qquad F(k)=\sum_{i=1}^{n}|B_i-kA_i|.}$
+$$\boxed{\min_{-1\le k\le 1}F(k),\qquad F(k)=\sum_{i=1}^{n}|B_i-kA_i|.}$$
 
 注意这个公式有前提：$|k|\le 1$。
 
@@ -87,15 +87,15 @@ $\boxed{\min_{-1\le k\le 1}F(k),\qquad F(k)=\sum_{i=1}^{n}|B_i-kA_i|.}$
 
 另一类直线可以写成
 
-$x=ty,\qquad -1\le t\le 1.$
+$$x=ty,\qquad -1\le t\le 1.$$
 
 完全类似地，一个点移动到这条直线的最小代价是
 
-$|A_i-tB_i|.$
+$$|A_i-tB_i|.$$
 
 所以这部分要求
 
-$\min_{-1\le t\le 1}\sum_{i=1}^{n}|A_i-tB_i|.$
+$$\min_{-1\le t\le 1}\sum_{i=1}^{n}|A_i-tB_i|.$$
 
 这与上一节的式子完全相同，只是交换了 $A_i$ 和 $B_i$。
 
@@ -122,21 +122,21 @@ $\min_{-1\le t\le 1}\sum_{i=1}^{n}|A_i-tB_i|.$
 
 考虑
 
-$F(k)=\sum_{i=1}^{n}|B_i-kA_i|.$
+$$F(k)=\sum_{i=1}^{n}|B_i-kA_i|.$$
 
 对于 $A_i=0$ 的项，代价恒为 $|B_i|$，与 $k$ 无关，直接累计到 `pre`。
 
 对于 $A_i\ne 0$ 的项，有
 
-$|B_i-kA_i| =|A_i|\left|k-\frac{B_i}{A_i}\right|.$
+$$|B_i-kA_i| =|A_i|\left|k-\frac{B_i}{A_i}\right|.$$
 
 令
 
-$r_i=\frac{B_i}{A_i},\qquad w_i=|A_i|,$
+$$r_i=\frac{B_i}{A_i},\qquad w_i=|A_i|,$$
 
 就得到
 
-$F(k)=\text{pre}+\sum_{A_i\ne 0}w_i|k-r_i|.$
+$$F(k)=\text{pre}+\sum_{A_i\ne 0}w_i|k-r_i|.$$
 
 这个式子的含义是：
 
@@ -148,7 +148,7 @@ $F(k)=\text{pre}+\sum_{A_i\ne 0}w_i|k-r_i|.$
 
 先不考虑 $[-1,1]$ 的限制。将 $r_i$ 从小到大排序，设所有权重之和为
 
-$W=\sum w_i.$
+$$W=\sum w_i.$$
 
 假设 $k$ 没有落在某个 $r_i$ 上，把 $k$ 向右移动一个足够小的距离 $\varepsilon$：
 
@@ -157,7 +157,7 @@ $W=\sum w_i.$
 
 因此总代价变化为
 
-$\varepsilon(W_{\text{左}}-W_{\text{右}}) =\varepsilon(2W_{\text{左}}-W).$
+$$\varepsilon(W_{\text{左}}-W_{\text{右}}) =\varepsilon(2W_{\text{左}}-W).$$
 
 于是：
 
@@ -171,7 +171,7 @@ $\varepsilon(W_{\text{左}}-W_{\text{右}}) =\varepsilon(2W_{\text{左}}-W).$
 
 具体实现：从左往右累计权重，找到第一个满足
 
-$\boxed{2\times\text{累计权重}\ge W}$
+$$\boxed{2\times\text{累计权重}\ge W}$$
 
 的位置，这个位置就是一个加权中位数。
 
@@ -181,7 +181,7 @@ $\boxed{2\times\text{累计权重}\ge W}$
 
 取
 
-$A=(1,1,5),\qquad B=(-1,0,5).$
+$$A=(1,1,5),\qquad B=(-1,0,5).$$
 
 对应的位置和权重是：
 
@@ -195,9 +195,9 @@ $A=(1,1,5),\qquad B=(-1,0,5).$
 
 普通中位数是 $0$，但
 
-$F(0)=1+0+5=6,$
+$$F(0)=1+0+5=6,$$
 
-$F(1)=2+1+0=3.$
+$$F(1)=2+1+0=3.$$
 
 横坐标绝对值大的点，偏离它对应的斜率时代价变化更快，所以它的权重也更大。
 
@@ -207,7 +207,7 @@ $F(1)=2+1+0=3.$
 
 由于 $F(k)$ 是凸函数，将一个全局最优位置截到允许区间，就能得到区间内的最优位置：
 
-$\boxed{k^*=\max(-1,\min(1,k_0)).}$
+$$\boxed{k^*=\max(-1,\min(1,k_0)).}$$
 
 也就是：
 
@@ -221,11 +221,11 @@ $\boxed{k^*=\max(-1,\min(1,k_0)).}$
 
 例如
 
-$A=(1,2),\qquad B=(0,4),$
+$$A=(1,2),\qquad B=(0,4),$$
 
 两个位置是 $0,2$，权重为 $1,2$。完整的加权中位数为 $2$，截断后取 $1$。实际上，在 $[0,1]$ 上
 
-$F(k)=|k|+|4-2k|=4-k,$
+$$F(k)=|k|+|4-2k|=4-k,$$
 
 确实在 $k=1$ 时最小。如果丢掉位置 $2$，就会错误地选到 $k=0$。
 
@@ -235,15 +235,15 @@ $F(k)=|k|+|4-2k|=4-k,$
 
 设选出的斜率为
 
-$k=\frac{u}{v},\qquad v>0.$
+$$k=\frac{u}{v},\qquad v>0.$$
 
 那么
 
-$F(k)=\sum_{i=1}^{n}\left|B_i-\frac uv A_i\right| =\frac{\sum_{i=1}^{n}|vB_i-uA_i|}{v}.$
+$$F(k)=\sum_{i=1}^{n}\left|B_i-\frac uv A_i\right| =\frac{\sum_{i=1}^{n}|vB_i-uA_i|}{v}.$$
 
 对于 $A_i=0$ 的项，分子里的贡献为 $v|B_i|$，所以代码也可以写成
 
-$p=v\cdot\text{pre} +\sum_{A_i\ne 0}|vB_i-uA_i|, \qquad q=v.$
+$$p=v\cdot\text{pre} +\sum_{A_i\ne 0}|vB_i-uA_i|, \qquad q=v.$$
 
 返回 $(p,q)$，就表示答案 $p/q$。两次 `cal()` 的结果通过交叉相乘比较，最后统一约分。
 
@@ -284,7 +284,7 @@ $p=v\cdot\text{pre} +\sum_{A_i\ne 0}|vB_i-uA_i|, \qquad q=v.$
 
 每次 cal() 排序一次，随后线性扫描。总共调用两次，因此：
 
-$\boxed{\text{时间复杂度 }O(n\log n),\qquad\text{空间复杂度 }O(n).}$
+$$\boxed{\text{时间复杂度 }O(n\log n),\qquad\text{空间复杂度 }O(n).}$$
 
 这份实现也自然覆盖以下情况：
 
