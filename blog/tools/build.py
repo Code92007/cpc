@@ -1,5 +1,6 @@
 """Build only public site files. Never execute archived submissions."""
 import re, json, shutil, zipfile, sys
+from hashlib import sha256
 from pathlib import Path
 from activity import ROOT, DATA, dump, refresh
 
@@ -46,6 +47,7 @@ def main():
     activity=read('activity.json')
     catalog={}
     sources={}
+    embedded={}
     for p in sorted(CODE.rglob('*'),key=lambda p:('solutions' not in p.parts,str(p))):
         if p.suffix not in ('.cpp','.cc','.c','.py','.rs','.java','.kt','.go') or not p.stat().st_size or p.is_symlink():continue
         rel=p.relative_to(CODE)
@@ -96,6 +98,15 @@ def main():
         original=ROOT/'content'/(k+'.md')
         if md==original.read_text():shutil.copyfile(original,target)
         else:target.write_text(md)
+        # Collections and alternative solutions can contain additional code
+        # without a reliable one-to-one mapping to a specific problem number.
+        known={sources[name].strip() for i in x['ids'] for name in catalog[i]['files']}
+        for num,body in enumerate(re.findall(r'^```(?:cpp|c\+\+|python|py)[ \t]*\n(.*?)^```[ \t]*$',md,re.I|re.M|re.S),1):
+            if not body.strip() or body.strip() in known:continue
+            embedded.setdefault(k,{})[str(num)]=body
+            known.add(body.strip())
+        if k in embedded:
+            catalog[x['ids'][0]]['blocks']=list(embedded[k])
     external=[]
     for x in links:
         key=x['id']
@@ -120,5 +131,18 @@ def main():
     dump(OUT/'data'/'catalog.json',dict(problems=sorted(catalog.values(),key=lambda x:x.get('last',0),reverse=True),
         articles=sorted(articles.values(),key=lambda x:x['date'],reverse=True),links=external,templates=templates,files=len(sources)))
     dump(OUT/'data'/'code.json',sources)
+    dump(OUT/'data'/'blocks.json',embedded)
+    # Keep the browser's JS, data and stylesheet from different deploys separate.
+    digest=sha256()
+    for f in sorted(OUT.rglob('*')):
+        if f.is_file() and f.suffix in ('.js','.json','.css','.md'):
+            digest.update(f.read_bytes())
+    rev=digest.hexdigest()[:14]
+    page=OUT/'index.html'
+    html=page.read_text()
+    for name in ('style.css','app.js','icons.js'):
+        html=html.replace('"'+name+'"','"'+name+'?v='+rev+'"')
+    page.write_text(html)
+    print('Indexed',sum(map(len,embedded.values())),'additional article code blocks')
     print('Built',len(sources),'source files,',len(catalog),'entries,',len(articles),'articles,',len(external),'links')
 if __name__=='__main__':main()

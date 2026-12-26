@@ -1,83 +1,132 @@
 #include<bits/stdc++.h>
 //#include<iostream>
 using namespace std;
-#define pb push_back
+#define rep(i,a,b) for(int i=(a);i<=(b);++i)
+#define per(i,a,b) for(int i=(a);i>=(b);--i)
+typedef long long ll;
+typedef double db;
+typedef pair<ll,ll> P;
 #define fi first
 #define se second
-typedef long long ll;
-typedef pair<int,ll> P;
-const int N=2e5+10,M=30*N;
-int n,u,v,w,a[N],tr[M][2],id[M],c;
+#define pb push_back
+#define dbg(x) cerr<<(#x)<<":"<<x<<" ";
+#define dbg2(x) cerr<<(#x)<<":"<<x<<endl;
+#define SZ(a) (int)(a.size())
+#define sci(a) scanf("%d",&(a))
+#define pt(a) printf("%d",a);
+#define pte(a) printf("%d\n",a)
+#define ptlle(a) printf("%lld\n",a)
+#define debug(...) fprintf(stderr, __VA_ARGS__)
+const int N=2e5+10,M=31*N;
+int n,a[N],tr[M][2],num[M],par[N*2],c=1;
 char ans[N];
-vector<int>e[N];
+vector<int>vec[M],e[N];
 bool vis[N];
 void dfs(int u,int w){
     ans[u]=w+'0';
     vis[u]=1;
     for(auto &v:e[u]){
         if(vis[v])continue;
+        //printf("u:%d v:%d w:%d\n",u,v,w);
         dfs(v,w^1);
     }
 }
-void ins(int v,int y){
+void ins(int v,int i){
     int rt=0;
     for(int j=29;j>=0;--j){
         int x=v>>j&1;
         if(!tr[rt][x]){
             tr[rt][x]=++c;
-            tr[c][0]=tr[c][1]=id[c]=0;
+            tr[c][0]=tr[c][1]=num[rt]=0;
         }
         rt=tr[rt][x];
-    }
-    id[rt]=y;
-}
-P unite(int x,int y,int d){
-    if(d==0){
-        return P(a[id[x]]^a[id[y]],1ll*id[x]*N+id[y]);
-    }
-    P res=P(1<<30,0);
-    bool zero=0;
-    for(int i=0;i<2;++i){
-        if(tr[x][i] && tr[y][i]){
-            res=min(res,unite(tr[x][i],tr[y][i],d-1));
-            zero=1;
-        }
-    }
-    if(!zero){
-        if(tr[x][0] && tr[y][1]){
-            res=min(res,unite(tr[x][0],tr[y][1],d-1));
-        }
-        else if(tr[x][1] && tr[y][0]){
-            res=min(res,unite(tr[x][1],tr[y][0],d-1));
-        }
-    }
-    return res;
-}
-void cal(int u,int d){
-    int ls=tr[u][0],rs=tr[u][1];
-    if(ls)cal(ls,d-1);
-    if(rs)cal(rs,d-1);
-    if(ls && rs){
-        P x=unite(ls,rs,d-1);
-        int y=x.se/N,z=x.se%N;
-        e[y].pb(z);
-        e[z].pb(y);
+        num[rt]++;
+        if(num[rt]<=2)vec[rt].pb(i);
     }
 }
-int main(){
-    scanf("%d",&n);
-    for(int i=1;i<=n;++i){
-        scanf("%d",&a[i]);
-        ins(a[i],i);
+int find(int x){
+    return par[x]==x?x:par[x]=find(par[x]);
+}
+void add(int x,int y){
+    x=find(x),y=find(y);
+    if(x==y)return;
+    par[y]=x;
+}
+void XOR(int x,int y){
+    e[x].pb(y);
+    e[y].pb(x);
+    add(x,y+n);
+    add(x+n,y);
+}
+// 要把满足(a[p]^a[i])<=v的(p,i)都连互斥边
+// (v>>j&1,a[i]>>j&1,a[p]>>j&1)
+bool ck(int i,int v){
+    int rt=0;
+    for(int j=29;j>=0;--j){
+        int x=a[i]>>j&1,z=v>>j&1,nex=tr[rt][x],oth=tr[rt][x^1];
+        //printf("i:%d v:%d j:%d x:%d z:%d nex:%d oth:%d\n",i,v,j,x,z,nex,oth);
+        if(!z)rt=nex;//(0,x,x)
+        else{
+            //分3、2、1讨论，分当前在不在x这一条路径讨论
+            if(num[nex]>=3)return 0;//3个两两互斥肯定寄
+            int cnt=0,p=-1;
+            for(auto &w:vec[nex]){
+                if(w==i)continue;
+                cnt++;
+                if(cnt>=2)return 0;//3个两两互斥肯定寄
+                p=w;
+            }
+            if(cnt){
+                //printf("XOR v:%d i:%d p:%d\n",v,i,p);
+                XOR(i,p);
+            }
+            rt=oth;
+        }
+        if(!rt)break;
     }
-    for(int i=1;i<=n;++i){
-        ins(a[i],i);
+    return 1;
+}
+bool ok(int x){
+    rep(i,1,2*n){
+        if(i<=n)e[i].clear();
+        par[i]=i;
     }
-    cal(0,30);
-    for(int i=1;i<=n;++i){
-        if(!vis[i])dfs(i,1);
+    rep(i,1,n){
+        if(!ck(i,x))return 0;
+    }
+    rep(i,1,n){
+        if(find(i)==find(i+n))return 0;
+    }
+    return 1;
+}
+void sol(){
+    if(n==2){
+        puts("10");
+        return;
+    }
+    int l=0,r=(1<<30)-1;
+    while(l<=r){
+        int mid=l+(r-l)/2;
+        if(ok(mid))l=mid+1;
+        else r=mid-1;
+    }
+    //printf("r:%d\n",r);
+    ok(r);//ans=l
+    rep(i,1,n){
+        if(!vis[i]){
+            dfs(i,1);
+        }
     }
     ans[n+1]='\0';
     printf("%s\n",ans+1);
-    return 0;
 }
+int main(){
+    sci(n);
+    rep(i,1,n){
+        sci(a[i]);
+        ins(a[i],i);
+    }
+    sol();
+	return 0;
+}
+//7421 6530

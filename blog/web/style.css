@@ -278,3 +278,5 @@ th{font-weight:550;color:var(--muted);background:var(--soft)}
  .tplCount{display:none}.templateTools{grid-template-columns:1fr;gap:7px}
  .preview{padding:16px}.preview h2{font-size:18px}
 }
+
+[hidden]{display:none!important}

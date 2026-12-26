@@ -4023,7 +4023,7 @@
     "url": "https://codeforces.com/contest/2005/problem/D",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "68ea00a210a8bd767a622c03a823ddadd4d2510d8593ecdf37563b236c450398",
+    "mdHash": "5a9b2c84645a29d2883b99fcbb0133196e5dc51763e1a889b0a9d53026184fe9",
     "summary": "原文存档",
     "file": "codeforces/solutions/CF2005D__post.cpp",
     "codeHash": "1a1b884e6ef7b803caaa1c730592cc0b1892007f1feb113fda4a752bf488a1c9"
@@ -4427,7 +4427,7 @@
     "tags": [],
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "02e32f2cfe35dd1d81b9898c365aa692012b4a5bf600abf548a125271f9aca9b",
+    "mdHash": "fc5b0e6e7c86f5dc826de27f8b213280c92d8fdf3815d2acc765dd0390c937ee",
     "summary": "原文存档",
     "standalone": true
   },
@@ -4477,7 +4477,7 @@
     "url": "https://codeforces.com/contest/1982/problem/E",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "cb95816c503d2a6c04582e4a88853f7c3a23e1d7f91d2b19d8663d80fe87b9a4",
+    "mdHash": "5db6861dc118818699468630837c2a4c394d4c1a2a7d7e6b58a4b7894a8a2c1b",
     "summary": "原文存档",
     "file": "codeforces/solutions/CF1982E__post.cpp",
     "codeHash": "bc259395a7b6214b3f7cf331563475beade7f14461c5236da5c6ca62c5a01e9d"
@@ -5493,7 +5493,7 @@
     "url": "https://codeforces.com/contest/1617/problem/E",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "eb065d950c459cb88e475a9148e99f1993b5bd30c3a0485061d0f295760b6dc9",
+    "mdHash": "3ba3d577a1356e396898e8d258e987507123bf4725f61621cc5d3953cac9410d",
     "summary": "原文存档",
     "file": "codeforces/solutions/CF1617E__post.cpp",
     "codeHash": "2604318c938a772c211f2a3a22aaae79fb787482a62e2796a21b168739aea201"
@@ -5561,7 +5561,7 @@
     "url": "https://codeforces.com/contest/1909/problem/F2",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "2665fff9afbddf49d73c0cac9f7f444d0f3da2956c7e46530e6089c118edb90e",
+    "mdHash": "a813bf2cd0101fb93c0b37e230060aa42699ab363fdc549853cc256007f7d9ba",
     "summary": "原文存档",
     "file": "codeforces/solutions/CF1909F2__post.cpp",
     "codeHash": "7fa533be7b9c818a6a88bb7d296116544b9f2b64200856753fd57b1ea8d9d92a"
@@ -5675,10 +5675,9 @@
     "url": "https://codeforces.com/contest/1904/problem/E",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "72e7717477a55fff1465deb9226d86c22d9c21976874d2ab7fe3d889a638d3ed",
+    "mdHash": "504288664e5899201da40b5bb54937aedd42bef74052b3530499e1b55ed9b535",
     "summary": "原文存档",
-    "file": "codeforces/solutions/CF1904E__post.cpp",
-    "codeHash": "7ae7904699ecd97aca4972c25217e56aff9ffc0695928bd029509fe74ef1dab0"
+    "standalone": true
   },
   "CSDN-134917798": {
     "title": "“新华三杯”第十届成都信息工程大学ACM程序设计竞赛（同步赛）L. 怎么走啊(最短路+二分 分段函数)",
@@ -5710,10 +5709,9 @@
     "url": "https://codeforces.com/contest/1904/problem/F",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "0e1d4f460fd804339b227468a42423f81729be379884f63097389b67fb348331",
+    "mdHash": "6c9c8f5033720dcf1f7c9d794f7815725fac275dcd13f53005651983fd432f0c",
     "summary": "原文存档",
-    "file": "codeforces/solutions/CF1904F__post.cpp",
-    "codeHash": "e3b8a2af7a8f59274d577b93cfe791e597fdb5e7abc8bb117acc4675ef952cba"
+    "standalone": true
   },
   "CSDN-134917749": {
     "title": "蓝桥杯周赛 第 1 场 强者挑战赛 6. 小球碰撞【算法赛】(思维题/最长上升子序列LIS)",
@@ -5742,7 +5740,7 @@
     ],
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "5d321a041c64a2b9d1d582e23248c2b3555a499a70f8670e5a74e164ba1110d3",
+    "mdHash": "6e40ff1f6c1a26714fc31111b89b3875be58206360ace6ddee6404f746fc41c9",
     "summary": "原文存档",
     "file": "notes/solutions/CSDN-86766928__post.cpp",
     "codeHash": "3bb72250afd4f94e8d07632aab6443f69fbf8483c76f0bebd151149c88af7406"
@@ -5908,7 +5906,7 @@
     "tags": [],
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "a2bed20b8cb39cb765a2833602968a846d2b3be047c4cbe68b713376ed20375f",
+    "mdHash": "f2e868ad94b9f9734e5f000b88c1a7904be7490aee582dec0b2d1e46e98e7b91",
     "summary": "原文存档",
     "standalone": true
   },
@@ -6434,10 +6432,10 @@
     "url": "https://codeforces.com/contest/1849/problem/F",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "5597e53da9286ab3746e053a77a8d275fdbff9f61cec193aafc99b7ad2afb216",
+    "mdHash": "4748f2d90525be956eaee9357b078f485261a549b3884bcc5992eed6d08a0739",
     "summary": "原文存档",
     "file": "codeforces/solutions/CF1849F__post.cpp",
-    "codeHash": "f758c68e5b92c5e53428bfdf1402719ce0bf1dcf13e00100440cdbe0a42e63bc"
+    "codeHash": "40727a0e81381e9e88eee10e24707a3a7b6bcd1c36f15646d66c59632735ba12"
   },
   "CF1856C": {
     "title": "Codeforces Round 890 (Div. 2) C. To Become Max(二分 补写法 二分套二分)",
@@ -6779,5 +6777,22 @@
     "summary": "原文存档",
     "file": "codeforces/solutions/CF1827B1__post.cpp",
     "codeHash": "89def482dd7e67eac7138f96adbb4894acd4548fe04b74f2434c9ceedcac9df6"
+  },
+  "ABC167F": {
+    "title": "AtCoder Beginner Contest 167 F. Bracket Sequencing（贪心 比较法 2022WF H题同款）",
+    "source": "https://blog.csdn.net/Code92007/article/details/138264804",
+    "author": "小衣同学",
+    "date": "2024-04-28",
+    "oj": "AtCoder",
+    "tags": [
+      "贪心"
+    ],
+    "url": "https://atcoder.jp/contests/abc167/tasks/abc167_f",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ab176359608ab33c11c0ffd68eb844179c4c6c1177361a0ab52134dd66f99cd3",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/ABC167F__post.cpp",
+    "codeHash": "03878e47df7f10da4903668f4db6747ee245d151e75ce3339cbedc1044dbbb69"
   }
 }

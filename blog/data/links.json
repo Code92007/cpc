@@ -98,18 +98,6 @@
     "tags": []
   },
   {
-    "id": "ABC167F",
-    "title": "AtCoder Beginner Contest 167 F. Bracket Sequencing（贪心 比较法 2022WF H题同款）",
-    "source": "https://blog.csdn.net/Code92007/article/details/138264804",
-    "author": "小衣同学",
-    "date": "2024-04-28",
-    "oj": "AtCoder",
-    "tags": [
-      "贪心"
-    ],
-    "url": "https://atcoder.jp/contests/abc167/tasks/abc167_f"
-  },
-  {
     "id": "ABC351G",
     "title": "AtCoder Beginner Contest 351 G. Hash on Tree（树剖维护动态dp 口胡题解）",
     "source": "https://blog.csdn.net/Code92007/article/details/138264317",

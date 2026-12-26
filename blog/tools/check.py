@@ -24,4 +24,11 @@ for key in ('at','cf'):
 with zipfile.ZipFile(OUT/'csp-cpp-style.zip') as f:
     assert f.testzip() is None and 'csp-cpp-style/SKILL.md' in f.namelist()
 assert not any(p.suffix in ('.py','.in','.out') for p in OUT.rglob('*'))
+blocks=data('blocks')
+for p in problems.values():
+    for number in p.get('blocks',[]):
+        text=blocks[p['article']][number]
+        assert text.strip() and text in (OUT/'content'/(p['article']+'.md')).read_text()
+        assert not any(code[f].strip()==text.strip() for f in p['files'])
+assert sum(len(x) for x in blocks.values())==sum(len(x.get('blocks',[])) for x in problems.values())
 print('All checks passed')
