@@ -1,0 +1,85 @@
+{
+  "CF757F": {
+    "title": "Team Rocket Rises Again",
+    "date": "2026-12-24",
+    "tags": [
+      "最短路",
+      "支配树",
+      "图论"
+    ],
+    "summary": "在最短路 DAG 上给城市染色，找到所有最短路都必须经过的第一个城市。"
+  },
+  "CF1775E": {
+    "title": "The Human Equation",
+    "date": "2026-12-23",
+    "tags": [
+      "前缀和",
+      "贪心"
+    ],
+    "summary": "把交替加减变成前缀和上的操作。只要盯住最大值和最小值，就能写出答案。"
+  },
+  "CF1732C": {
+    "title": "Sheikh · Easy & Hard",
+    "date": "2026-12-23",
+    "tags": [
+      "双指针",
+      "位运算",
+      "前缀和"
+    ],
+    "summary": "从 C1 的双指针出发，利用异或和的二进制位数限制，跳过区间内部的大段枚举。",
+    "ids": [
+      "CF1732C2",
+      "CF1732C1"
+    ]
+  },
+  "ICPC-WANGLUO2-2026-A": {
+    "title": "All Closed",
+    "date": "2026-09-25",
+    "tags": [
+      "线性基",
+      "异或",
+      "构造"
+    ],
+    "summary": "把整数集合看作二进制向量空间，寻找能让所有集合同时满足异或封闭的最少操作。"
+  },
+  "CF741C": {
+    "title": "Arpa’s overnight party and Mehrdad’s silent entering",
+    "date": "2026-10-12",
+    "tags": [
+      "二分图",
+      "构造"
+    ],
+    "summary": "把圆桌上的相邻座位两两配对。两组完美匹配恰好构成若干偶环，问题化为二染色。",
+    "source": "https://zhuanlan.zhihu.com/p/2092790627243185723"
+  },
+  "QOJ24251": {
+    "title": "Cryogenic",
+    "date": "2026-10-17",
+    "tags": [
+      "构造",
+      "纠错编码"
+    ],
+    "summary": "两行网格能放多少信息？用相邻两位的异或值，让每次解码都有三个候选。",
+    "source": "https://zhuanlan.zhihu.com/p/2094856078160933971"
+  },
+  "P3514": {
+    "title": "[POI 2011] LIZ-Lollipop",
+    "date": "2026-02-05",
+    "tags": [
+      "双指针",
+      "贪心"
+    ],
+    "summary": "每段糖只值一元或两元，从两端开始删，一次扫描就能预处理所有能买到的价格。",
+    "source": "https://blog.csdn.net/Code92007/article/details/157777202"
+  },
+  "NC-HANJIA3-E": {
+    "title": "躯树の墓守",
+    "date": "2026-02-09",
+    "tags": [
+      "构造",
+      "最小生成树"
+    ],
+    "summary": "从 Kruskal 选边的顺序出发，确定每条树边的权值上界，再按目标权值和构造图。",
+    "source": "https://blog.csdn.net/Code92007/article/details/157882392"
+  }
+}

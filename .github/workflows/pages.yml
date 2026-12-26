@@ -1,0 +1,39 @@
+name: XCPC Pages
+on:
+  push:
+    branches: [master]
+  schedule:
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: xcpc-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Refresh public activity and build
+        run: |
+          node --check blog/web/app.js
+          python3 blog/tools/build.py --refresh
+          python3 blog/tools/check.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  publish:
+    runs-on: ubuntu-latest
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

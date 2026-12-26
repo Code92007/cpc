@@ -1,0 +1,1560 @@
+{
+ "atcoder/aalc001/a.cpp": [
+  "AT-AALC001_A",
+  "Segment Tree",
+  "aalc001_a"
+ ],
+ "atcoder/aalc001/b.cpp": [
+  "AT-AALC001_B",
+  "Lazy Segment Tree",
+  "aalc001_b"
+ ],
+ "atcoder/aalc001/c.cpp": [
+  "AT-AALC001_C",
+  "Binary Search on a Segment Tree",
+  "aalc001_c"
+ ],
+ "atcoder/aalc001/d.cpp": [
+  "AT-AALC001_D",
+  "Inversion Count",
+  "aalc001_d"
+ ],
+ "atcoder/aalc001/e.cpp": [
+  "AT-AALC001_E",
+  "RGB",
+  "aalc001_e"
+ ],
+ "atcoder/aalc001/f.cpp": [
+  "AT-AALC001_F",
+  "Run",
+  "aalc001_f"
+ ],
+ "atcoder/aalc001/g.cpp": [
+  "AT-AALC001_G",
+  "Sum of k-th Powers",
+  "aalc001_g"
+ ],
+ "atcoder/aalc001/h.cpp": [
+  "AT-AALC001_H",
+  "Add and Mod",
+  "aalc001_h"
+ ],
+ "atcoder/aalc001/i.cpp": [
+  "AT-AALC001_I",
+  "Subarray",
+  "aalc001_i"
+ ],
+ "atcoder/abc259/g.cpp": [
+  "ABC259G",
+  "Grid Card Game",
+  "abc259_g"
+ ],
+ "atcoder/abc259/g2.cpp": [
+  "ABC259G",
+  "Grid Card Game",
+  "abc259_g"
+ ],
+ "atcoder/abc400/f.cpp": [
+  "ABC400F",
+  "Happy Birthday! 3",
+  "abc400_f"
+ ],
+ "atcoder/abc400/g.cpp": [
+  "ABC400G",
+  "Patisserie ABC 3",
+  "abc400_g"
+ ],
+ "atcoder/abc407/f.cpp": [
+  "ABC407F",
+  "Sums of Sliding Window Maximum",
+  "abc407_f"
+ ],
+ "atcoder/abc408/e.cpp": [
+  "ABC408E",
+  "Minimum OR Path",
+  "abc408_e"
+ ],
+ "atcoder/abc408/f.cpp": [
+  "ABC408F",
+  "Athletic",
+  "abc408_f"
+ ],
+ "atcoder/abc439/e.cpp": [
+  "ABC439E",
+  "Kite",
+  "abc439_e"
+ ],
+ "atcoder/abc442/e.cpp": [
+  "ABC442E",
+  "Laser Takahashi",
+  "abc442_e"
+ ],
+ "atcoder/abc442/g.cpp": [
+  "ABC442G",
+  "Lightweight Knapsack",
+  "abc442_g"
+ ],
+ "atcoder/abc442/g2.cpp": [
+  "ABC442G",
+  "Lightweight Knapsack",
+  "abc442_g"
+ ],
+ "atcoder/abc442/g3.cpp": [
+  "ABC442G",
+  "Lightweight Knapsack",
+  "abc442_g"
+ ],
+ "atcoder/abc443/d.cpp": [
+  "ABC443D",
+  "Pawn Line",
+  "abc443_d"
+ ],
+ "atcoder/abc443/f.cpp": [
+  "ABC443F",
+  "Non-Increasing Number",
+  "abc443_f"
+ ],
+ "atcoder/abc443/g.cpp": [
+  "ABC443G",
+  "Another Mod of Linear Problem",
+  "abc443_g"
+ ],
+ "atcoder/abc443/g2.cpp": [
+  "ABC443G",
+  "Another Mod of Linear Problem",
+  "abc443_g"
+ ],
+ "atcoder/abc443/g3.cpp": [
+  "ABC443G",
+  "Another Mod of Linear Problem",
+  "abc443_g"
+ ],
+ "atcoder/abc443/g4.cpp": [
+  "ABC443G",
+  "Another Mod of Linear Problem",
+  "abc443_g"
+ ],
+ "atcoder/abc444/f.cpp": [
+  "ABC444F",
+  "Half and Median",
+  "abc444_f"
+ ],
+ "atcoder/abc444/g.cpp": [
+  "ABC444G",
+  "Kyoen",
+  "abc444_g"
+ ],
+ "atcoder/abc444/g2.cpp": [
+  "ABC444G",
+  "Kyoen",
+  "abc444_g"
+ ],
+ "atcoder/abc445/a.py": [
+  "ABC445A",
+  "Strong Word",
+  "abc445_a"
+ ],
+ "atcoder/abc445/b.py": [
+  "ABC445B",
+  "Center Alignment",
+  "abc445_b"
+ ],
+ "atcoder/abc445/c.py": [
+  "ABC445C",
+  "Sugoroku Destination",
+  "abc445_c"
+ ],
+ "atcoder/abc445/d.py": [
+  "ABC445D",
+  "Reconstruct Chocolate",
+  "abc445_d"
+ ],
+ "atcoder/abc445/f.cpp": [
+  "ABC445F",
+  "Exactly K Steps 2",
+  "abc445_f"
+ ],
+ "atcoder/abc445/g.cpp": [
+  "ABC445G",
+  "Knight Placement",
+  "abc445_g"
+ ],
+ "atcoder/abc445/g2.cpp": [
+  "ABC445G",
+  "Knight Placement",
+  "abc445_g"
+ ],
+ "atcoder/abc445/g3.cpp": [
+  "ABC445G",
+  "Knight Placement",
+  "abc445_g"
+ ],
+ "atcoder/abc465/g.cpp": [
+  "ABC465G",
+  "Sum of Mex of Mod of Linear",
+  "abc465_g"
+ ],
+ "atcoder/abc466/f.cpp": [
+  "ABC466F",
+  "Many Mod Calculation",
+  "abc466_f"
+ ],
+ "atcoder/abc468/a.cpp": [
+  "ABC468A",
+  "Maximal Value",
+  "abc468_a"
+ ],
+ "atcoder/abc468/b.cpp": [
+  "ABC468B",
+  "Corridor Watch",
+  "abc468_b"
+ ],
+ "atcoder/abc468/c.cpp": [
+  "ABC468C",
+  "Between P and Q",
+  "abc468_c"
+ ],
+ "atcoder/abc468/d.cpp": [
+  "ABC468D",
+  "Pre-Palindrome",
+  "abc468_d"
+ ],
+ "atcoder/abc468/e.cpp": [
+  "ABC468E",
+  "Sum of Average",
+  "abc468_e"
+ ],
+ "atcoder/abc468/f.cpp": [
+  "ABC468F",
+  "Chmax",
+  "abc468_f"
+ ],
+ "atcoder/abc468/g.cpp": [
+  "ABC468G",
+  "Restricted Permutation",
+  "abc468_g"
+ ],
+ "atcoder/abc472/e.cpp": [
+  "ABC472E",
+  "Odd Cycle",
+  "abc472_e"
+ ],
+ "atcoder/abc479/g.cpp": [
+  "ABC479G",
+  "Tuning",
+  "abc479_g"
+ ],
+ "atcoder/abc479/g2.cpp": [
+  "ABC479G",
+  "Tuning",
+  "abc479_g"
+ ],
+ "atcoder/abc479/g3.cpp": [
+  "ABC479G",
+  "Tuning",
+  "abc479_g"
+ ],
+ "atcoder/abc480/g.cpp": [
+  "ABC480G",
+  "Zonal Score Minimization",
+  "abc480_g"
+ ],
+ "atcoder/abc481/f.cpp": [
+  "ABC481F",
+  "Evil Shortest Path",
+  "abc481_f"
+ ],
+ "atcoder/abc482/e.cpp": [
+  "ABC482E",
+  "Diameter Endpoint Colors",
+  "abc482_e"
+ ],
+ "atcoder/abc482/f.cpp": [
+  "ABC482F",
+  "Mod M Divisor",
+  "abc482_f"
+ ],
+ "atcoder/abc484/g.cpp": [
+  "ABC484G",
+  "Wildcard Construction",
+  "abc484_g"
+ ],
+ "atcoder/abc488/a.cpp": [
+  "ABC488A",
+  "AB",
+  "abc488_a"
+ ],
+ "atcoder/abc488/b.cpp": [
+  "ABC488B",
+  "Abstract",
+  "abc488_b"
+ ],
+ "atcoder/abc488/c.cpp": [
+  "ABC488C",
+  "Swap to Gather 2",
+  "abc488_c"
+ ],
+ "atcoder/abc488/d.cpp": [
+  "ABC488D",
+  "Moving Rooms",
+  "abc488_d"
+ ],
+ "atcoder/abc488/e.cpp": [
+  "ABC488E",
+  "High Average Segments",
+  "abc488_e"
+ ],
+ "atcoder/abc488/f.cpp": [
+  "ABC488F",
+  "Visible Numbers",
+  "abc488_f"
+ ],
+ "atcoder/arc214/d.cpp": [
+  "ARC214D",
+  "Distinct Sum Grid Path",
+  "arc214_d"
+ ],
+ "atcoder/arc214/d2.cpp": [
+  "ARC214D",
+  "Distinct Sum Grid Path",
+  "arc214_d"
+ ],
+ "atcoder/arc215/b.cpp": [
+  "ARC215B",
+  "Stolen Necklace",
+  "arc215_b"
+ ],
+ "atcoder/arc215/b2.cpp": [
+  "ARC215B",
+  "Stolen Necklace",
+  "arc215_b"
+ ],
+ "atcoder/arc215/b3.cpp": [
+  "ARC215B",
+  "Stolen Necklace",
+  "arc215_b"
+ ],
+ "atcoder/arc215/b4.cpp": [
+  "ARC215B",
+  "Stolen Necklace",
+  "arc215_b"
+ ],
+ "atcoder/arc215/c.cpp": [
+  "ARC215C",
+  "Strong Surname",
+  "arc215_c"
+ ],
+ "atcoder/arc215/d.cpp": [
+  "ARC215D",
+  "cresc.",
+  "arc215_d"
+ ],
+ "atcoder/arc223/b.cpp": [
+  "ARC223B",
+  "Valid Arrays by K-Divisible Swaps",
+  "arc223_b"
+ ],
+ "atcoder/arc224/a.cpp": [
+  "ARC224A",
+  "Attach 00",
+  "arc224_a"
+ ],
+ "atcoder/arc224/b.cpp": [
+  "ARC224B",
+  "Adjacent Tiles",
+  "arc224_b"
+ ],
+ "atcoder/arc224/c.cpp": [
+  "ARC224C",
+  "Ascending Labels",
+  "arc224_c"
+ ],
+ "atcoder/arc224/d.cpp": [
+  "ARC224D",
+  "Angst for All Pairs",
+  "arc224_d"
+ ],
+ "atcoder/arc224/e.cpp": [
+  "ARC224E",
+  "ABC|AB|A",
+  "arc224_e"
+ ],
+ "atcoder/arc224/e2.cpp": [
+  "ARC224E",
+  "ABC|AB|A",
+  "arc224_e"
+ ],
+ "codeforces/European2024/f.cpp": [
+  "CF1949F",
+  "Dating"
+ ],
+ "codeforces/Helvetic2016/a3.cpp": [
+  "CF690A3",
+  "Collective Mindsets (hard)"
+ ],
+ "codeforces/LookseryCup2015/d.cpp": [
+  "CF549D",
+  "Haar Features"
+ ],
+ "codeforces/PinelyRound4/c.cpp": [
+  "CF1991C",
+  "Absolute Zero"
+ ],
+ "codeforces/PinelyRound4/d.cpp": [
+  "CF1991D",
+  "Prime XOR Coloring"
+ ],
+ "codeforces/cf1007/b.cpp": [
+  "CF2071B",
+  "Perfecto"
+ ],
+ "codeforces/cf1011/c.cpp": [
+  "CF2085C",
+  "Serval and The Formula"
+ ],
+ "codeforces/cf1011/c.py": [
+  "CF2085C",
+  "Serval and The Formula"
+ ],
+ "codeforces/cf1022/b.cpp": [
+  "CF2108B",
+  "SUMdamental Decomposition"
+ ],
+ "codeforces/cf1025/e.cpp": [
+  "CF2109E",
+  "Binary String Wowee"
+ ],
+ "codeforces/cf1027/f.cpp": [
+  "CF2114F",
+  "Small Operations"
+ ],
+ "codeforces/cf1033/d.cpp": [
+  "CF2120D",
+  "Matrix game"
+ ],
+ "codeforces/cf1035/a.cpp": [
+  "CF2119A",
+  "Add or XOR"
+ ],
+ "codeforces/cf1035/b.cpp": [
+  "CF2119B",
+  "Line Segments"
+ ],
+ "codeforces/cf1035/b.py": [
+  "CF2119B",
+  "Line Segments"
+ ],
+ "codeforces/cf1035/c.cpp": [
+  "CF2119C",
+  "A Good Problem"
+ ],
+ "codeforces/cf1035/d.cpp": [
+  "CF2119D",
+  "Token Removing"
+ ],
+ "codeforces/cf1038/c.cpp": [
+  "CF2122C",
+  "Manhattan Pairs"
+ ],
+ "codeforces/cf1038/e.cpp": [
+  "CF2122E",
+  "Greedy Grid Counting"
+ ],
+ "codeforces/cf1042/a.py": [
+  "CF2131A",
+  "Lever"
+ ],
+ "codeforces/cf1042/f.cpp": [
+  "CF2131F",
+  "Unjust Binary Life"
+ ],
+ "codeforces/cf1060/d.cpp": [
+  "CF2154D",
+  "Catshock"
+ ],
+ "codeforces/cf1066/f.cpp": [
+  "CF2157F",
+  "Git Gud"
+ ],
+ "codeforces/cf1069/f.cpp": [
+  "CF2174F",
+  "Mosaic Tree"
+ ],
+ "codeforces/cf1070/e.cpp": [
+  "CF2176E",
+  "Remove at the lowest cost"
+ ],
+ "codeforces/cf1070/f.cpp": [
+  "CF2176F",
+  "Omega Numbers"
+ ],
+ "codeforces/cf1071/d.cpp": [
+  "CF2179D",
+  "Blackslex and Penguin Civilization"
+ ],
+ "codeforces/cf1073/a.cpp": [
+  "CF2191A",
+  "Array Coloring"
+ ],
+ "codeforces/cf1073/b.cpp": [
+  "CF2191B",
+  "MEX Reordering"
+ ],
+ "codeforces/cf1073/c.cpp": [
+  "CF2191C",
+  "Sorting Game"
+ ],
+ "codeforces/cf1073/d.cpp": [
+  "CF2191D1",
+  "Sub-RBS (Easy Version)"
+ ],
+ "codeforces/cf1073/d2.cpp": [
+  "CF2191D2",
+  "Sub-RBS (Hard Version)"
+ ],
+ "codeforces/cf1073/e.cpp": [
+  "CF2191E",
+  "Comparable Permutations"
+ ],
+ "codeforces/cf1073/f.cpp": [
+  "CF2191F",
+  "Prufer Vertex"
+ ],
+ "codeforces/cf1074/a.cpp": [
+  "CF2185A",
+  "Perfect Root"
+ ],
+ "codeforces/cf1074/a.py": [
+  "CF2185A",
+  "Perfect Root"
+ ],
+ "codeforces/cf1074/b.cpp": [
+  "CF2185B",
+  "Prefix Max"
+ ],
+ "codeforces/cf1074/c.cpp": [
+  "CF2185C",
+  "Shifted MEX"
+ ],
+ "codeforces/cf1074/d.cpp": [
+  "CF2185D",
+  "OutOfMemoryError"
+ ],
+ "codeforces/cf1074/e.cpp": [
+  "CF2185E",
+  "The Robotic Rush"
+ ],
+ "codeforces/cf1074/f.cpp": [
+  "CF2185F",
+  "BattleCows"
+ ],
+ "codeforces/cf1074/g.cpp": [
+  "CF2185G",
+  "Mixing MEXes"
+ ],
+ "codeforces/cf1074/h.cpp": [
+  "CF2185H",
+  "BattleCows 2"
+ ],
+ "codeforces/cf1075/a.cpp": [
+  "CF2189A",
+  "Table with Numbers"
+ ],
+ "codeforces/cf1075/b.cpp": [
+  "CF2189B",
+  "The Curse of the Frog"
+ ],
+ "codeforces/cf1075/c1.cpp": [
+  "CF2189C1",
+  "XOR Convenience (Easy Version)"
+ ],
+ "codeforces/cf1075/c2.cpp": [
+  "CF2189C2",
+  "XOR-convenience (Hard Version)"
+ ],
+ "codeforces/cf1075/d1.cpp": [
+  "CF2189D1",
+  "Little String (Easy Version)"
+ ],
+ "codeforces/cf1075/d2.cpp": [
+  "CF2189D2",
+  "Little String (Hard Version)"
+ ],
+ "codeforces/cf1075/e.cpp": [
+  "CF2189E",
+  "Majority Wins?"
+ ],
+ "codeforces/cf1076/g.cpp": [
+  "CF2193G",
+  "Paths in a Tree"
+ ],
+ "codeforces/cf1076/g2.cpp": [
+  "CF2193G",
+  "Paths in a Tree"
+ ],
+ "codeforces/cf1077/a.cpp": [
+  "CF2188A",
+  "Divisible Permutation"
+ ],
+ "codeforces/cf1077/b.cpp": [
+  "CF2188B",
+  "Seats"
+ ],
+ "codeforces/cf1077/c.cpp": [
+  "CF2188C",
+  "Restricted Sorting"
+ ],
+ "codeforces/cf1077/d.cpp": [
+  "CF2188D",
+  "Shortest Statement Ever"
+ ],
+ "codeforces/cf1077/d2.cpp": [
+  "CF2188D",
+  "Shortest Statement Ever"
+ ],
+ "codeforces/cf1077/e.cpp": [
+  "CF2188E",
+  "Jerry and Tom"
+ ],
+ "codeforces/cf1077/e2.cpp": [
+  "CF2188E",
+  "Jerry and Tom"
+ ],
+ "codeforces/cf1079/a.cpp": [
+  "CF2197A",
+  "Friendly Numbers"
+ ],
+ "codeforces/cf1079/b.cpp": [
+  "CF2197B",
+  "Array and Permutation"
+ ],
+ "codeforces/cf1079/c.cpp": [
+  "CF2197C",
+  "Game with a Fraction"
+ ],
+ "codeforces/cf1079/d.cpp": [
+  "CF2197D",
+  "Another Problem about Beautiful Pairs"
+ ],
+ "codeforces/cf1079/e.cpp": [
+  "CF2197E1",
+  "Interactive Graph (Simple Version)"
+ ],
+ "codeforces/cf1079/e2.cpp": [
+  "CF2197E2",
+  "Interactive Graph (Hard Version)"
+ ],
+ "codeforces/cf1079/e3.cpp": [
+  "CF2197E2",
+  "Interactive Graph (Hard Version)"
+ ],
+ "codeforces/cf1079/e_fail.cpp": [
+  "CF2197E1",
+  "Interactive Graph (Simple Version)"
+ ],
+ "codeforces/cf1080/h.cpp": [
+  "CF2195H",
+  "Codeforces Heuristic Contest 001"
+ ],
+ "codeforces/cf1081/a.cpp": [
+  "CF2192A",
+  "String Rotation Game"
+ ],
+ "codeforces/cf1081/b.cpp": [
+  "CF2192B",
+  "Flipping Binary String"
+ ],
+ "codeforces/cf1081/c.cpp": [
+  "CF2192C",
+  "All-in-one Gun"
+ ],
+ "codeforces/cf1081/d.cpp": [
+  "CF2192D",
+  "Cost of Tree"
+ ],
+ "codeforces/cf1081/d2.cpp": [
+  "CF2192D",
+  "Cost of Tree"
+ ],
+ "codeforces/cf1081/e.cpp": [
+  "CF2192E",
+  "Swap to Rearrange"
+ ],
+ "codeforces/cf1081/e2.cpp": [
+  "CF2192E",
+  "Swap to Rearrange"
+ ],
+ "codeforces/cf1081/e3.cpp": [
+  "CF2192E",
+  "Swap to Rearrange"
+ ],
+ "codeforces/cf1083/a.cpp": [
+  "CF2205A",
+  "Simons and Making It Beautiful"
+ ],
+ "codeforces/cf1083/b.cpp": [
+  "CF2205B",
+  "Simons and Cakes for Success"
+ ],
+ "codeforces/cf1083/c.cpp": [
+  "CF2205C",
+  "Simons and Posting Blogs"
+ ],
+ "codeforces/cf1083/d.cpp": [
+  "CF2205D",
+  "Simons and Beating Peaks"
+ ],
+ "codeforces/cf1083/e.cpp": [
+  "CF2205E",
+  "Simons and Dividing the Rhythm"
+ ],
+ "codeforces/cf1083/e2.cpp": [
+  "CF2205E",
+  "Simons and Dividing the Rhythm"
+ ],
+ "codeforces/cf1084/h.cpp": [
+  "CF2200H",
+  "Six Seven"
+ ],
+ "codeforces/cf1102/a.cpp": [
+  "CF2234A",
+  "Euclid, Sequence and Two Numbers"
+ ],
+ "codeforces/cf1102/b.cpp": [
+  "CF2234B",
+  "Palindrome, Twelve and Two Terms"
+ ],
+ "codeforces/cf1102/c.cpp": [
+  "CF2234C",
+  "Vessels, Heights and Two Versions (Easy Version)"
+ ],
+ "codeforces/cf1102/c2.cpp": [
+  "CF2234C",
+  "Vessels, Heights and Two Versions (Easy Version)"
+ ],
+ "codeforces/cf1102/d.cpp": [
+  "CF2234D",
+  "XOR, Expression and Two Binary Numbers"
+ ],
+ "codeforces/cf1102/d.py": [
+  "CF2234D",
+  "XOR, Expression and Two Binary Numbers"
+ ],
+ "codeforces/cf1102/e.cpp": [
+  "CF2234E",
+  "Vlad, Misha and Two Arrays"
+ ],
+ "codeforces/cf1102/f.cpp": [
+  "CF2234F",
+  "Vessels, Heights and Two Versions (Hard Version)"
+ ],
+ "codeforces/cf1102/g.cpp": [
+  "CF2234G",
+  "Stripe, Token and Two Players"
+ ],
+ "codeforces/cf1104/f.cpp": [
+  "CF2237F",
+  "Paint the Array"
+ ],
+ "codeforces/cf1108/a.cpp": [
+  "CF2246A",
+  "farmpiggie and Subset Sum"
+ ],
+ "codeforces/cf1108/b.cpp": [
+  "CF2246B",
+  "ezraft and Array"
+ ],
+ "codeforces/cf1108/c.cpp": [
+  "CF2246C",
+  "0mar and Alternating Sums"
+ ],
+ "codeforces/cf1108/c2.cpp": [
+  "CF2246C",
+  "0mar and Alternating Sums"
+ ],
+ "codeforces/cf1108/d.cpp": [
+  "CF2246D",
+  "diss_quack and Array Game"
+ ],
+ "codeforces/cf1108/e.cpp": [
+  "CF2246E",
+  "lce4113 and Security Game"
+ ],
+ "codeforces/cf1108/f.cpp": [
+  "CF2246F",
+  "Whoname and Unsorted Array"
+ ],
+ "codeforces/cf1109/g.cpp": [
+  "CF2244G",
+  "Yura and Deadlines"
+ ],
+ "codeforces/cf1110/d1.cpp": [
+  "CF2245D1",
+  "Construct an Array (Easy Version)"
+ ],
+ "codeforces/cf1110/d2.cpp": [
+  "CF2245D2",
+  "Construct an Array (Hard Version)"
+ ],
+ "codeforces/cf1110/e.cpp": [
+  "CF2245E",
+  "Tom and Jerry"
+ ],
+ "codeforces/cf1113/e.cpp": [
+  "CF2248E",
+  "Excuse for Breaks"
+ ],
+ "codeforces/cf1114/a.cpp": [
+  "CF2254A",
+  "Riptide"
+ ],
+ "codeforces/cf1114/b.cpp": [
+  "CF2254B",
+  "Evanescent"
+ ],
+ "codeforces/cf1114/c1.cpp": [
+  "CF2254C1",
+  "Marenol (easy version)"
+ ],
+ "codeforces/cf1114/c2.cpp": [
+  "CF2254C2",
+  "Marenol (hard version)"
+ ],
+ "codeforces/cf1114/d.cpp": [
+  "CF2254D",
+  "Silhouette"
+ ],
+ "codeforces/cf1114/e.cpp": [
+  "CF2254E",
+  "Chronostasis"
+ ],
+ "codeforces/cf1114/f.cpp": [
+  "CF2254F",
+  "Whiplash"
+ ],
+ "codeforces/cf1114/g.cpp": [
+  "CF2254G",
+  "Nightcrawler"
+ ],
+ "codeforces/cf1115/e.cpp": [
+  "CF2252E",
+  "Generational Triplets"
+ ],
+ "codeforces/cf1115/e2.cpp": [
+  "CF2252E",
+  "Generational Triplets"
+ ],
+ "codeforces/cf1115/e3.cpp": [
+  "CF2252E",
+  "Generational Triplets"
+ ],
+ "codeforces/cf1115/e4.cpp": [
+  "CF2252E",
+  "Generational Triplets"
+ ],
+ "codeforces/cf1116/a.cpp": [
+  "CF2256A",
+  "Three Numbers on the Blackboard"
+ ],
+ "codeforces/cf1116/a2.cpp": [
+  "CF2256A",
+  "Three Numbers on the Blackboard"
+ ],
+ "codeforces/cf1116/b.cpp": [
+  "CF2256B",
+  "Domino Tiles"
+ ],
+ "codeforces/cf1116/c.cpp": [
+  "CF2256C",
+  "Hot Potatoes at the Fairy Warehouse"
+ ],
+ "codeforces/cf1116/d.cpp": [
+  "CF2256D",
+  "A Ribbon for Tomorrow"
+ ],
+ "codeforces/cf1116/e.cpp": [
+  "CF2256E",
+  "Even If the World Turns"
+ ],
+ "codeforces/cf1116/f.cpp": [
+  "CF2256F",
+  "How Long Until Nothing Remains?"
+ ],
+ "codeforces/cf1117/e.cpp": [
+  "CF2257E",
+  "Busy Beaver"
+ ],
+ "codeforces/cf1117/e2.cpp": [
+  "CF2257E",
+  "Busy Beaver"
+ ],
+ "codeforces/cf1117/e3.cpp": [
+  "CF2257E",
+  "Busy Beaver"
+ ],
+ "codeforces/cf1117/f2.cpp": [
+  "CF2257F2",
+  "Beaver's Jumping Track (Hard Version)"
+ ],
+ "codeforces/cf1118/a.cpp": [
+  "CF2258A",
+  "Odd Eraser"
+ ],
+ "codeforces/cf1118/b.cpp": [
+  "CF2258B1",
+  "Carrot Chopdown (Easy Version)"
+ ],
+ "codeforces/cf1118/c.cpp": [
+  "CF2258C",
+  "Far Cities"
+ ],
+ "codeforces/cf1118/e.cpp": [
+  "CF2258E",
+  "DivMEX"
+ ],
+ "codeforces/cf1120/a.cpp": [
+  "CF2263A",
+  "Min Max Game"
+ ],
+ "codeforces/cf1120/b.cpp": [
+  "CF2263B",
+  "Min Matrices"
+ ],
+ "codeforces/cf1123/a.cpp": [
+  "CF2267A",
+  "Turn Into a Palindrome"
+ ],
+ "codeforces/cf1123/b.cpp": [
+  "CF2267B",
+  "Fashionable Array"
+ ],
+ "codeforces/cf1123/c.cpp": [
+  "CF2267C",
+  "GCD Treasury"
+ ],
+ "codeforces/cf1123/d.cpp": [
+  "CF2267D",
+  "Backrooms Hill"
+ ],
+ "codeforces/cf1123/e.cpp": [
+  "CF2267E",
+  "Clean Substrings"
+ ],
+ "codeforces/cf1123/f1.cpp": [
+  "CF2267F1",
+  "XOR Transformations (Easy Version)"
+ ],
+ "codeforces/cf1123/f2.cpp": [
+  "CF2267F2",
+  "XOR Transformations (Hard Version)"
+ ],
+ "codeforces/cf1123/f3.cpp": [
+  "CF2267F2",
+  "XOR Transformations (Hard Version)"
+ ],
+ "codeforces/cf1124/a.cpp": [
+  "CF2269A",
+  "SauSaGe Bank"
+ ],
+ "codeforces/cf1124/b.cpp": [
+  "CF2269B",
+  "KiaKio and Squared Numbers"
+ ],
+ "codeforces/cf1124/c.cpp": [
+  "CF2269C",
+  "K Is Important"
+ ],
+ "codeforces/cf1124/d.cpp": [
+  "CF2269D",
+  "What a SauSaGe! It's All Meat"
+ ],
+ "codeforces/cf1124/d2.cpp": [
+  "CF2269D",
+  "What a SauSaGe! It's All Meat"
+ ],
+ "codeforces/cf1124/d3.cpp": [
+  "CF2269D",
+  "What a SauSaGe! It's All Meat"
+ ],
+ "codeforces/cf1124/e.cpp": [
+  "CF2269E",
+  "KiaKio and Energy Intervals"
+ ],
+ "codeforces/cf1125/f2_hack.cpp": [
+  "CF2275F",
+  "Tea Blend"
+ ],
+ "codeforces/cf1125/f3_hack.cpp": [
+  "CF2275F",
+  "Tea Blend"
+ ],
+ "codeforces/cf1125/f4.cpp": [
+  "CF2275F",
+  "Tea Blend"
+ ],
+ "codeforces/cf1125/f4_2.cpp": [
+  "CF2275F",
+  "Tea Blend"
+ ],
+ "codeforces/cf1125/f_hack.cpp": [
+  "CF2275F",
+  "Tea Blend"
+ ],
+ "codeforces/cf1130/f.cpp": [
+  "CF2272F",
+  "Tree Reduction Game"
+ ],
+ "codeforces/cf1131/g.cpp": [
+  "CF2278G",
+  "0s and 1s"
+ ],
+ "codeforces/cf1131/g2.cpp": [
+  "CF2278G",
+  "0s and 1s"
+ ],
+ "codeforces/cf1132/a.cpp": [
+  "CF2284A2",
+  "15K4JR3B (Hard Version)"
+ ],
+ "codeforces/cf1132/b.cpp": [
+  "CF2284B",
+  "Introduction to the Niche Internet"
+ ],
+ "codeforces/cf1132/c.cpp": [
+  "CF2284C1",
+  "Disgusting + GCD (Constructive Version)"
+ ],
+ "codeforces/cf1132/c2.cpp": [
+  "CF2284C2",
+  "Disgusting + GCD (Checker Version)"
+ ],
+ "codeforces/cf1132/d.cpp": [
+  "CF2284D",
+  "The Theorem of Two Cans"
+ ],
+ "codeforces/cf1140/g.cpp": [
+  "CF2295G",
+  "Shortest Statement Ever"
+ ],
+ "codeforces/cf131/d.cpp": [
+  "CF213D",
+  "Stars"
+ ],
+ "codeforces/cf155/d.cpp": [
+  "CF254D",
+  "Rats"
+ ],
+ "codeforces/cf180/c.cpp": [
+  "CF297C",
+  "Splitting the Uniqueness"
+ ],
+ "codeforces/cf195/d.cpp": [
+  "CF336D",
+  "Vasily the Bear and Beautiful Strings"
+ ],
+ "codeforces/cf204/e.cpp": [
+  "CF351E",
+  "Jeff and Permutation"
+ ],
+ "codeforces/cf258/d.cpp": [
+  "CF451D",
+  "Count Good Substrings"
+ ],
+ "codeforces/cf305/b.cpp": [
+  "CF547B",
+  "Mike and Feet"
+ ],
+ "codeforces/cf313/a.cpp": [
+  "CF559A",
+  "Gerald's Hexagon"
+ ],
+ "codeforces/cf313/c.cpp": [
+  "CF559C",
+  "Gerald and Giant Chess"
+ ],
+ "codeforces/cf344/c.cpp": [
+  "CF631C",
+  "Report"
+ ],
+ "codeforces/cf346/g.cpp": [
+  "CF659G",
+  "Fence Divercity"
+ ],
+ "codeforces/cf346/g2.cpp": [
+  "CF659G",
+  "Fence Divercity"
+ ],
+ "codeforces/cf376/f.cpp": [
+  "CF731F",
+  "Video Cards"
+ ],
+ "codeforces/cf383/c.cpp": [
+  "CF741C",
+  "Arpa’s overnight party and Mehrdad’s silent entering"
+ ],
+ "codeforces/cf390/a.cpp": [
+  "CF754A",
+  "Lesha and array splitting"
+ ],
+ "codeforces/cf417/e.cpp": [
+  "CF417E",
+  "Square Table"
+ ],
+ "codeforces/cf420/a.cpp": [
+  "CF821A",
+  "Okabe and Future Gadget Laboratory"
+ ],
+ "codeforces/cf453/c.cpp": [
+  "CF901C",
+  "Bipartite Segments"
+ ],
+ "codeforces/cf461/f.cpp": [
+  "CF922F",
+  "Divisibility"
+ ],
+ "codeforces/cf498/f.cpp": [
+  "CF1006F",
+  "Xor-Paths"
+ ],
+ "codeforces/cf539/e.cpp": [
+  "CF1109E",
+  "Sasha and a Very Easy Test"
+ ],
+ "codeforces/cf601/e.cpp": [
+  "CF1254E",
+  "Send Tree to Charlie"
+ ],
+ "codeforces/cf604/d.cpp": [
+  "CF1265D",
+  "Beautiful Sequence"
+ ],
+ "codeforces/cf647/b.cpp": [
+  "CF1361B",
+  "Johnny and Grandmaster"
+ ],
+ "codeforces/cf669/d.cpp": [
+  "CF1407D",
+  "Discrete Centrifugal Jumps"
+ ],
+ "codeforces/cf680/a.cpp": [
+  "CF1444A",
+  "Division"
+ ],
+ "codeforces/cf680/b.cpp": [
+  "CF1444B",
+  "Divide and Sum"
+ ],
+ "codeforces/cf682/e.cpp": [
+  "CF1438E",
+  "Yurii Can Do Everything"
+ ],
+ "codeforces/cf698/c.cpp": [
+  "CF1477C",
+  "Nezzar and Nice Beatmap"
+ ],
+ "codeforces/cf732/b.cpp": [
+  "CF1545B",
+  "AquaMoon and Chess"
+ ],
+ "codeforces/cf732/c.cpp": [
+  "CF1545C",
+  "AquaMoon and Permutations"
+ ],
+ "codeforces/cf751/c.cpp": [
+  "CF1601C",
+  "Optimal Insertion"
+ ],
+ "codeforces/cf758/e.cpp": [
+  "CF1608E",
+  "The Cells on the Paper"
+ ],
+ "codeforces/cf774/d.cpp": [
+  "CF1646D",
+  "Weight the Tree"
+ ],
+ "codeforces/cf774/e.cpp": [
+  "CF1646E",
+  "Power Board"
+ ],
+ "codeforces/cf774/e2.cpp": [
+  "CF1646E",
+  "Power Board"
+ ],
+ "codeforces/cf775/b.cpp": [
+  "CF1648B",
+  "Integral Array"
+ ],
+ "codeforces/cf775/c.cpp": [
+  "CF1648C",
+  "Tyler and Strings"
+ ],
+ "codeforces/cf780/f.cpp": [
+  "CF780F",
+  "Axel and Marston in Bitland"
+ ],
+ "codeforces/cf816/e.cpp": [
+  "CF1715E",
+  "Long Way Home"
+ ],
+ "codeforces/cf818/d.cpp": [
+  "CF1717D",
+  "Madoka and The Corruption Scheme"
+ ],
+ "codeforces/cf821/c.cpp": [
+  "CF1733C",
+  "Parity Shuffle Sorting"
+ ],
+ "codeforces/cf840/c.cpp": [
+  "CF1763C",
+  "Another Array Problem"
+ ],
+ "codeforces/cf852/e.cpp": [
+  "CF1793E",
+  "Velepin and Marketing"
+ ],
+ "codeforces/cf854/c.cpp": [
+  "CF1799C",
+  "Double Lexicographically Minimum"
+ ],
+ "codeforces/cf872/b2.cpp": [
+  "CF1824B2",
+  "LuoTianyi and the Floating Islands (Hard Version)"
+ ],
+ "codeforces/cf881/f.cpp": [
+  "CF1843F2",
+  "Omsk Metro (hard version)"
+ ],
+ "codeforces/cf889/c.cpp": [
+  "CF1854C",
+  "Expected Destruction"
+ ],
+ "codeforces/cf912/d2.cpp": [
+  "CF1903D2",
+  "Maximum And Queries (hard version)"
+ ],
+ "codeforces/cf930/c.cpp": [
+  "CF1936C",
+  "Pokémon Arena"
+ ],
+ "codeforces/cf936/f.cpp": [
+  "CF1946F",
+  "Nobody is needed"
+ ],
+ "codeforces/cf940/b.cpp": [
+  "CF1957B",
+  "A BIT of a Construction"
+ ],
+ "codeforces/cf953/e.cpp": [
+  "CF1978E",
+  "Computing Machine"
+ ],
+ "codeforces/cf958/c.cpp": [
+  "CF1988C",
+  "Increasing Sequence with Fixed OR"
+ ],
+ "codeforces/cf961/c.cpp": [
+  "CF1995C",
+  "Squaring"
+ ],
+ "codeforces/cf969/b.cpp": [
+  "CF2006B",
+  "Iris and the Tree"
+ ],
+ "codeforces/cf979/f.cpp": [
+  "CF2030F",
+  "Orangutan Approved Subarrays"
+ ],
+ "codeforces/cf987/c.cpp": [
+  "CF2031C",
+  "Penchick and BBQ Buns"
+ ],
+ "codeforces/cf998/g.cpp": [
+  "CF2060G",
+  "Bugged Sort"
+ ],
+ "codeforces/cf999/d.cpp": [
+  "CF2061D",
+  "Kevin and Numbers"
+ ],
+ "codeforces/codeton2/f.cpp": [
+  "CF1704F",
+  "Colouring Game"
+ ],
+ "codeforces/deepinfra1/e.cpp": [
+  "CF2271E",
+  "Array Emptying"
+ ],
+ "codeforces/deepinfra1/f.cpp": [
+  "CF2271F",
+  "Beautiful Pillers"
+ ],
+ "codeforces/deepinfra1/f2.cpp": [
+  "CF2271F",
+  "Beautiful Pillers"
+ ],
+ "codeforces/edu136/b.cpp": [
+  "CF1739B",
+  "Array Recovery"
+ ],
+ "codeforces/edu140/c.cpp": [
+  "CF1767C",
+  "Count Binary Strings"
+ ],
+ "codeforces/edu148/e.cpp": [
+  "CF1832E",
+  "Combinatorics Problem"
+ ],
+ "codeforces/edu149/f.cpp": [
+  "CF1837F",
+  "Editorial for Two"
+ ],
+ "codeforces/edu168/b.cpp": [
+  "CF1997B",
+  "Make Three Regions"
+ ],
+ "codeforces/edu180/d.cpp": [
+  "CF2112D",
+  "Reachability and Tree"
+ ],
+ "codeforces/edu185/e.cpp": [
+  "CF2170E",
+  "Binary Strings and Blocks"
+ ],
+ "codeforces/edu186/a.cpp": [
+  "CF2182A",
+  "New Year String"
+ ],
+ "codeforces/edu186/a.py": [
+  "CF2182A",
+  "New Year String"
+ ],
+ "codeforces/edu186/b.py": [
+  "CF2182B",
+  "New Year Cake"
+ ],
+ "codeforces/edu186/c.cpp": [
+  "CF2182C",
+  "Production of Snowmen"
+ ],
+ "codeforces/edu186/c.py": [
+  "CF2182C",
+  "Production of Snowmen"
+ ],
+ "codeforces/edu186/d.py": [
+  "CF2182D",
+  "Christmas Tree Decoration"
+ ],
+ "codeforces/edu186/e.cpp": [
+  "CF2182E",
+  "New Year's Gifts"
+ ],
+ "codeforces/edu186/f1.cpp": [
+  "CF2182F1",
+  "Christmas Reindeer (easy version)"
+ ],
+ "codeforces/edu186/f2.cpp": [
+  "CF2182F2",
+  "Christmas Reindeer (hard version)"
+ ],
+ "codeforces/edu190/e.cpp": [
+  "CF2230E",
+  "Minimum Influence"
+ ],
+ "codeforces/edu194/a.cpp": [
+  "CF2260A",
+  "Monocarp's Contest"
+ ],
+ "codeforces/edu194/b.cpp": [
+  "CF2260B",
+  "Monocarp and Projects"
+ ],
+ "codeforces/edu194/c.cpp": [
+  "CF2260C",
+  "Maximize XOR, Minimize Operations"
+ ],
+ "codeforces/edu194/d.cpp": [
+  "CF2260D",
+  "Signs of Prefix Sums"
+ ],
+ "codeforces/edu194/d2.cpp": [
+  "CF2260D",
+  "Signs of Prefix Sums"
+ ],
+ "codeforces/edu194/e.cpp": [
+  "CF2260E",
+  "Cyclic Balance"
+ ],
+ "codeforces/edu194/e2.cpp": [
+  "CF2260E",
+  "Cyclic Balance"
+ ],
+ "codeforces/edu194/f.cpp": [
+  "CF2260F",
+  "Edge Three-Coloring"
+ ],
+ "codeforces/edu194/f2.cpp": [
+  "CF2260F",
+  "Edge Three-Coloring"
+ ],
+ "codeforces/edu195/a.cpp": [
+  "CF2276A",
+  "Perfect Sandwiches"
+ ],
+ "codeforces/edu195/b.cpp": [
+  "CF2276B",
+  "Replace and Compress"
+ ],
+ "codeforces/edu195/c.cpp": [
+  "CF2276C",
+  "Subarrays"
+ ],
+ "codeforces/edu195/d.cpp": [
+  "CF2276D",
+  "Caveman"
+ ],
+ "codeforces/edu195/e.cpp": [
+  "CF2276E",
+  "Good Substrings"
+ ],
+ "codeforces/edu195/f.cpp": [
+  "CF2276F",
+  "Permutation Coloring Game"
+ ],
+ "codeforces/edu196/a.cpp": [
+  "CF2283A",
+  "Numbers on the Board"
+ ],
+ "codeforces/edu196/b.cpp": [
+  "CF2283B",
+  "Rhythmic String"
+ ],
+ "codeforces/edu196/c.cpp": [
+  "CF2283C",
+  "Big XOR"
+ ],
+ "codeforces/edu196/d.cpp": [
+  "CF2283D",
+  "Black, Gray and White"
+ ],
+ "codeforces/edu196/e.cpp": [
+  "CF2283E",
+  "Partition of a Binary String"
+ ],
+ "codeforces/edu196/f.cpp": [
+  "CF2283F",
+  "Minimize the Graph"
+ ],
+ "codeforces/edu197/a.cpp": [
+  "CF2293A",
+  "Sticky Key"
+ ],
+ "codeforces/edu27/f.cpp": [
+  "CF845F",
+  "Guards In The Storehouse"
+ ],
+ "codeforces/edu3/f.cpp": [
+  "CF609F",
+  "Frogs and mosquitoes"
+ ],
+ "codeforces/edu33/f.cpp": [
+  "CF893F",
+  "Subtree Minimum Query"
+ ],
+ "codeforces/edu38/f.cpp": [
+  "CF938F",
+  "Erasing Substrings"
+ ],
+ "codeforces/edu9/e.cpp": [
+  "CF632E",
+  "Thief in a Shop"
+ ],
+ "codeforces/global25/d.cpp": [
+  "CF1951D",
+  "Buying Jewels"
+ ],
+ "codeforces/global27/c.cpp": [
+  "CF2035C",
+  "Alya and Permutation"
+ ],
+ "codeforces/global27/e.py": [
+  "CF2035E",
+  "Monster"
+ ],
+ "codeforces/global29/e.cpp": [
+  "CF2147E",
+  "Maximum OR Popcount"
+ ],
+ "codeforces/global31/c.cpp": [
+  "CF2180C",
+  "XOR-factorization"
+ ],
+ "codeforces/global31/e.cpp": [
+  "CF2180E",
+  "No Effect XOR"
+ ],
+ "codeforces/goodbye2024/f.cpp": [
+  "CF2053F",
+  "Earnest Matrix Complement"
+ ],
+ "codeforces/goodbye2025/f.cpp": [
+  "CF2178F",
+  "Conquer or of Forest"
+ ],
+ "codeforces/hello2026/a.cpp": [
+  "CF2183A",
+  "Binary Array Game"
+ ],
+ "codeforces/hello2026/b.cpp": [
+  "CF2183B",
+  "Yet Another MEX Problem"
+ ],
+ "codeforces/hello2026/c.cpp": [
+  "CF2183C",
+  "War Strategy"
+ ],
+ "codeforces/hello2026/d1.cpp": [
+  "CF2183D1",
+  "Tree Coloring (Easy Version)"
+ ],
+ "codeforces/hello2026/d2.cpp": [
+  "CF2183D2",
+  "Tree Coloring (Hard Version)"
+ ],
+ "codeforces/hello2026/e.cpp": [
+  "CF2183E",
+  "LCM is Legendary Counting Master"
+ ],
+ "codeforces/jakarta2024/h.cpp": [
+  "CF2045H",
+  "Missing Separators"
+ ],
+ "codeforces/nerc2024/d.cpp": [
+  "CF2052D",
+  "DAG Serialization"
+ ],
+ "codeforces/think-cellround1/c.cpp": [
+  "CF1930C",
+  "Lexicographically Largest"
+ ],
+ "codeforces/cf657/b.cpp": [
+  "CF657B",
+  "Bear and Forgotten Equation"
+ ],
+ "codeforces/cf687/d.cpp": [
+  "CF1457D",
+  "XOR-gun"
+ ],
+ "codeforces/hello2026/d3.cpp": [
+  "CF2183D2",
+  "Tree Coloring (Hard Version)"
+ ],
+ "codeforces/hello2026/d4.cpp": [
+  "CF2183D2",
+  "Tree Coloring (Hard Version)"
+ ],
+ "atcoder/arc098/b.cpp": [
+  "ABC098D",
+  "Xor Sum 2",
+  "arc098_b"
+ ]
+}

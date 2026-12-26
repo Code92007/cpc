@@ -1,0 +1,153 @@
+[
+  {
+    "id": "CF1406E",
+    "title": "Deleting Numbers",
+    "url": "https://codeforces.com/contest/1406/problem/E",
+    "source": "https://blog.csdn.net/Code92007/article/details/108671112",
+    "tags": [
+      "交互、分块与素数分布"
+    ],
+    "oj": "Codeforces"
+  },
+  {
+    "id": "CF958E3",
+    "title": "Guard Duty (hard)",
+    "url": "https://codeforces.com/contest/958/problem/E3",
+    "source": "https://blog.csdn.net/Code92007/article/details/142625064",
+    "tags": [
+      "凸包构造"
+    ],
+    "oj": "Codeforces"
+  },
+  {
+    "id": "AGC066A",
+    "title": "Adjacent Difference",
+    "url": "https://atcoder.jp/contests/agc066/tasks/agc066_a",
+    "source": "https://blog.csdn.net/Code92007/article/details/137250788",
+    "tags": [
+      "互补构造"
+    ],
+    "oj": "AtCoder"
+  },
+  {
+    "id": "UVA11129",
+    "title": "An antiarithmetic permutation",
+    "url": "https://vjudge.net/problem/UVA-11129",
+    "source": "https://blog.csdn.net/Code92007/article/details/104402991",
+    "tags": [
+      "奇偶分治"
+    ],
+    "oj": "UVa"
+  },
+  {
+    "id": "NC7501G",
+    "title": "Tree Projection",
+    "url": "https://ac.nowcoder.com/acm/contest/7501/G",
+    "source": "https://blog.csdn.net/Code92007/article/details/109383774",
+    "tags": [
+      "逆序构树"
+    ],
+    "oj": "牛客"
+  },
+  {
+    "id": "CF103627C",
+    "title": "AND PLUS OR",
+    "url": "https://codeforces.com/gym/103627/problem/C",
+    "source": "https://blog.csdn.net/Code92007/article/details/137160798",
+    "tags": [
+      "局部化观察"
+    ],
+    "oj": "GYM"
+  },
+  {
+    "id": "CF618F",
+    "title": "Double Knapsack",
+    "url": "https://codeforces.com/contest/618/problem/F",
+    "source": "https://blog.csdn.net/Code92007/article/details/113486909",
+    "tags": [
+      "前缀和构造"
+    ],
+    "oj": "Codeforces"
+  },
+  {
+    "id": "HYDRO1512",
+    "title": "马",
+    "url": "https://kedacun.ac/p/1512?tid=66515de15fc569b8daa8f4e2",
+    "source": "https://blog.csdn.net/Code92007/article/details/139412305",
+    "tags": [
+      "矩形挖角构造"
+    ],
+    "oj": "HydroOJ"
+  },
+  {
+    "id": "AGC066B",
+    "title": "Decreasing Digit Sums",
+    "url": "https://atcoder.jp/contests/agc066/tasks/agc066_b",
+    "source": "https://blog.csdn.net/Code92007/article/details/137250903",
+    "tags": [
+      "逆向与拼接"
+    ],
+    "oj": "AtCoder"
+  },
+  {
+    "id": "CF297C",
+    "title": "Splitting the Uniqueness",
+    "url": "https://codeforces.com/problemset/problem/297/C",
+    "source": "https://zhuanlan.zhihu.com/p/2053581230944286167",
+    "tags": [
+      "三段构造"
+    ],
+    "oj": "Codeforces"
+  },
+  {
+    "id": "CF741C",
+    "title": "Arpa’s overnight party and Mehrdad’s silent entering",
+    "url": "https://codeforces.com/problemset/problem/741/C",
+    "source": "https://zhuanlan.zhihu.com/p/2092790627243185723",
+    "tags": [
+      "主动加强约束"
+    ],
+    "oj": "Codeforces"
+  },
+  {
+    "id": "CF1545C",
+    "title": "AquaMoon and Permutations",
+    "url": "https://codeforces.com/problemset/problem/1545/C",
+    "source": "https://zhuanlan.zhihu.com/p/2057122102038246312",
+    "tags": [
+      "拉丁方转二分图"
+    ],
+    "oj": "Codeforces"
+  },
+  {
+    "id": "QOJ24251",
+    "title": "Cryogenic",
+    "url": "https://qoj.ac/contest/4597/problem/24251",
+    "source": "https://zhuanlan.zhihu.com/p/2094856078160933971",
+    "tags": [
+      "局部纠错构造"
+    ],
+    "oj": "QOJ"
+  },
+  {
+    "id": "ARC214D",
+    "title": "Distinct Sum Grid Path",
+    "url": "https://atcoder.jp/contests/arc214/tasks/arc214_d",
+    "source": "https://zhuanlan.zhihu.com/p/2102151925789626915",
+    "tags": [
+      "路径排名构造"
+    ],
+    "oj": "AtCoder"
+  },
+  {
+    "id": "NC-2026-HANJIA3-D",
+    "title": "系ぎて",
+    "source": "https://blog.csdn.net/Code92007/article/details/157886065",
+    "tags": [
+      "最短路",
+      "分类讨论"
+    ],
+    "oj": "牛客",
+    "date": "2026-02-09"
+  }
+]

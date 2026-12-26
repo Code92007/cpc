@@ -1,0 +1,1592 @@
+{
+ "思维题题单": [
+  {
+   "id": "CF2246E",
+   "oj": "Codeforces",
+   "title": "CF2246 E — lce4113 and Security Game",
+   "url": "https://codeforces.com/contest/2246/problem/E",
+   "tags": [
+    "交互",
+    "位运算",
+    "概率"
+   ],
+   "note": "Codeforces Round 1108 (Div. 2) E（CF2246E）。交互思维题。第一轮的回答可能来自按位与，也可能来自按位或。关键是区分哪些信息在第一次询问后就已固定，哪些选择还可以随机化。"
+  },
+  {
+   "id": "CF757F",
+   "oj": "Codeforces",
+   "title": "CF757 F — Team Rocket Rises Again",
+   "url": "https://codeforces.com/contest/757/problem/F",
+   "tags": [
+    "Dijkstra",
+    "最短路 DAG",
+    "必经点",
+    "染色"
+   ],
+   "note": "Codeforces Round 391 F（CF757F）。在最短路 DAG 上把起点染成 0。其余可达点若所有前驱都带有同一种非零颜色，就继承该颜色，否则用自己的编号染色。颜色恰好是离开起点后的第一个必经点。删任意点只能影响同色城市，删掉颜色对应的城市就能影响整组。只求最大值时，统计最大同色组即可，无需建出整棵支配树。"
+  },
+  {
+   "id": "CF2223C",
+   "oj": "Codeforces",
+   "title": "CF2223 C — Zhily and Signpost",
+   "url": "https://codeforces.com/problemset/problem/2223/C",
+   "tags": [
+    "数论",
+    "同余",
+    "最小公倍数",
+    "树上离线询问"
+   ],
+   "note": "Codeforces Round 1097 (Div. 1) C（CF2223C）。哪些出发时刻能走到同一节点？沿途每个路口的选择和到达该处的用时都已确定。若路口有 k 个孩子，就能确定出发时刻除以 k 的余数。记此前所有 k 的最小公倍数为 L。若当前孩子数 d 整除 L，整组询问走向同一个孩子。否则按去向分组，L 更新为 lcm(L, d)，至少翻倍。L 超过 10¹⁸ 后，组内出发时刻必然相同。"
+  },
+  {
+   "id": "CF1732C2",
+   "oj": "Codeforces",
+   "title": "CF1732 C2 — Sheikh (Hard Version)",
+   "url": "https://codeforces.com/problemset/problem/1732/C2",
+   "tags": [
+    "双指针",
+    "位运算",
+    "前缀和",
+    "前缀异或和"
+   ],
+   "note": "Codeforces Round 830 (Div. 2) C2（CF1732C2）。区间扩大时，区间和减异或和不会变小，所以整段就能取到最大值。若删掉一个非零数后价值不变，异或和至少少一个二进制 1。跳过零后，两端合计最多删掉 30 个数，用双指针找最短区间。"
+  },
+  {
+   "id": "AGC057B",
+   "oj": "AtCoder",
+   "title": "AGC057 B — 2A + x",
+   "url": "https://atcoder.jp/contests/agc057/tasks/agc057_b",
+   "tags": [
+    "贪心",
+    "排序",
+    "可达区间"
+   ],
+   "note": "把所有元素共有的操作轮次留到最后。先固定原最大值 M，每个数只需保留 M 两侧最近的可达值。按左候选值排序，枚举分界点，前缀选右、后缀选左，求出最小极差 D。全体再操作一轮，极差最小能变成 max(0, 2D − X)，所以 D < X 时能缩到 0，否则无法缩小。"
+  },
+  {
+   "id": "CF1775E",
+   "oj": "Codeforces",
+   "title": "CF1775 E — The Human Equation",
+   "url": "https://codeforces.com/contest/1775/problem/E",
+   "tags": [
+    "前缀和",
+    "贪心"
+   ],
+   "note": "Codeforces Round 843 (Div. 2) E（CF1775E）。把原数组看作前缀和的差分。要让任选的一组前缀和同时加一，只需在每个连续段的开头加一、结束后减一，延伸到末尾的段省去最后的减一。反向操作同理。每轮让正前缀和一起减一或负前缀和一起加一，最少次数就是包含空前缀的极差。"
+  },
+  {
+   "id": "CF2297F",
+   "oj": "Codeforces",
+   "title": "CF2297 F — Left Right, Right Left...",
+   "url": "https://codeforces.com/contest/2297/problem/F",
+   "tags": [
+    "双指针",
+    "有序集合"
+   ],
+   "note": "从排好序的结果倒推：移过的奇数只能形成前缀，移过的偶数只能形成后缀。按值去掉最长的全奇前缀和全偶后缀，只需检查剩余元素在原区间中是否递增。合法区间的子区间也合法，用双指针配合有序集合即可维护。"
+  },
+  {
+   "id": "CF1406E",
+   "oj": "Codeforces",
+   "title": "CF1406 E — Deleting Numbers",
+   "url": "https://codeforces.com/contest/1406/problem/E",
+   "tags": [
+    "交互",
+    "分块",
+    "素数分布",
+    "猜数"
+   ],
+   "note": "Codeforces Round #670 (Div. 2) E。利用目标数不会被删除的性质，对比本地模拟与实际集合大小；按素数分块批量删除，出现差异后再定位目标的质因子，并询问素数幂恢复答案。关键是用批量检测节省交互次数。"
+  },
+  {
+   "id": "CF2293E",
+   "oj": "Codeforces",
+   "title": "CF2293 E — Subsegment Inversion",
+   "url": "https://codeforces.com/contest/2293/problem/E",
+   "tags": [
+    "异或差分",
+    "随机哈希",
+    "计数"
+   ],
+   "note": "区间翻转经异或差分转为两个边界变化，再通过各翻转一位的相遇计数统计答案。方法常见，考察表示转化与去重计数；实现异或哈希时需避免直接使用 MT19937 的线性输出。"
+  },
+  {
+   "id": "ARC217B",
+   "oj": "AtCoder",
+   "title": "ARC217 B — Not High Element",
+   "url": "https://atcoder.jp/contests/arc217/tasks/arc217_b",
+   "tags": [
+    "前缀最大值",
+    "势能法",
+    "贡献计数"
+   ],
+   "note": ""
+  }
+ ],
+ "软件招题单": [
+  {
+   "id": "ARC225E",
+   "oj": "AtCoder",
+   "title": "ARC225 E — Gap Swap (hard)",
+   "url": "https://atcoder.jp/contests/arc225/tasks/arc225_e",
+   "tags": [],
+   "note": "AtCoder Regular Contest 225 · E。关键势能难以发现，找到后可构造达到下界的交换过程，严格证明最优值。"
+  },
+  {
+   "id": "QOJ22921",
+   "oj": "QOJ",
+   "title": "2026 CCPC 长春站 L — 故事",
+   "url": "https://qoj.ac/contest/4582/problem/22921",
+   "tags": [],
+   "note": "第十二届 CCPC 长春站 · L。全局回文消除可化成局部规则与交错段抵消，关键转化隐蔽，结论有构造性证明。"
+  },
+  {
+   "id": "U752318",
+   "oj": "洛谷",
+   "title": "U752318 — 青蛙跳",
+   "url": "https://www.luogu.com.cn/problem/U752318",
+   "tags": [],
+   "note": "不同跳长避开 n−1 个雷点。难点是同时维持跳长与雷点数量的归纳条件；构造给出后可逐步证明、检验。"
+  },
+  {
+   "id": "CF958E3",
+   "oj": "Codeforces",
+   "title": "CF958 E3 — Guard Duty (hard)",
+   "url": "https://codeforces.com/contest/958/problem/E3",
+   "tags": [],
+   "note": "Helvetic Coding Contest 2018 · E3。推荐凸包版构造：平衡切分与凸包边配对，结构难发现，递归正确性易核查。"
+  },
+  {
+   "id": "AGC066A",
+   "oj": "AtCoder",
+   "title": "AGC066 A — Adjacent Difference",
+   "url": "https://atcoder.jp/contests/agc066/tasks/agc066_a",
+   "tags": [],
+   "note": "设计两套互补的舍入方案，以代价之和控制预算。难点是想到这对构造，合法性与代价证明都很简洁。"
+  },
+  {
+   "id": "11129",
+   "oj": "UVa",
+   "title": "UVA11129 — An antiarithmetic permutation",
+   "url": "https://vjudge.net/problem/UVA-11129",
+   "tags": [],
+   "note": "把反等差排列按奇偶分块后递归，跨块由奇偶性排除，块内再缩放归纳；关键观察隐蔽，构造与证明简短。"
+  },
+  {
+   "id": "7501G",
+   "oj": "牛客",
+   "title": "2020 ICPC·小米网络选拔赛 G — Tree Projection",
+   "url": "https://ac.nowcoder.com/acm/contest/7501/G",
+   "tags": [],
+   "note": "从 DFS 序的逆序构造出发，维护一条链，再结合拓扑次序决定连接方式；构造方向隐蔽，两种遍历次序可分别归纳验证。"
+  },
+  {
+   "id": "CF103627C",
+   "oj": "GYM",
+   "title": "Open Cup Daejeon C — AND PLUS OR",
+   "url": "https://codeforces.com/gym/103627/problem/C",
+   "tags": [],
+   "note": "将全局违反不等式的集合对，逐步缩小成少数位的局部证据。难点是发现局部化，证明由简单不等式串联。"
+  },
+  {
+   "id": "CF618F",
+   "oj": "Codeforces",
+   "title": "CF618 F — Double Knapsack",
+   "url": "https://codeforces.com/contest/618/problem/F",
+   "tags": [],
+   "note": "先把任意子集收紧为连续段，再从前缀和之差与鸽巢原理构造等和子集；关键转化难想，结果容易验证。"
+  },
+  {
+   "id": "1512",
+   "oj": "HydroOJ",
+   "title": "2024 广东省赛 D — 马",
+   "url": "https://kedacun.ac/p/1512?tid=66515de15fc569b8daa8f4e2",
+   "tags": [],
+   "note": "利用中国象棋的蹩马腿规则，将摆放转成矩形挖角与三角形数分解；几何构造和数论之间的联系隐蔽，结果可直接检查。"
+  },
+  {
+   "id": "AGC066B",
+   "oj": "AtCoder",
+   "title": "AGC066 B — Decreasing Digit Sums",
+   "url": "https://atcoder.jp/contests/agc066/tasks/agc066_b",
+   "tags": [],
+   "note": "从反复乘 2 逆向想到 5 的幂，再通过拼接抵消数位和的局部上升；发现过程很巧，构造结果可逐次乘 2 验证。"
+  },
+  {
+   "id": "CF297C",
+   "oj": "Codeforces",
+   "title": "CF297 C — Splitting the Uniqueness",
+   "url": "https://codeforces.com/problemset/problem/297/C",
+   "tags": [],
+   "note": "排序后分成三段，前两段分别保证一个数组互异，第三段通过反向赋值同时保证两者互异；难点在于分配三段职责，证明只需单调性与值域分离。"
+  },
+  {
+   "id": "CF741C",
+   "oj": "Codeforces",
+   "title": "CF741 C — Arpa’s overnight party and Mehrdad’s silent entering",
+   "url": "https://codeforces.com/problemset/problem/741/C",
+   "tags": [],
+   "note": "主动加强条件，要求相邻座位成对异色；新增配对与原配对组成偶数交替环，二染色便同时满足所有限制。妙点在于增加约束反而得到必有解的简单构造。"
+  },
+  {
+   "id": "CF1545C",
+   "oj": "Codeforces",
+   "title": "CF1545 C — AquaMoon and Permutations",
+   "url": "https://codeforces.com/problemset/problem/1545/C",
+   "tags": [],
+   "note": "从生成保证中提炼删减后的行数上界，再用鸽巢原理逼出每个列值恰好出现两次；拉丁方的计数与构造由此转成二分图，关键性质链隐蔽而可逐步证明。"
+  },
+  {
+   "id": "QOJ24251",
+   "oj": "QOJ",
+   "title": "2026 ICPC 西安站热身赛 C — Cryogenic",
+   "url": "https://qoj.ac/contest/4597/problem/24251",
+   "tags": [],
+   "note": "把信息位与相邻位异或交错编码，让下一列提供第三个候选；相邻 2×2 至多一处错误，多数表决即可恢复。局部校验的重复利用很难想到，正确性可按列归纳。"
+  },
+  {
+   "id": "ARC214D",
+   "oj": "AtCoder",
+   "title": "ARC214 D — Distinct Sum Grid Path",
+   "url": "https://atcoder.jp/contests/arc214/tasks/arc214_d",
+   "tags": [],
+   "note": "把路径和互异转成组合对象的字典序排名，用被跳过分支的路径数设计格权；每条路径得到独有排名，数值上界也由路径总数控制。"
+  },
+  {
+   "id": "145205A",
+   "oj": "牛客",
+   "title": "2026 大连海事大学程序设计竞赛 A — acm战士",
+   "url": "https://ac.nowcoder.com/acm/contest/145205/A",
+   "tags": [
+    "通信构造",
+    "排列编码",
+    "取模"
+   ],
+   "note": "用编号和模 5 选择底牌，将删除展示牌后的排名拆成商和余数：余数由牌面推出，商用排列编码，另留升序表示 JOKER。关键是同时设计藏牌规则与编码，构造与解码可直接互证。"
+  }
+ ],
+ "拼好题题单": [
+  {
+   "id": "ARC228A",
+   "oj": "AtCoder",
+   "title": "ARC228 A — Row and Col swap",
+   "url": "https://atcoder.jp/contests/arc228/tasks/arc228_a",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "QOJ6789",
+   "oj": "QOJ",
+   "title": "QOJ6789 — Yet Another Game of Stones",
+   "url": "https://qoj.ac/contest/1301/problem/6789",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2164E",
+   "oj": "Codeforces",
+   "title": "CF2164 E — Journey",
+   "url": "https://codeforces.com/contest/2164/problem/E",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "ARC194D",
+   "oj": "AtCoder",
+   "title": "ARC194 D — Reverse Brackets",
+   "url": "https://atcoder.jp/contests/arc194/tasks/arc194_d",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "P18144",
+   "oj": "洛谷",
+   "title": "P18144 [NWRRC 2026] Museum",
+   "url": "https://www.luogu.com.cn/problem/P18144",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2230E",
+   "oj": "Codeforces",
+   "title": "CF2230 E — Minimum Influence",
+   "url": "https://codeforces.com/contest/2230/problem/E",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2268C",
+   "oj": "Codeforces",
+   "title": "CF2268 C — KiaKio and Energy Intervals",
+   "url": "https://codeforces.com/contest/2268/problem/C",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2234F",
+   "oj": "Codeforces",
+   "title": "CF2234 F — Vessels, Heights and Two Versions (Hard Version)",
+   "url": "https://codeforces.com/contest/2234/problem/F",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2224D",
+   "oj": "Codeforces",
+   "title": "CF2224 D — Zhily and Barknights",
+   "url": "https://codeforces.com/contest/2224/problem/D",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2237E",
+   "oj": "Codeforces",
+   "title": "CF2237 E — Permutation Commutation",
+   "url": "https://codeforces.com/contest/2237/problem/E",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2238E",
+   "oj": "Codeforces",
+   "title": "CF2238 E — Cake Trial",
+   "url": "https://codeforces.com/contest/2238/problem/E",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2245E",
+   "oj": "Codeforces",
+   "title": "CF2245 E — Tom and Jerry",
+   "url": "https://codeforces.com/contest/2245/problem/E",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2255D",
+   "oj": "Codeforces",
+   "title": "CF2255 D — How Long Until Nothing Remains?",
+   "url": "https://codeforces.com/contest/2255/problem/D",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2302C",
+   "oj": "Codeforces",
+   "title": "CF2302 C — Respected Bosses",
+   "url": "https://codeforces.com/contest/2302/problem/C",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2302D2",
+   "oj": "Codeforces",
+   "title": "CF2302 D2 — Second Derivative (Arbitrary Array)",
+   "url": "https://codeforces.com/contest/2302/problem/D2",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2225E",
+   "oj": "Codeforces",
+   "title": "CF2225 E — Covering Points with Circles",
+   "url": "https://codeforces.com/contest/2225/problem/E",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "CF2241F",
+   "oj": "Codeforces",
+   "title": "CF2241 F — A Bit Odd",
+   "url": "https://codeforces.com/contest/2241/problem/F",
+   "tags": [],
+   "note": ""
+  },
+  {
+   "id": "P13552",
+   "oj": "洛谷",
+   "title": "P13552 鱼类考古学",
+   "url": "https://www.luogu.com.cn/problem/P13552",
+   "tags": [],
+   "note": ""
+  }
+ ],
+ "动态规划": [
+  {
+   "id": "144502J",
+   "oj": "牛客",
+   "title": "【小茵杯】Concerine Cup 1 J - Fire in the String (Hard Version)",
+   "url": "https://ac.nowcoder.com/acm/contest/144502/J",
+   "tags": [
+    "预算 DP",
+    "状态单调性",
+    "最近出现位置",
+    "贡献统计"
+   ],
+   "note": "利用 f≤100 按预算维护最早左端点；由截短不增代价的单调性，末段只需枚举每种字符数对应的最长合法后缀，再按预算统计所有子串贡献。"
+  },
+  {
+   "id": "ABC275F",
+   "oj": "AtCoder",
+   "title": "ABC275 F - Erase Subarrays",
+   "url": "https://atcoder.jp/contests/abc275/tasks/abc275_f",
+   "tags": [
+    "分段状态",
+    "前缀和",
+    "最少操作"
+   ],
+   "note": "把保留元素改写成分段状态，按目标和推进最少删除段数。"
+  },
+  {
+   "id": "ABC160F",
+   "oj": "AtCoder",
+   "title": "ABC160 F - Distributing Integers",
+   "url": "https://atcoder.jp/contests/abc160/tasks/abc160_f",
+   "tags": [
+    "换根 DP",
+    "组合计数",
+    "子树合并"
+   ],
+   "note": "树形组合计数配合换根，在线性时间内求出所有根的答案。"
+  },
+  {
+   "id": "CF102832J",
+   "oj": "GYM",
+   "title": "2020 CCPC 长春站 J - Abstract Painting",
+   "url": "https://codeforces.com/gym/102832/problem/J",
+   "tags": [
+    "区间 DP",
+    "状态压缩 DP",
+    "不交区间",
+    "组合计数"
+   ],
+   "note": "把圆映射为横轴上的区间；利用半径至多为 5 的局部性，可按区间分割递推，也可压缩最近端点的可用状态。"
+  },
+  {
+   "id": "QOJ12409",
+   "oj": "QOJ",
+   "title": "2020 ICPC 济南站 L - Bit Sequence",
+   "url": "https://qoj.ac/problem/12409",
+   "tags": [
+    "二进制数位 DP",
+    "低位枚举",
+    "进位分类",
+    "奇偶性"
+   ],
+   "note": "枚举 x 的低 7 位，再用数位 DP 统计高位 1 的奇偶与连续 1 状态，分类处理 x+i 产生的进位。"
+  },
+  {
+   "id": "ABC345E",
+   "oj": "AtCoder",
+   "title": "ABC345 E - Colorful Subsequence",
+   "url": "https://atcoder.jp/contests/abc345/tasks/abc345_e",
+   "tags": [
+    "最优与次优",
+    "滚动 DP",
+    "状态降维"
+   ],
+   "note": "每个删除次数只保留颜色不同的前两优值，避免状态按颜色扩张。"
+  },
+  {
+   "id": "ABC227E",
+   "oj": "AtCoder",
+   "title": "ABC227 E - Swap",
+   "url": "https://atcoder.jp/contests/abc227/tasks/abc227_e",
+   "tags": [
+    "多维 DP",
+    "逆序对计数",
+    "字符计数"
+   ],
+   "note": "记录已放置字符数量与交换代价，在有限预算内统计可达排列。"
+  },
+  {
+   "id": "P1758",
+   "oj": "洛谷",
+   "title": "P1758 [NOI2009] 管道取珠",
+   "url": "https://www.luogu.com.cn/problem/P1758",
+   "tags": [
+    "序列交错",
+    "平方贡献",
+    "滚动数组"
+   ],
+   "note": "将两次取珠过程并行建模，用四维状态累计相同结果的平方贡献。"
+  },
+  {
+   "id": "6092",
+   "oj": "HDU",
+   "title": "HDU 6092 - Rikka with Subset",
+   "url": "https://vjudge.net/problem/HDU-6092",
+   "tags": [
+    "逆向背包",
+    "子集和计数",
+    "字典序构造"
+   ],
+   "note": "从子集和计数反推原多重集，利用背包转移逐项消去贡献。"
+  },
+  {
+   "id": "81605D",
+   "oj": "牛客",
+   "title": "2024 牛客暑期多校训练营 10 D - Is it rated?",
+   "url": "https://ac.nowcoder.com/acm/contest/81605/D",
+   "tags": [
+    "截断误差",
+    "后缀 DP",
+    "选择优化"
+   ],
+   "note": "只保留仍会影响精度的后缀，在跳过次数维度做选择 DP。"
+  },
+  {
+   "id": "CF1336C",
+   "oj": "Codeforces",
+   "title": "CF1336C - Kaavi and Magic Spell",
+   "url": "https://codeforces.com/contest/1336/problem/C",
+   "tags": [
+    "区间构造",
+    "端点转移",
+    "字符串 DP"
+   ],
+   "note": "把字符从两端加入目标区间，以区间端点状态统计构造方案。"
+  },
+  {
+   "id": "ABC340G",
+   "oj": "AtCoder",
+   "title": "ABC340 G - Leaf Color",
+   "url": "https://atcoder.jp/contests/abc340/tasks/abc340_g",
+   "tags": [
+    "树上计数",
+    "贡献合并",
+    "同色约束"
+   ],
+   "note": "围绕子树内同色叶子的贡献设计状态合并与重复计数修正。"
+  },
+  {
+   "id": "CF104076C",
+   "oj": "GYM",
+   "title": "2022 ICPC 济南站 C - DFS Order 2",
+   "url": "https://codeforces.com/problemset/gymProblem/104076/C",
+   "tags": [
+    "树形背包",
+    "可撤销背包",
+    "组合计数"
+   ],
+   "note": "树上每个节点做可撤销背包，统计目标儿子位于不同 DFS 次序位置的方案。"
+  },
+  {
+   "id": "ABC283E",
+   "oj": "AtCoder",
+   "title": "ABC283 E - Don't Isolate Elements",
+   "url": "https://atcoder.jp/contests/abc283/tasks/abc283_e",
+   "tags": [
+    "轮廓状态",
+    "逐行转移",
+    "行翻转"
+   ],
+   "note": "只记录相邻三行的翻转状态，逐行保证中间行不出现孤立元素。"
+  },
+  {
+   "id": "CF11D",
+   "oj": "Codeforces",
+   "title": "CF11D - A Simple Task",
+   "url": "https://codeforces.com/contest/11/problem/D",
+   "tags": [
+    "子集状态",
+    "最小点去重",
+    "简单环计数"
+   ],
+   "note": "固定环上最小编号后做状态压缩 DP，避免同一无向简单环重复计数。"
+  },
+  {
+   "id": "CF1209E2",
+   "oj": "Codeforces",
+   "title": "CF1209E2 - Rotate Columns (hard version)",
+   "url": "https://codeforces.com/contest/1209/problem/E2",
+   "tags": [
+    "子集 DP",
+    "列旋转预处理",
+    "子集划分"
+   ],
+   "note": "对每列预处理旋转后的子集最优值，再用子集划分 DP 合并列。"
+  },
+  {
+   "id": "ARC100E",
+   "oj": "AtCoder",
+   "title": "ARC100 E - Or Plus Max",
+   "url": "https://atcoder.jp/contests/arc100/tasks/arc100_c",
+   "tags": [
+    "SOS DP",
+    "高维前缀和",
+    "子集 Top-2"
+   ],
+   "note": "对子集维护最大两项并做 SOS 转移，最后取前缀最大答案。"
+  },
+  {
+   "id": "42577",
+   "oj": "计蒜客",
+   "title": "2019 ICPC 南昌区域赛 B - A Funny Bipartite Graph",
+   "url": "https://vjudge.net/problem/%E8%AE%A1%E8%92%9C%E5%AE%A2-42577",
+   "tags": [
+    "二分图覆盖",
+    "子集状态",
+    "结构优化"
+   ],
+   "note": "利用左点只连接编号不小于自身的右点，以及选定左点集后的前缀覆盖性质，将搜索压成 O(n·2^n) 的状态压缩 DP。"
+  },
+  {
+   "id": "CF104022B",
+   "oj": "GYM",
+   "title": "2020 ICPC 银川站 B - The Great Wall",
+   "url": "https://codeforces.com/gym/104022/problem/B",
+   "tags": [
+    "极差分解",
+    "状态正确性",
+    "复杂度核验",
+    "小数据对拍"
+   ],
+   "note": "把每段极差拆成正负贡献后，朴素状态很容易漏掉合法顺序或误判复杂度；保留为错解复盘与对拍验证训练。"
+  },
+  {
+   "id": "CF102801K",
+   "oj": "GYM",
+   "title": "2020 ICPC 东北赛 K - PepperLa's Boast",
+   "url": "https://codeforces.com/gym/102801/problem/K",
+   "tags": [
+    "二维单调队列",
+    "滑动窗口最值",
+    "网格 DP"
+   ],
+   "note": "把二维窗口转移拆成行列两级单调队列，在线维护 k×k 范围内的最优状态，是二维单调队列优化 DP 的代表题。"
+  },
+  {
+   "id": "QOJ15322",
+   "oj": "QOJ",
+   "title": "2025 ICPC 上海站 I - Round screws",
+   "url": "https://qoj.ac/problem/15322",
+   "tags": [
+    "值域分块",
+    "高低位拆分",
+    "XOR",
+    "转移优化"
+   ],
+   "note": "先把修改操作转成保留位置的线性 DP，再将 18 位值域拆成高、低各 9 位，预处理固定高位时所有低位 XOR 查询的最优值，把单次转移降到 O(2^9)。"
+  },
+  {
+   "id": "9328G",
+   "oj": "牛客",
+   "title": "2020 ICPC 小米邀请赛决赛 G - Rikka with Game Theory",
+   "url": "https://ac.nowcoder.com/acm/contest/9328/G",
+   "tags": [
+    "状态降维",
+    "分层构造",
+    "无后效性",
+    "MEX"
+   ],
+   "note": "只记录已经放入若干层的点集；新的一层可以直接叠在其后，层数本身不影响后续合法转移，因此无需额外开一维记录当前层数。"
+  },
+  {
+   "id": "ARC170C",
+   "oj": "AtCoder",
+   "title": "ARC170 C - Prefix Mex Sequence",
+   "url": "https://atcoder.jp/contests/arc170/tasks/arc170_c",
+   "tags": [
+    "计数 DP",
+    "MEX",
+    "状态压缩"
+   ],
+   "note": "围绕前缀 MEX 压缩必要信息，统计满足条件的序列方案。"
+  },
+  {
+   "id": "ABC221H",
+   "oj": "AtCoder",
+   "title": "ABC221 H - Count Multiset",
+   "url": "https://atcoder.jp/contests/abc221/tasks/abc221_h",
+   "tags": [
+    "整数拆分",
+    "容斥",
+    "差分优化"
+   ],
+   "note": "把多重集计数转成拆分数递推，再用容斥和差分整理转移。"
+  },
+  {
+   "id": "CF1913D",
+   "oj": "Codeforces",
+   "title": "CF1913D - Array Collapse",
+   "url": "https://codeforces.com/contest/1913/problem/D",
+   "tags": [
+    "单调栈",
+    "计数 DP",
+    "转移优化"
+   ],
+   "note": "用单调栈维护仍会影响答案的前驱，压缩计数 DP 的转移范围。"
+  },
+  {
+   "id": "CF1860D",
+   "oj": "Codeforces",
+   "title": "CF1860D - Balanced String",
+   "url": "https://codeforces.com/contest/1860/problem/D",
+   "tags": [
+    "二维状态",
+    "逆序对计数",
+    "状态设计"
+   ],
+   "note": "按已放置字符数和逆序对贡献推进，是基础多维 DP 的完整范例。"
+  },
+  {
+   "id": "ABC299F",
+   "oj": "AtCoder",
+   "title": "ABC299 F - Square Subsequence",
+   "url": "https://atcoder.jp/contests/abc299/tasks/abc299_f",
+   "tags": [
+    "子序列 DP",
+    "序列自动机",
+    "next 数组"
+   ],
+   "note": "借助 next 数组快速定位下一字符，统计两个相同子序列的构造方案。"
+  },
+  {
+   "id": "CF104757B",
+   "oj": "GYM",
+   "title": "ECNA 2023 B - B Road Band",
+   "url": "https://codeforces.com/gym/104757/problem/B",
+   "tags": [
+    "分段 DP",
+    "决策单调性",
+    "分治优化"
+   ],
+   "note": "将选点对应到连续分段，再用决策单调性优化分段转移。"
+  },
+  {
+   "id": "CF104076J",
+   "oj": "GYM",
+   "title": "2022 ICPC 济南站 J - Skills",
+   "url": "https://codeforces.com/gym/104076/problem/J",
+   "tags": [
+    "根号分治",
+    "松弛",
+    "复杂度优化"
+   ],
+   "note": "按状态规模分层处理松弛，优化技巧保留为标签而非独立分组。"
+  },
+  {
+   "id": "ARC164D",
+   "oj": "AtCoder",
+   "title": "ARC164 D - 1D Coulomb",
+   "url": "https://atcoder.jp/contests/arc164/tasks/arc164_d",
+   "tags": [
+    "组合计数",
+    "前缀状态",
+    "括号结构"
+   ],
+   "note": "把全局约束改写为前缀状态，在逐位递推中完成组合计数。"
+  },
+  {
+   "id": "ABC279G",
+   "oj": "AtCoder",
+   "title": "ABC279 G - At Most 2 Colors",
+   "url": "https://atcoder.jp/contests/abc279/tasks/abc279_g",
+   "tags": [
+    "计数 DP",
+    "滑动窗口",
+    "前缀和优化"
+   ],
+   "note": "维护最近颜色约束，用滑动窗口和前缀和加速计数转移。"
+  },
+  {
+   "id": "ARC128D",
+   "oj": "AtCoder",
+   "title": "ARC128 D - Neq Neq",
+   "url": "https://atcoder.jp/contests/arc128/tasks/arc128_d",
+   "tags": [
+    "合法前驱",
+    "交替段",
+    "前缀和优化",
+    "滚动 DP"
+   ],
+   "note": "吃球后按剩余编号集合计数。固定最后两个保留位置，用两值交替段解释合法前驱为什么可能不连续，再用前缀和合并转移。"
+  },
+  {
+   "id": "CF1739E",
+   "oj": "Codeforces",
+   "title": "CF1739E - Cleaning Robot",
+   "url": "https://codeforces.com/contest/1739/problem/E",
+   "tags": [
+    "局部状态",
+    "分类讨论",
+    "滚动 DP"
+   ],
+   "note": "用小规模局部状态覆盖所有清扫关系，重点检查转移是否完整。"
+  },
+  {
+   "id": "CF1582F2",
+   "oj": "Codeforces",
+   "title": "CF1582F2 - Korney Korneevich and XOR",
+   "url": "https://codeforces.com/contest/1582/problem/F2",
+   "tags": [
+    "值域状态",
+    "XOR",
+    "可达性 DP"
+   ],
+   "note": "用值域上的最小末尾值表示可达 XOR，消除对子序列位置的显式记录。"
+  },
+  {
+   "id": "CF1542E2",
+   "oj": "Codeforces",
+   "title": "CF1542E2 - Abnormal Permutation Pairs",
+   "url": "https://codeforces.com/contest/1542/problem/E2",
+   "tags": [
+    "排列计数",
+    "组合数学",
+    "贡献 DP"
+   ],
+   "note": "围绕排列对的贡献设计计数状态，组合推导和递推结合紧密。"
+  },
+  {
+   "id": "ABC134F",
+   "oj": "AtCoder",
+   "title": "ABC134 F - Permutation Oddness",
+   "url": "https://atcoder.jp/contests/abc134/tasks/abc134_f",
+   "tags": [
+    "排列 DP",
+    "插入法",
+    "贡献维护"
+   ],
+   "note": "逐个插入排列元素并维护距离贡献，是排列插入 DP 的标准范例。"
+  },
+  {
+   "id": "CF102007E",
+   "oj": "GYM",
+   "title": "BAPC 2018 E - Entirely Unsorted Sequences",
+   "url": "https://codeforces.com/gym/102007/problem/E",
+   "tags": [
+    "计数 DP",
+    "首个非法位置",
+    "多重集排列"
+   ],
+   "note": "枚举第一个破坏位置，用补集计数处理含重复元素的排列。"
+  },
+  {
+   "id": "4055",
+   "oj": "HDU",
+   "title": "HDU4055 - Number String",
+   "url": "https://vjudge.net/problem/HDU-4055",
+   "tags": [
+    "排列 DP",
+    "插入法",
+    "前缀和优化",
+    "波浪排列"
+   ],
+   "note": "插入新最大值并按相对位置转移；与“置置置换”同构，只保留这一条主记录。"
+  },
+  {
+   "id": "FZU2129",
+   "oj": "其他",
+   "title": "FZU2129 - 子序列个数",
+   "url": "https://vjudge.net/problem/FZU-2129",
+   "tags": [
+    "本质不同子序列",
+    "last 数组",
+    "去重计数"
+   ],
+   "note": "记录每个值上次出现位置，扣除重复贡献，是不同子序列计数的标准模型。"
+  },
+  {
+   "id": "CF1149B",
+   "oj": "Codeforces",
+   "title": "CF1149B - Three Religions",
+   "url": "https://codeforces.com/contest/1149/problem/B",
+   "tags": [
+    "多序列 DP",
+    "在线子序列",
+    "next 数组"
+   ],
+   "note": "动态维护三个串的组合状态，用 next 数组快速判断共同子序列。"
+  },
+  {
+   "id": "CF1110D",
+   "oj": "Codeforces",
+   "title": "CF1110D - Jongmah",
+   "url": "https://codeforces.com/contest/1110/problem/D",
+   "tags": [
+    "局部计数",
+    "滚动状态",
+    "三元组选择"
+   ],
+   "note": "把跨值三元组限制在相邻值域内，用小状态滚动完成最优选择。"
+  },
+  {
+   "id": "4003",
+   "oj": "HDU",
+   "title": "HDU4003 - Find Metal Mineral",
+   "url": "https://vjudge.net/problem/HDU-4003",
+   "tags": [
+    "树形背包",
+    "分组背包",
+    "返回状态"
+   ],
+   "note": "区分是否返回父节点，在子树间做分组背包合并。"
+  },
+  {
+   "id": "CF1982E",
+   "oj": "Codeforces",
+   "title": "CF1982E - Number of k-good subarrays",
+   "url": "https://codeforces.com/contest/1982/problem/E",
+   "tags": [
+    "二进制数位 DP",
+    "区间合并",
+    "记忆化搜索"
+   ],
+   "note": "把二进制幂次区间的信息作为可合并状态，处理不同长度的数位块。"
+  },
+  {
+   "id": "CF104053M",
+   "oj": "GYM",
+   "title": "CCPC Guangzhou 2022 M - XOR Sum",
+   "url": "https://codeforces.com/gym/104053/problem/M",
+   "tags": [
+    "数位背包",
+    "二进制",
+    "余数状态"
+   ],
+   "note": "同时记录卡上界数量和当前余数，是数位 DP 与背包状态的交叉模型。"
+  },
+  {
+   "id": "CF1734F",
+   "oj": "Codeforces",
+   "title": "CF1734F - Zeros and Ones",
+   "url": "https://codeforces.com/contest/1734/problem/F",
+   "tags": [
+    "Thue-Morse",
+    "进位",
+    "数位递推"
+   ],
+   "note": "利用 Thue-Morse 的自相似性，把区间比较转成带进位的数位递推。"
+  },
+  {
+   "id": "CF1487F",
+   "oj": "Codeforces",
+   "title": "CF1487F - Ones",
+   "url": "https://codeforces.com/contest/1487/problem/F",
+   "tags": [
+    "高位到低位",
+    "借位",
+    "延迟贡献"
+   ],
+   "note": "从高位向低位记录差值和仍会生效的全 1 前缀，处理借位影响。"
+  },
+  {
+   "id": "CF2021E2",
+   "oj": "Codeforces",
+   "title": "CF2021E2 - Digital Village (hard version)",
+   "url": "https://codeforces.com/contest/2021/problem/E2",
+   "tags": [
+    "Kruskal 重构树",
+    "树形背包",
+    "闵可夫斯基和",
+    "Slope Trick"
+   ],
+   "note": "在 Kruskal 重构树上合并凸代价函数，用闵可夫斯基和维护各选择数量的最优值。"
+  },
+  {
+   "id": "CF1868C",
+   "oj": "Codeforces",
+   "title": "CF1868C - Travel Plan",
+   "url": "https://codeforces.com/contest/1868/problem/C",
+   "tags": [
+    "完全二叉树",
+    "组合计数",
+    "记忆化"
+   ],
+   "note": "利用隐式完全二叉树的重复结构，记忆化统计路径贡献。"
+  },
+  {
+   "id": "7401",
+   "oj": "HDU",
+   "title": "HDU7401 - 流量监控",
+   "url": "https://vjudge.net/problem/HDU-7401",
+   "tags": [
+    "树形背包",
+    "匹配计数",
+    "二维背包"
+   ],
+   "note": "在子树中统计未匹配节点，并用额外维度累计祖先链四元组贡献。"
+  },
+  {
+   "id": "CF104053I",
+   "oj": "GYM",
+   "title": "CCPC Guangzhou 2022 I - Infection",
+   "url": "https://codeforces.com/gym/104053/problem/I",
+   "tags": [
+    "树上概率 DP",
+    "树形背包",
+    "感染分布"
+   ],
+   "note": "在树上合并感染数量的概率分布，同时覆盖树形、背包和概率 DP。"
+  },
+  {
+   "id": "CF1695D2",
+   "oj": "Codeforces",
+   "title": "CF1695D2 - Tree Queries",
+   "url": "https://codeforces.com/contest/1695/problem/D2",
+   "tags": [
+    "树上状态",
+    "结构分类",
+    "叶子贡献"
+   ],
+   "note": "围绕树的分叉和叶子结构设计状态，训练树形问题的结构观察。"
+  },
+  {
+   "id": "6540",
+   "oj": "HDU",
+   "title": "HDU6540 - Neko and tree",
+   "url": "https://vjudge.net/problem/HDU-6540",
+   "tags": [
+    "树形 DP",
+    "计数",
+    "子树合并"
+   ],
+   "note": "在子树间合并计数状态，是正统的树上状态合并训练。"
+  },
+  {
+   "id": "6035",
+   "oj": "HDU",
+   "title": "HDU6035 - Colorful Tree",
+   "url": "https://vjudge.net/problem/HDU-6035",
+   "tags": [
+    "颜色贡献",
+    "补集计数",
+    "树上路径"
+   ],
+   "note": "按颜色计算未经过该颜色的路径补集，再汇总所有路径贡献。"
+  },
+  {
+   "id": "9328J",
+   "oj": "牛客",
+   "title": "2020 小米邀请赛决赛 J - Rikka with Book",
+   "url": "https://ac.nowcoder.com/acm/contest/9328/J",
+   "tags": [
+    "状态压缩 DP",
+    "子集划分",
+    "集合收益"
+   ],
+   "note": "预处理集合收益并枚举子集划分，完成小规模集合决策。"
+  },
+  {
+   "id": "CF1392G",
+   "oj": "Codeforces",
+   "title": "CF1392G - Omkar and Pies",
+   "url": "https://codeforces.com/contest/1392/problem/G",
+   "tags": [
+    "置换状态",
+    "滑动区间",
+    "子集状态"
+   ],
+   "note": "用掩码描述短串置换结果，在超长操作序列上维护最优区间。"
+  },
+  {
+   "id": "CF1313D",
+   "oj": "Codeforces",
+   "title": "CF1313D - Happy New Year",
+   "url": "https://codeforces.com/contest/1313/problem/D",
+   "tags": [
+    "扫描线",
+    "超集转移",
+    "局部轮廓"
+   ],
+   "note": "利用每点覆盖次数很小，把扫描线活跃区间压成局部掩码。"
+  },
+  {
+   "id": "CF1215E",
+   "oj": "Codeforces",
+   "title": "CF1215E - Marbles",
+   "url": "https://codeforces.com/contest/1215/problem/E",
+   "tags": [
+    "逆序对贡献",
+    "颜色排列",
+    "子集 DP"
+   ],
+   "note": "预处理颜色两两顺序代价，把颜色排列的阶乘枚举压成子集 DP。"
+  },
+  {
+   "id": "ABC325G",
+   "oj": "AtCoder",
+   "title": "ABC325 G - offence",
+   "url": "https://atcoder.jp/contests/abc325/tasks/abc325_g",
+   "tags": [
+    "字符串消除",
+    "区间合并",
+    "端点转移"
+   ],
+   "note": "按区间合并删除结果，是字符串消除类区间 DP 的清晰入门题。"
+  },
+  {
+   "id": "CF1870E",
+   "oj": "Codeforces",
+   "title": "CF1870E - Another MEX Problem",
+   "url": "https://codeforces.com/contest/1870/problem/E",
+   "tags": [
+    "MEX",
+    "集合状态",
+    "子集转移"
+   ],
+   "note": "把可出现的 MEX 集合压成状态，处理多段选择带来的集合变化。"
+  },
+  {
+   "id": "CF1863F",
+   "oj": "Codeforces",
+   "title": "CF1863F - Divide, XOR, and Conquer",
+   "url": "https://codeforces.com/contest/1863/problem/F",
+   "tags": [
+    "XOR",
+    "端点性质",
+    "区间可达性"
+   ],
+   "note": "利用总 XOR 的最高位性质判断区间端点能否继续扩展。"
+  },
+  {
+   "id": "4283",
+   "oj": "HDU",
+   "title": "HDU4283 - You Are the One",
+   "url": "https://vjudge.net/problem/HDU-4283",
+   "tags": [
+    "出栈顺序",
+    "区间分割",
+    "代价 DP"
+   ],
+   "note": "枚举首元素最终出现的位置，把左右部分拆成独立区间。"
+  },
+  {
+   "id": "CF1312E",
+   "oj": "Codeforces",
+   "title": "CF1312E - Array Shrinking",
+   "url": "https://codeforces.com/contest/1312/problem/E",
+   "tags": [
+    "区间合并",
+    "两阶段 DP",
+    "最少分段"
+   ],
+   "note": "先判断区间能否缩成一个值，再求覆盖整个数组的最少可缩区间数。"
+  },
+  {
+   "id": "NC201932",
+   "oj": "牛客",
+   "title": "2020 Wannafly Winter Camp Day6 D - 递增递增",
+   "url": "https://ac.nowcoder.com/acm/problem/201932",
+   "tags": [
+    "填坑 DP",
+    "组合计数",
+    "非标准区间状态"
+   ],
+   "note": "围绕区间中的空位和递增约束设计填坑状态，适合作为非模板训练。"
+  },
+  {
+   "id": "CF1101F",
+   "oj": "Codeforces",
+   "title": "CF1101F - Trucks and Cities",
+   "url": "https://codeforces.com/contest/1101/problem/F",
+   "tags": [
+    "分段 DP",
+    "分治优化",
+    "二分答案"
+   ],
+   "note": "二分限制后做分段 DP，并利用决策单调性优化转移。"
+  },
+  {
+   "id": "CF1628D2",
+   "oj": "Codeforces",
+   "title": "CF1628D2 - Game on Sum",
+   "url": "https://codeforces.com/contest/1628/problem/D2",
+   "tags": [
+    "概率 DP",
+    "逆向递推",
+    "博弈过程"
+   ],
+   "note": "从终局逆推每一步的最优期望，状态小但概率转移很有启发性。"
+  },
+  {
+   "id": "CF1823F",
+   "oj": "Codeforces",
+   "title": "CF1823F - Random Walk",
+   "url": "https://codeforces.com/contest/1823/problem/F",
+   "tags": [
+    "随机游走",
+    "树上期望",
+    "概率递推"
+   ],
+   "note": "在树上递推随机游走的访问期望，是概率与树形 DP 的交叉题。"
+  },
+  {
+   "id": "CF1753C",
+   "oj": "Codeforces",
+   "title": "CF1753C - Wish I Knew How to Sort",
+   "url": "https://codeforces.com/contest/1753/problem/C",
+   "tags": [
+    "随机交换",
+    "错位数量",
+    "状态降维"
+   ],
+   "note": "把整个 01 排列压成错位数量，递推随机交换达到有序的期望步数。"
+  },
+  {
+   "id": "CF1392H",
+   "oj": "Codeforces",
+   "title": "CF1392H - ZS Shuffles Cards",
+   "url": "https://codeforces.com/contest/1392/problem/H",
+   "tags": [
+    "随机过程",
+    "期望贡献",
+    "停止状态"
+   ],
+   "note": "拆分随机过程中的事件贡献，避免直接维护庞大排列状态。"
+  },
+  {
+   "id": "CF1854C",
+   "oj": "Codeforces",
+   "title": "CF1854C - Expected Destruction",
+   "url": "https://codeforces.com/problemset/problem/1854/C",
+   "tags": [
+    "期望线性性",
+    "概率 DP",
+    "贡献拆分"
+   ],
+   "note": "Codeforces Round 889 (Div. 1) C。利用期望线性性拆分随机销毁过程中的贡献，通过概率 DP 计算期望操作次数。"
+  },
+  {
+   "id": "CF2021D",
+   "oj": "Codeforces",
+   "title": "CF2021D - Boss, Thirsty",
+   "url": "https://codeforces.com/contest/2021/problem/D",
+   "tags": [
+    "前后缀最值",
+    "区间端点状态",
+    "增量维护"
+   ],
+   "note": "拆分左右端点的四类转移，并用前后缀最值消去枚举。"
+  },
+  {
+   "id": "ARC115E",
+   "oj": "AtCoder",
+   "title": "ARC115 E - LEQ and NEQ",
+   "url": "https://atcoder.jp/contests/arc115/tasks/arc115_e",
+   "tags": [
+    "容斥",
+    "单调栈优化",
+    "前缀和"
+   ],
+   "note": "从分段容斥 DP 出发，压缩奇偶维并用单调栈维护区间最小值贡献。"
+  },
+  {
+   "id": "CF1856E2",
+   "oj": "Codeforces",
+   "title": "CF1856E2 - PermuTree (hard version)",
+   "url": "https://codeforces.com/contest/1856/problem/E2",
+   "tags": [
+    "树形背包",
+    "bitset",
+    "根号优化"
+   ],
+   "note": "按子树大小做背包划分，再用 bitset 和根号思想控制总复杂度。"
+  },
+  {
+   "id": "ABC288F",
+   "oj": "AtCoder",
+   "title": "ABC288 F - Integer Division",
+   "url": "https://atcoder.jp/contests/abc288/tasks/abc288_f",
+   "tags": [
+    "划分 DP",
+    "贡献拆分",
+    "前缀和优化"
+   ],
+   "note": "把最后一段数字拆成可递推贡献，将朴素二次转移降到线性。"
+  },
+  {
+   "id": "天池04",
+   "oj": "LeetCode",
+   "title": "力扣天池 04 - 意外惊喜",
+   "url": "https://leetcode.cn/contest/tianchi2022/problems/tRZfIV/",
+   "tags": [
+    "背包 DP",
+    "分治优化",
+    "构造"
+   ],
+   "note": "用分治组织物品范围，减少重复背包计算并恢复需要的选择。"
+  },
+  {
+   "id": "CF1453F",
+   "oj": "Codeforces",
+   "title": "CF1453F - Even Harder",
+   "url": "https://codeforces.com/contest/1453/problem/F",
+   "tags": [
+    "路径唯一性",
+    "后缀最小值",
+    "状态推导"
+   ],
+   "note": "记录路径最后两个节点，并用后缀最小值维护合法前驱。"
+  },
+  {
+   "id": "890J",
+   "oj": "牛客",
+   "title": "2019 牛客多校 10 J - Wood Processing",
+   "url": "https://ac.nowcoder.com/acm/contest/890/J",
+   "tags": [
+    "分组 DP",
+    "斜率优化",
+    "凸包"
+   ],
+   "note": "排序后做连续分组，用斜率优化维护每层分组转移。"
+  },
+  {
+   "id": "CF868F",
+   "oj": "Codeforces",
+   "title": "CF868F - Yet Another Minimization Problem",
+   "url": "https://codeforces.com/contest/868/problem/F",
+   "tags": [
+    "分段 DP",
+    "分治优化",
+    "双指针维护代价"
+   ],
+   "note": "分治求每层最优决策，同时用双指针增删维护区间相等对数。"
+  },
+  {
+   "id": "12548C",
+   "oj": "牛客",
+   "title": "ICPC Kunming 2021 C - Cities",
+   "url": "https://ac.nowcoder.com/acm/contest/12548/C",
+   "tags": [
+    "区间 DP",
+    "分割",
+    "端点决策"
+   ],
+   "note": "围绕区间端点和最后一次分割组织转移，具有明确的区间模型。"
+  },
+  {
+   "id": "91849D",
+   "oj": "牛客",
+   "title": "Nowcoder 91849 D - String Circle",
+   "url": "https://ac.nowcoder.com/acm/contest/91849/D",
+   "tags": [
+    "计数 DP",
+    "KMP",
+    "循环移位",
+    "字符串周期"
+   ],
+   "note": "先识别每个串的合法旋转偏移，再统计非降切点序列。"
+  },
+  {
+   "id": "CF2109E",
+   "oj": "Codeforces",
+   "title": "CF2109E - Binary String Wowee",
+   "url": "https://codeforces.com/contest/2109/problem/E",
+   "tags": [
+    "组合数学",
+    "二进制串",
+    "计数 DP"
+   ],
+   "note": "拆分二进制串中的组合贡献，用递推累计合法方案。"
+  },
+  {
+   "id": "CF659G",
+   "oj": "Codeforces",
+   "title": "CF659G - Fence Divercity",
+   "url": "https://codeforces.com/contest/659/problem/G",
+   "tags": [
+    "矩形计数",
+    "前缀贡献",
+    "滚动 DP"
+   ],
+   "note": "逐列维护以当前列结尾的连通矩形贡献，是简洁的线性计数 DP。"
+  },
+  {
+   "id": "CF2038D",
+   "oj": "Codeforces",
+   "title": "CF2038D - Divide OR Conquer",
+   "url": "https://codeforces.com/contest/2038/problem/D",
+   "tags": [
+    "乱序 DP",
+    "二维偏序",
+    "遍历顺序"
+   ],
+   "note": "依据二维偏序安排状态遍历顺序，让依赖关系在乱序处理中仍保持可转移。"
+  },
+  {
+   "id": "CF938F",
+   "oj": "Codeforces",
+   "title": "CF938F - Erasing Substrings",
+   "url": "https://codeforces.com/contest/938/problem/F",
+   "tags": [
+    "贪心",
+    "状压 DP",
+    "字符串删除"
+   ],
+   "note": "先用贪心性质限制仍需记忆的字符集合，再进行状态压缩转移。"
+  },
+  {
+   "id": "CF1946F",
+   "oj": "Codeforces",
+   "title": "CF1946F - Nobody is needed",
+   "url": "https://codeforces.com/contest/1946/problem/F",
+   "tags": [
+    "离线",
+    "刷表法",
+    "Fenwick"
+   ],
+   "note": "将转移改成向未来状态刷表，并离线维护满足条件的贡献。"
+  },
+  {
+   "id": "CF2237F",
+   "oj": "Codeforces",
+   "title": "CF2237F - Paint the Array",
+   "url": "https://codeforces.com/contest/2237/problem/F",
+   "tags": [
+    "数组染色",
+    "状态压缩",
+    "分类转移"
+   ],
+   "note": "围绕相邻染色关系压缩局部状态，按位置推进最优方案。"
+  },
+  {
+   "id": "CF1832E",
+   "oj": "Codeforces",
+   "title": "CF1832E - Combinatorics Problem",
+   "url": "https://codeforces.com/contest/1832/problem/E",
+   "tags": [
+    "组合数递推",
+    "多阶前缀和",
+    "贡献计算"
+   ],
+   "note": "把组合恒等式转成多阶前缀和递推，在线性扫描中计算全部贡献。"
+  },
+  {
+   "id": "P5999",
+   "oj": "洛谷",
+   "title": "P5999 [CEOI 2016] kangaroo",
+   "url": "https://www.luogu.com.cn/problem/P5999",
+   "tags": [
+    "排列 DP",
+    "插入法",
+    "相邻关系"
+   ],
+   "note": "逐个插入数值并维护尚未闭合的相邻关系，与其他排列插入题形成完整链路。"
+  },
+  {
+   "id": "CF2122E",
+   "oj": "Codeforces",
+   "title": "CF2122E - Greedy Grid Counting",
+   "url": "https://codeforces.com/contest/2122/problem/E",
+   "tags": [
+    "网格计数",
+    "组合递推",
+    "状态设计"
+   ],
+   "note": "把网格上的贪心过程抽象成可计数状态，逐阶段累积方案。"
+  },
+  {
+   "id": "P3447",
+   "oj": "洛谷",
+   "title": "P3447 [POI 2006] KRY-Crystals",
+   "url": "https://www.luogu.com.cn/problem/P3447",
+   "tags": [
+    "数位 DP",
+    "进制表示",
+    "计数"
+   ],
+   "note": "按数位刻画晶体编号的结构约束，统计给定范围内的合法对象。"
+  },
+  {
+   "id": "CF1715E",
+   "oj": "Codeforces",
+   "title": "CF1715E - Long Way Home",
+   "url": "https://codeforces.com/contest/1715/problem/E",
+   "tags": [
+    "最短路分层",
+    "斜率优化",
+    "CHT"
+   ],
+   "note": "在每轮额外操作之间跑最短路，并用凸包优化跨点转移。"
+  },
+  {
+   "id": "ABC391G",
+   "oj": "AtCoder",
+   "title": "ABC391 G - Many LCS",
+   "url": "https://atcoder.jp/contests/abc391/tasks/abc391_g",
+   "tags": [
+    "LCS 数组",
+    "差分掩码",
+    "自动机式转移"
+   ],
+   "note": "把一整行 LCS 的相邻差分压成掩码，在追加字符时做有限状态转移。"
+  },
+  {
+   "id": "CF2039E",
+   "oj": "Codeforces",
+   "title": "CF2039E - Shohag Loves Inversions",
+   "url": "https://codeforces.com/contest/2039/problem/E",
+   "tags": [
+    "组合数学",
+    "逆序对计数",
+    "递推"
+   ],
+   "note": "按新增元素对逆序对的贡献建立组合递推。"
+  },
+  {
+   "id": "ABC231G",
+   "oj": "AtCoder",
+   "title": "ABC231 G - Balls in Boxes",
+   "url": "https://atcoder.jp/contests/abc231/tasks/abc231_g",
+   "tags": [
+    "盒子模型",
+    "组合期望",
+    "概率 DP"
+   ],
+   "note": "围绕随机投球后的盒子占用状态计算期望，是标准概率 DP 模型。"
+  },
+  {
+   "id": "6289",
+   "oj": "HDU",
+   "title": "HDU6289 - 寻宝游戏",
+   "url": "https://vjudge.net/problem/HDU-6289",
+   "tags": [
+    "网格 DP",
+    "换入换出",
+    "消除后效性",
+    "背包倒序"
+   ],
+   "note": "分别记录换出和换入数量，使全局交换限制能在网格路径上局部转移。"
+  },
+  {
+   "id": "QOJ9110",
+   "oj": "QOJ",
+   "title": "CCPC Xiamen 2019 J - Zayin and Tree",
+   "url": "https://qoj.ac/problem/9110",
+   "tags": [
+    "松弛",
+    "错误复杂度分析",
+    "错解改进",
+    "树形 DP"
+   ],
+   "note": "复盘能通过但复杂度不优的松弛写法，并对照更稳健的树上 DP 改进。"
+  },
+  {
+   "id": "CF105481H",
+   "oj": "GYM",
+   "title": "CCPC Liaoning 2024 H - 划分数字",
+   "url": "https://codeforces.com/gym/105481/problem/H",
+   "tags": [
+    "数位 DP",
+    "数字划分",
+    "计数"
+   ],
+   "note": "只收整篇补题中的 H，按数位状态统计数字划分方案。"
+  },
+  {
+   "id": "CF1778D",
+   "oj": "Codeforces",
+   "title": "CF1778D - Flexible String Revisit",
+   "url": "https://codeforces.com/contest/1778/problem/D",
+   "tags": [
+    "期望 DP",
+    "距离状态",
+    "手动高斯消元"
+   ],
+   "note": "递推式形成线性方程组，利用相邻状态关系手动消元求期望。"
+  }
+ ]
+}
