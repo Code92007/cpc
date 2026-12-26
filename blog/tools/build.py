@@ -2,7 +2,7 @@
 import re, json, shutil, zipfile, sys
 from pathlib import Path
 from activity import ROOT, DATA, dump, refresh
-from datetime import date
+
 
 OUT=ROOT.parent/'_site'
 CODE=ROOT.parent/'code'
@@ -23,12 +23,12 @@ def identify(path,legacy):
     oj=path.parts[0]
     stem=path.stem.upper().strip()
     if name in legacy:return legacy[name][:2]
-    if path.parent.name=='solutions':return stem,''
+    if path.parent.name=='solutions':return stem.split('__')[0],''
     if oj=='luogu':return re.sub(r'(?<=\d)B$','',stem),''
     if oj=='atcoder' and re.fullmatch('(abc|arc|agc)[0-9]+',path.parent.name):return path.parent.name.upper()+stem[0],''
     if oj=='codeforces' and re.fullmatch(r'\d+',path.parent.name):return 'CF'+path.parent.name+stem.split('-')[0],''
     if oj=='qoj' and len(path.parts)==2:return 'QOJ'+stem.removeprefix('QOJ'),''
-    if oj=='codeforces' and stem.startswith('CF') and stem[2:].isdigit()==False and re.fullmatch(r'CF\d+[A-Z]\d*',stem):return stem,''
+    if oj=='codeforces' and re.fullmatch(r'CF\d+[A-Z]\d*',stem):return stem,''
     if oj=='codeforces' and path.parent.name.startswith('cf'):oj='ROUND'
     if oj=='nowcoder':oj='NC'
     if oj=='xiaosai':oj='CAMPUS'
@@ -58,6 +58,8 @@ def main():
         group=OJ.get(rel.parts[0],'其他')
         entry=catalog.setdefault(key,dict(id=key,title=title,oj=group,files=[]))
         name=rel.as_posix()
+        if key=='ARC098D':entry['aliases']=['ABC098D','arc098_b']
+        if key=='QOJ23665':entry['aliases']=['QOJ4616J','4616/j']
         if name in legacy and len(legacy[name])>2:
             entry['url']='https://atcoder.jp/contests/'+rel.parent.name+'/tasks/'+legacy[name][2]
         entry['files'].append(name)
@@ -70,29 +72,32 @@ def main():
     for p in (ROOT/'content').glob('*.md'):
         if p.stem not in articles:
             articles[p.stem]=dict(title=p.read_text().splitlines()[0].lstrip('# '),tags=[],date='',summary='')
-    mirror=read('mirror.json') if (DATA/'mirror.json').exists() else {}
-    dump(OUT/'data'/'mirror.json',mirror)
-    for src,row in mirror.items():
-        k=row['id']
-        if k not in articles and k in catalog and row.get('markdown'):
-            articles[k]={**{f:row[f] for f in ('date','title','source')},'tags':[],'summary':'','mirrored':True}
-        elif not any(i['source']==src or i['id']==k for i in links):
-            links.append({key:v for key,v in row.items() if key!='markdown'})
     for k,x in articles.items():
         if not re.fullmatch('[A-Za-z0-9_-]+',k):raise ValueError(k)
+        x.pop('codeHash',None)
+        x.pop('mdHash',None)
         x['id']=k
         x.setdefault('ids',[k])
         for key in x['ids']:
+            if key not in catalog:raise ValueError(f'题解 {k} 缺少对应源码 {key}')
             entry=catalog[key]
+            if 'article' in entry:raise ValueError(f'{key} 已关联其他文章')
             entry.update(article=k,tags=x['tags'])
+            if x.get('file') in entry['files']:
+                entry['files'].remove(x['file'])
+                entry['files'].insert(0,x['file'])
+            if x.get('url'):entry['url']=x['url']
             if not entry['title']:entry['title']=x['title']
             x['oj']=entry['oj']
-        md=mirror[x['source']]['markdown'] if x.get('mirrored') else (ROOT/'content'/(k+'.md')).read_text()
-        if not re.search(r'```(?:cpp|c\+\+|python)',md):
+        md=(ROOT/'content'/(k+'.md')).read_text()
+        if not re.search(r'^```(?:cpp|c\+\+|python|py)\s*$',md,re.I|re.M):
             name=catalog[x['ids'][0]]['files'][0]
             lang='python' if name.endswith('.py') else 'cpp'
             md+='\n\n## 代码\n\n```'+lang+'\n'+sources[name].strip()+'\n```\n'
-        (OUT/'content'/(k+'.md')).write_text(md)
+        target=OUT/'content'/(k+'.md')
+        original=ROOT/'content'/(k+'.md')
+        if md==original.read_text():shutil.copyfile(original,target)
+        else:target.write_text(md)
     external=[]
     for x in links:
         key=x['id']

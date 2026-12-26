@@ -70,6 +70,7 @@
       "贪心"
     ],
     "summary": "每段糖只值一元或两元，从两端开始删，一次扫描就能预处理所有能买到的价格。",
+    "format": "richtext",
     "source": "https://blog.csdn.net/Code92007/article/details/157777202"
   },
   "NC-HANJIA3-E": {
@@ -80,6 +81,7 @@
       "最小生成树"
     ],
     "summary": "从 Kruskal 选边的顺序出发，确定每条树边的权值上界，再按目标权值和构造图。",
+    "format": "richtext",
     "source": "https://blog.csdn.net/Code92007/article/details/157882392"
   }
 }

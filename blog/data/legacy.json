@@ -1553,8 +1553,16 @@
   "Tree Coloring (Hard Version)"
  ],
  "atcoder/arc098/b.cpp": [
-  "ABC098D",
+  "ARC098D",
   "Xor Sum 2",
   "arc098_b"
+ ],
+ "qoj/4694Wuhan26/j.cpp": [
+  "QOJ23665",
+  "Number Game"
+ ],
+ "qoj/4694Wuhan26/j2.cpp": [
+  "QOJ23665",
+  "Number Game"
  ]
 }

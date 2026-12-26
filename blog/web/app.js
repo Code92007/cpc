@@ -210,8 +210,9 @@ function searchIndex(param){
    if((only&&!p.article&&!p.source)||(oj!=='全部平台'&&p.oj!==oj)||(!needle&&!p.files.length)||(mode==='code'&&!p.files.length))continue;
    let score=needle?0:1,file=p.files[0],preview='',line=0;
    if(needle&&mode!=='code'){
-    const keys=[p.id,p.id.replace(/^CF/,''),...(p.files.map(f=>f.replace(/^[^/]+\//,'').replace(/\.\w+$/,'')))];
-    if(key&&keys.some(k=>norm(k)===key))score=100;
+    const keys=[p.id,...(p.aliases||[]),p.id.replace(/^CF/,''),...(p.files.map(f=>f.replace(/^[^/]+\//,'').replace(/\.\w+$/,'')))];
+    if(key&&norm(p.id)===key)score=110;
+    else if(key&&keys.some(k=>norm(k)===key))score=100;
     else if(key&&norm(p.id).includes(key))score=70;
     else if([p.title,p.oj,...(p.tags||[]),...p.files].some(t=>index(t)!==-1))score=45;
     else if(key&&p.files.some(t=>norm(t).includes(key)))score=30
@@ -277,8 +278,8 @@ function markdown(md,root,p){
  });
  root.querySelectorAll('pre>code').forEach(el=>{
   let t=el.textContent;
-  if(/(cpp|c\+\+|python)/.test(el.className)){
-    const div=document.createElement('div'),name=p.id+(el.className.includes('python')?'.py':'.cpp');
+  if(/language-(cpp|c\+\+|python|py)\s*$/i.test(el.className)){
+    const div=document.createElement('div'),name=p.id+(/language-py/i.test(el.className)?'.py':'.cpp');
     div.innerHTML=codeBox(t,name);wireCode(div,t,name);el.parentElement.replaceWith(div)
   }
  });
@@ -295,7 +296,7 @@ async function problem(id,param,token){
  const base='#/problem/'+enc(p.id),src=a?.source||p.source;
  document.title=p.id+' '+p.title+' · '+title;
  main.innerHTML=`<div class="crumb"><a href="#/${a?'articles':'search'}">${ico('arrow-left',16)}${a?'题解':'代码归档'}</a> / ${esc(p.oj)} / ${esc(p.id)}</div>
- <div class="sectionTitle"><div><h1>${esc(p.title)}</h1><div class="tags">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}${a?.date?esc(a.date):''}</div></div><div class="actions">${url(problemURL(p),'原题 '+ico('arrow-up-right',14),'btn')}${url(src,platform(src)+' 原文 '+ico('arrow-up-right',14),'btn')}${a?`<a class="btn" href="content/${enc(a.id)}.md" download>${ico('download',15)} Markdown</a>`:''}</div></div>
+ <div class="sectionTitle"><div><h1>${esc(p.title)}</h1><div class="tags">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}${a?.date?esc(a.date):''}${(a?.format||a?.imported)==='richtext'?'<span>原文整理版</span>':''}</div></div><div class="actions">${url(problemURL(p),'原题 '+ico('arrow-up-right',14),'btn')}${url(src,platform(src)+' 原文 '+ico('arrow-up-right',14),'btn')}${a?`<a class="btn" href="content/${enc(a.id)}.md" download>${ico('download',15)} Markdown</a>`:''}</div></div>
  <div class="between bar"><div class="tabs">${a?`<a class="btn ${asCode?'':'primary'}" href="${base}">${ico('book-open',16)}题解</a>`:''}<a class="btn ${asCode?'primary':''}" href="${base}?view=code">${ico('code-xml',16)}源码 ${p.files.length}</a>
  ${a?.ids.length>1?a.ids.filter(k=>k!==p.id).map(k=>`<a class="btn" href="#/problem/${k}?view=code">${k} 源码</a>`).join(''):''}</div>
  ${asCode?`<select aria-label="源码文件" id="version">${options(p.files,file)}</select>`:''}</div>

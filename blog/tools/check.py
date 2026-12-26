@@ -15,8 +15,7 @@ for a in catalog['articles']:
     content=(OUT/'content'/(a['id']+'.md')).read_text()
     for k in a['ids']:
         assert problems[k]['article']==a['id']
-        if not a.get('mirrored'):
-            assert any(code[f].strip() in content for f in problems[k]['files']), k
+        assert any(code[f].strip() in content for f in problems[k]['files']), k
 for key in ('at','cf'):
     rows=act[key]
     assert len(rows)>1000 and len({r[0] for r in rows})==len(rows)
