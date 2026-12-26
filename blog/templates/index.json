@@ -1,0 +1,652 @@
+[
+  {
+    "id": "bit",
+    "title": "树状数组 BIT",
+    "group": "数据结构",
+    "desc": "下标从 1 开始，单点加和前缀和均为 O(log n)。查第 k 小要求各点权值非负，1 ≤ k ≤ sum(n)。",
+    "keywords": [
+      "Fenwick",
+      "树状数组",
+      "前缀和",
+      "倍增",
+      "kth",
+      "排名",
+      "单点修改"
+    ],
+    "example": "BIT<10> t; t.init(9); t.add(3,2); int x=t.kth(2);",
+    "refs": [
+      "CCPC-NORTH2026-F",
+      "ABC465G",
+      "CF1946F",
+      "ABC337G"
+    ],
+    "cost": "O(log n)",
+    "note": "kth 要求所有点权非负，且 1 ≤ k ≤ sum(n)。"
+  },
+  {
+    "id": "dsu",
+    "title": "并查集 DSU",
+    "group": "数据结构",
+    "desc": "节点 1 到 n，按大小合并并压缩路径。merge 返回是否成功，sz[find(x)] 为所在集合大小。",
+    "keywords": [
+      "union",
+      "find",
+      "连通性",
+      "集合",
+      "合并",
+      "路径压缩"
+    ],
+    "example": "DSU<10> d; d.init(9); d.merge(1,2);",
+    "refs": [
+      "ABC408E",
+      "CF2192E",
+      "CF2018D"
+    ],
+    "cost": "O(α(n))",
+    "note": "按大小合并，路径压缩。sz[find(x)] 为所在集合大小。"
+  },
+  {
+    "id": "rmq",
+    "title": "ST 表与区间最小值",
+    "group": "数据结构",
+    "desc": "对 a[1..n] 预处理 O(n log n)，之后用两个重叠块在 O(1) 内查询非空闭区间。",
+    "keywords": [
+      "Sparse",
+      "Table",
+      "RMQ",
+      "维护区间最值",
+      "倍增",
+      "静态"
+    ],
+    "example": "int a[]={0,5,2}; RMQ<4> t; t.init(a,2); int x=t.query(1,2);",
+    "refs": [
+      "CCPC-LIAONING2025-L",
+      "CF2205D",
+      "CF1889C2"
+    ],
+    "cost": "O(n log n) / O(1)",
+    "note": "静态数组 a[1..n]，查询非空闭区间的最小值。"
+  },
+  {
+    "id": "segtree",
+    "title": "线段树 · 区间加与区间和",
+    "group": "数据结构",
+    "desc": "从 a[1..n] 建树，根为 1。区间更新、区间求和均为 O(log n)。区间和及标记乘区间长度须在 ll 范围内。",
+    "keywords": [
+      "segment",
+      "tree",
+      "lazy",
+      "segtree",
+      "pushup",
+      "pushdown",
+      "懒标记"
+    ],
+    "example": "ll a[]={0,2,4}; segtree<4> t; t.build(1,1,2,a); t.update(1,1,2,3);",
+    "refs": [
+      "ABC465G",
+      "HDU4578"
+    ],
+    "cost": "O(log n)",
+    "note": "根节点编号为 1。a 为 ll 数组，区间及下标从 1 开始。"
+  },
+  {
+    "id": "trie",
+    "title": "01 字典树",
+    "group": "数据结构",
+    "desc": "维护非负 int 多重集，查询与 x 异或的最大值。只删已有值，只在非空时查询。N 至少为 1 加 31 倍历史不同值数。",
+    "keywords": [
+      "01",
+      "trie",
+      "二进制",
+      "最大异或",
+      "可删",
+      "XOR"
+    ],
+    "example": "Trie<64> t; t.init(); t.add(5); int x=t.query(3); t.add(5,-1);",
+    "refs": [
+      "CAMPUS-BCPC2025-K",
+      "CF1849F"
+    ],
+    "cost": "O(31)",
+    "note": "只删已有数。非空时查询，N 至少取 1 加 31 倍插入数。"
+  },
+  {
+    "id": "basis",
+    "title": "异或线性基",
+    "group": "数据结构",
+    "desc": "处理非负 ll。insert 返回是否增加秩，query(x) 求 x 与任意子集异或后的最大值。每次至多 63 步。",
+    "keywords": [
+      "XOR",
+      "basis",
+      "高斯消元",
+      "秩",
+      "最大子集异或"
+    ],
+    "example": "Basis b; b.init(); b.insert(6); ll x=b.query(3);",
+    "refs": [
+      "ICPC-WANGLUO2-2026-A",
+      "ABC141F"
+    ],
+    "cost": "O(63)",
+    "note": "输入非负 ll。query(x) 取 x 与任意子集异或的最大值。"
+  },
+  {
+    "id": "modpow",
+    "title": "模快速幂",
+    "group": "数论与组合",
+    "desc": "计算 x 的 n 次幂模 mod。要求 0 ≤ x < mod，n ≥ 0，mod > 1。用 ll 保存乘法中间值。",
+    "keywords": [
+      "qpow",
+      "powmod",
+      "modpow",
+      "快速幂",
+      "取模",
+      "二进制"
+    ],
+    "example": "int x=modpow(2,10,998244353);",
+    "refs": [
+      "ARC215D",
+      "ARC223B"
+    ],
+    "cost": "O(log n)",
+    "note": "要求 0 ≤ x < mod，指数非负且 mod > 1。"
+  },
+  {
+    "id": "comb",
+    "title": "阶乘与组合数",
+    "group": "数论与组合",
+    "desc": "mod 为质数，预处理上界 n 小于 N 且小于 mod。线性预处理阶乘、逆元和逆阶乘，O(1) 查询组合数。",
+    "keywords": [
+      "binom",
+      "C(n,m)",
+      "逆元",
+      "排列组合",
+      "阶乘",
+      "fac",
+      "inv"
+    ],
+    "example": "Comb<110,998244353> c; c.init(100); int x=c.C(10,3);",
+    "refs": [
+      "ARC215D",
+      "ABC468G",
+      "CF1832E"
+    ],
+    "cost": "O(n) / O(1)",
+    "note": "mod 为质数，预处理上界 n 同时小于 N 和 mod。"
+  },
+  {
+    "id": "sieve",
+    "title": "线性筛 · 欧拉函数与莫比乌斯函数",
+    "group": "数论与组合",
+    "desc": "1 ≤ n < N。O(n) 求 pr[0..cnt-1] 的质数表、phi[1..n] 与 mu[1..n]。",
+    "keywords": [
+      "Euler",
+      "sieve",
+      "prime",
+      "质数",
+      "素数筛",
+      "欧拉函数",
+      "莫比乌斯",
+      "线筛",
+      "phi",
+      "mu"
+    ],
+    "example": "Sieve<110> s; s.init(100); int x=s.phi[60];",
+    "refs": [
+      "CF2295G",
+      "CCPC-LIAONING2025-B",
+      "BZOJ3944"
+    ],
+    "cost": "O(n)",
+    "note": "1 ≤ n < N。质数在 pr[0..cnt-1]，phi 和 mu 从 1 开始。"
+  },
+  {
+    "id": "blocks",
+    "title": "整除分块",
+    "group": "数论与组合",
+    "desc": "计算 i 从 1 到 n 的 n/i 下取整之和。相同商 v 的区间右端点为 n/v，复杂度 O(√n)。要求 n ≥ 0 且总和能存入 ll。",
+    "keywords": [
+      "数论分块",
+      "调和级数",
+      "floor",
+      "分组求和"
+    ],
+    "example": "ll x=divsum(100);",
+    "refs": [
+      "CF1951D",
+      "P10584"
+    ],
+    "cost": "O(√n)",
+    "note": "计算前 n 个正整数作除数时 n/i 的整数商之和。注意溢出。"
+  },
+  {
+    "id": "dijkstra",
+    "title": "Dijkstra 最短路",
+    "group": "图论",
+    "desc": "节点 1 到 n，add 加有向边，边权为非负 int。堆优化，未到达点的 dis 保持 INF。无向边需加两次。",
+    "keywords": [
+      "最短路",
+      "单源",
+      "堆优化",
+      "优先队列",
+      "dij"
+    ],
+    "example": "Dijkstra<8> g; g.init(3); g.add(1,2,7); g.run(1);",
+    "refs": [
+      "CF757F",
+      "CF1715E",
+      "CF1693C"
+    ],
+    "cost": "O(N + m log m)",
+    "note": "边权为非负 int。add 加单向边，无法到达时 dis 为 INF。"
+  },
+  {
+    "id": "topo",
+    "title": "拓扑排序",
+    "group": "图论",
+    "desc": "有向图 1 到 n，O(n+m) 判环。成功后 q[0..n-1] 为拓扑序，每次运行重新计算入度。",
+    "keywords": [
+      "Kahn",
+      "DAG",
+      "有向无环图",
+      "判环",
+      "入度"
+    ],
+    "example": "Topo<8> g; g.init(3); g.e[1].push_back(2); bool ok=g.run();",
+    "refs": [
+      "CCPC-LIAONING2025-A",
+      "CF1904F"
+    ],
+    "cost": "O(n + m)",
+    "note": "无环时返回 true，q[0..n-1] 存拓扑序。"
+  },
+  {
+    "id": "color",
+    "title": "二分图染色",
+    "group": "图论",
+    "desc": "节点 1 到 n，add 加无向边。按连通块 BFS 染色为 1 和 2，出现同色邻点则返回 false。",
+    "keywords": [
+      "BFS",
+      "bipartite",
+      "二染色",
+      "黑白染色",
+      "奇环"
+    ],
+    "example": "Bipartite<8> g; g.init(3); g.add(1,2); bool ok=g.run();",
+    "refs": [
+      "CF741C",
+      "CF1545C"
+    ],
+    "cost": "O(n + m)",
+    "note": "无向图。若判定成功，col[1..n] 内的颜色为 1 或 2。"
+  },
+  {
+    "id": "kruskal",
+    "title": "Kruskal 最小生成树",
+    "group": "图论",
+    "desc": "节点 1 到 n，无向边只放一次，可有负边。run 按边权排序，返回是否连通，ans 为最小生成森林总权。换图先清空 e。",
+    "keywords": [
+      "MST",
+      "并查集",
+      "贪心",
+      "森林",
+      "排序",
+      "生成树"
+    ],
+    "example": "Kruskal<8> g; g.e.push_back({1,2,5}); bool ok=g.run(2);",
+    "refs": [
+      "CCPC-NORTH2026-F",
+      "NC-HANJIA3-E",
+      "CF1633E"
+    ],
+    "cost": "O(n + m log m)",
+    "note": "每条边只放一次。ans 为最小生成森林权值，换图先清空 e。"
+  },
+  {
+    "id": "dinic",
+    "title": "Dinic 最大流",
+    "group": "图论",
+    "desc": "N 为节点容量，M 含反向弧。add2 加非负容量有向边，源汇须不同。在残量网络上返回本次新增的流量。",
+    "keywords": [
+      "网络流",
+      "最大流",
+      "最小割",
+      "Dinic",
+      "分层图",
+      "当前弧"
+    ],
+    "example": "flow<10,24> f; f.init(); f.add2(1,2,5); ll x=f.Dinic(1,2);",
+    "refs": [
+      "ABC259G",
+      "CCPC-LIAONING2025-A",
+      "ABC263G"
+    ],
+    "cost": "O(V²E)",
+    "note": "源汇不同，M 计入反向弧。返回本次新增流量。"
+  },
+  {
+    "id": "mcmf",
+    "title": "最小费用流 MCMF",
+    "group": "图论",
+    "desc": "实际节点数小于 N，M 含反向弧。源汇不同，无可达负费用环。按需求增广，成功后 ans 是本次费用，失败表示未满流。",
+    "keywords": [
+      "费用流",
+      "SPFA",
+      "残量网络",
+      "最小费用最大流",
+      "MCMF"
+    ],
+    "example": "MCMF<8,20> f; f.init(); f.add2(1,2,3,5); bool ok=f.mcmf(1,2,2);",
+    "refs": [
+      "POJ3680"
+    ],
+    "cost": "O(FVE)",
+    "note": "无可达负费用环。点数小于 N，M 含反向弧，满流后读 ans。"
+  },
+  {
+    "id": "lca",
+    "title": "倍增 LCA",
+    "group": "树上算法",
+    "desc": "给定 1 到 n 的无向树，build 从指定根预处理。最近公共祖先与按边数计的距离均可 O(log n) 查询。深链留意递归栈。",
+    "keywords": [
+      "树上距离",
+      "倍增",
+      "最近公共祖先",
+      "LCA"
+    ],
+    "example": "LCA<8> t; t.init(2); t.add(1,2); t.build(1); int d=t.dist(1,2);",
+    "refs": [
+      "CCPC-NORTH2026-B",
+      "CF2192E",
+      "POJ1330"
+    ],
+    "cost": "O(n log n) / O(log n)",
+    "note": "对无向树指定根，用边数表示距离。深链留意递归栈。"
+  },
+  {
+    "id": "hld",
+    "title": "重链剖分 HLD",
+    "group": "树上算法",
+    "desc": "点权路径拆为若干闭区间，回调顺序不保证方向。子树范围从 id[u] 到 id[u]+sz[u]-1。深链留意递归栈。",
+    "keywords": [
+      "重链剖分",
+      "树链剖分",
+      "DFS",
+      "序",
+      "HLD",
+      "LCA",
+      "路径",
+      "拆链"
+    ],
+    "example": "HLD<8> t; t.init(2); t.add(1,2); t.build(1); int x=t.lca(1,2);",
+    "refs": [
+      "CAMPUS-BCPC2025-J",
+      "CF1904F"
+    ],
+    "cost": "O(n) / O(log n)",
+    "note": "path 拆点权路径，区间不保序。子树为 [id,id+sz-1]。"
+  },
+  {
+    "id": "kmp",
+    "title": "KMP 单模式匹配",
+    "group": "字符串",
+    "desc": "模式串非空且长度小于 N。返回所有匹配起点，从 0 开始，可重叠。nex[i] 表示长度 i 的前缀的最长真 border 长度。",
+    "keywords": [
+      "KMP",
+      "前缀函数",
+      "border",
+      "串匹配",
+      "next",
+      "失配"
+    ],
+    "example": "KMP<10> k; auto a=k.match(\"ababa\",\"aba\");",
+    "refs": [
+      "CF2205E",
+      "NC-MULTI8-E",
+      "P2375"
+    ],
+    "cost": "O(n + m)",
+    "note": "模式串长度满足 0 < m < N，匹配起点从 0 开始，允许重叠。"
+  },
+  {
+    "id": "ac",
+    "title": "AC 自动机",
+    "group": "字符串",
+    "desc": "小写英文，N 大于模式串总长。插入非空模式后统一 build 一次。每次 run 后，cnt[终点编号] 给出含重叠的出现次数。",
+    "keywords": [
+      "Aho",
+      "Corasick",
+      "AC自动机",
+      "fail",
+      "多模式匹配",
+      "字典树"
+    ],
+    "example": "AC<10> t; t.init(); int x=t.insert(\"ab\"); t.build(); t.run(\"abab\");",
+    "refs": [
+      "AC-AUTOMATON",
+      "P5357",
+      "HDU6208"
+    ],
+    "cost": "O(26N + n)",
+    "note": "小写非空模式串全部插入后建图一次。匹配次数看 cnt[x]。"
+  },
+  {
+    "id": "sam",
+    "title": "后缀自动机 SAM",
+    "group": "字符串",
+    "desc": "根编号 1，按顺序追加小写字母，N 至少为串长的两倍加 2。count 用各状态的长度差在线性时间内统计本质不同子串数。",
+    "keywords": [
+      "SAM",
+      "suffix",
+      "automaton",
+      "后缀链接",
+      "本质不同子串"
+    ],
+    "example": "SAM<10> s; s.init(); s.add('a'); s.add('b'); ll x=s.count();",
+    "refs": [
+      "P5357",
+      "NC-MULTI8-E",
+      "P3804"
+    ],
+    "cost": "O(n)",
+    "note": "按顺序追加小写字母，N 至少取 2n+2。count 统计不同子串。"
+  },
+  {
+    "id": "suffix",
+    "title": "后缀数组与 LCP",
+    "group": "字符串",
+    "desc": "倍增基数排序，O(n log n)。后缀起点和排名均从 1 开始。sa 为后缀序，rk 为排名，ht[i] 是排名 i 和 i−1 的最长公共前缀长度。",
+    "keywords": [
+      "SA",
+      "suffix",
+      "array",
+      "height",
+      "LCP",
+      "倍增",
+      "后缀排序"
+    ],
+    "example": "Suffix<10> s; s.build(\"banana\"); int x=s.sa[1];",
+    "refs": [
+      "CCPC-LIAONING2025-K",
+      "CCPC-LIAONING2025-L",
+      "HDU6194"
+    ],
+    "cost": "O(n log n)",
+    "note": "sa、rk 从 1 开始。ht[i] 为第 i 名与前一名的最长公共前缀。"
+  },
+  {
+    "id": "digit",
+    "title": "数位 DP · 二进制",
+    "group": "动态规划",
+    "desc": "示例统计 [0,x] 内二进制中没有相邻 1 的数，包含 0。p 表示前一位，只有脱离上界后才记忆化。",
+    "keywords": [
+      "digit",
+      "DP",
+      "记忆化搜索",
+      "数位DP",
+      "上界",
+      "二进制"
+    ],
+    "example": "Digit d; ll x=d.count(100)-d.count(9);",
+    "refs": [
+      "CF2252E",
+      "POJ3252",
+      "P3447"
+    ],
+    "cost": "O(63)",
+    "note": "统计 [0,x] 中二进制表示没有相邻两个 1 的数，包括 0。"
+  },
+  {
+    "id": "cht",
+    "title": "斜率优化 · 单调队列",
+    "group": "动态规划",
+    "desc": "按斜率非增插入直线，按 x 非减查询最小值。队列非空时才能查。斜率和截距绝对值不超过 10¹⁸，返回 __int128。",
+    "keywords": [
+      "CHT",
+      "convex",
+      "hull",
+      "trick",
+      "斜率优化",
+      "下凸壳",
+      "单调队列"
+    ],
+    "example": "CHT h; h.add(3,2); h.add(1,4); auto x=h.query(2);",
+    "refs": [
+      "ABC443D",
+      "CF1715E",
+      "ABC289G"
+    ],
+    "cost": "O(1) 均摊",
+    "note": "斜率非增，横坐标非减，查询最小值。斜率、截距限 ±10^18。"
+  },
+  {
+    "id": "minplus",
+    "title": "最小加法矩阵",
+    "group": "动态规划",
+    "desc": "以 min 代替加法、加法代替乘法，合并两段最小花费转移。下标从 0 开始。默认全 INF，传 true 初始化单位矩阵。有限值绝对值须小于 INF。",
+    "keywords": [
+      "min",
+      "plus",
+      "min-plus",
+      "最短路",
+      "矩阵乘法",
+      "动态DP",
+      "线段树"
+    ],
+    "example": "MinPlus<3> a,b; a.a[0][1]=2; b.a[1][2]=3; auto c=a*b;",
+    "refs": [
+      "CF2257F2",
+      "POJ3613"
+    ],
+    "cost": "O(N³)",
+    "note": "下标从 0 开始。默认全 INF，传 true 构造单位矩阵。"
+  },
+  {
+    "id": "matrix",
+    "title": "矩阵快速幂",
+    "group": "代数与多项式",
+    "desc": "下标从 0 开始，初始全零。元素在 [0,mod) 内，mod > 1，指数非负。适合小规模线性递推。",
+    "keywords": [
+      "Matrix",
+      "矩阵乘法",
+      "线性递推",
+      "Fibonacci",
+      "快速幂"
+    ],
+    "example": "Matrix<2,998244353> a; a.a[0][0]=a.a[0][1]=a.a[1][0]=1; auto b=a.power(10);",
+    "refs": [
+      "CODEFORCES-GAMES-T",
+      "ARC182C"
+    ],
+    "cost": "O(N³ log n)",
+    "note": "初始全零，下标从 0 开始。元素在 [0,mod) 内，指数非负。"
+  },
+  {
+    "id": "ntt",
+    "title": "NTT 多项式卷积",
+    "group": "代数与多项式",
+    "desc": "系数在 [0,998244353) 内，结果长度不超过 2¹⁹。mul 自动补零和初始化根表。直接调用 DFT 或 IDFT 时长度须为不超过 N 的正二次幂。",
+    "keywords": [
+      "NTT",
+      "卷积",
+      "多项式乘法",
+      "快速数论变换",
+      "DFT",
+      "FFT",
+      "生成函数"
+    ],
+    "example": "auto c=Poly::mul({1,2},{3,4});",
+    "refs": [
+      "HDU-MULTI6-1006B",
+      "CAMPUS-SSDUT2025-NTT",
+      "P4721",
+      "ABC385G"
+    ],
+    "cost": "O(n log n)",
+    "note": "模 998244353，输入系数先归一化。结果长度至多 524288。"
+  },
+  {
+    "id": "hull",
+    "title": "二维凸包 · 单调链",
+    "group": "计算几何",
+    "desc": "整数坐标绝对值不超过 10¹⁸。去重后从字典序最小点起按逆时针输出，不重复首点。整条直线只保留两端。",
+    "keywords": [
+      "Andrew",
+      "单调链",
+      "convex",
+      "hull",
+      "凸包",
+      "叉积",
+      "行列式"
+    ],
+    "example": "auto h=Geo::hull({{0,0},{1,0},{0,1}});",
+    "refs": [
+      "CAMPUS-SUDA2026-D",
+      "CF958E3",
+      "ABC356G"
+    ],
+    "cost": "O(n log n)",
+    "note": "坐标限 ±10^18。逆时针去重，不重复首点，共线只留两端。"
+  },
+  {
+    "id": "compress",
+    "title": "坐标离散化",
+    "group": "基础技巧",
+    "desc": "对 a[1..n] 排序去重。b[1..m] 存原值，id(x) 返回第一个不小于 x 的位置，超出末尾则返回 m+1。",
+    "keywords": [
+      "坐标压缩",
+      "排名",
+      "rank",
+      "unique",
+      "lower_bound"
+    ],
+    "example": "ll a[]={0,3,1,3}; Ranks<8> d; d.init(a,3); int x=d.id(3);",
+    "refs": [
+      "ABC444F",
+      "ABC465G",
+      "HDU6447"
+    ],
+    "cost": "O(n log n)",
+    "note": "b[1..m] 存原值，id 取首个不小于 x 的位置，无则取 m+1。"
+  },
+  {
+    "id": "prefix",
+    "title": "前缀和",
+    "group": "基础技巧",
+    "desc": "对 a[1..n] 线性预处理，O(1) 查询闭区间 [l,r] 的和。前缀与结果均须在 ll 范围内。",
+    "keywords": [
+      "prefix",
+      "sum",
+      "区间求和",
+      "累加和"
+    ],
+    "example": "ll a[]={0,3,-1}; Prefix<8> p; p.init(a,2); ll x=p.sum(1,2);",
+    "refs": [
+      "CF1775E",
+      "CF1732C2",
+      "ABC288F"
+    ],
+    "cost": "O(n) / O(1)",
+    "note": "对 a[1..n] 求闭区间和。前缀及答案均须在 ll 范围内。"
+  }
+]

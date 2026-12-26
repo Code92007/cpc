@@ -23,6 +23,7 @@ jobs:
       - name: Refresh public activity and build
         run: |
           node --check blog/web/app.js
+          python3 blog/tools/handbook.py --check
           python3 blog/tools/build.py --refresh
           python3 blog/tools/check.py
       - uses: actions/upload-pages-artifact@v4

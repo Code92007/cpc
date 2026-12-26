@@ -43,3 +43,13 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 - `blog/templates/` 和 `blog/csp-cpp-style/` 存放竞赛模板和码风 Skill。构建时生成 [可下载的压缩包](https://code92007.github.io/cpc/csp-cpp-style.zip)。
 - `blog/tools/activity.py` 同步 [Codeforces Yzm007](https://codeforces.com/profile/Yzm007) 和 [AtCoder SSDUT_Yzm007](https://atcoder.jp/users/SSDUT_Yzm007) 的公开记录。数据取自 Codeforces API、AtCoder Problems 和 AtCoder 参赛历史。按北京时间首次 AC 去重统计解题和活跃天数。比赛统计含 Codeforces 虚拟参赛。
 - GitHub Actions 每 4 小时尝试刷新，接口异常时保留上次可用数据。默认本地构建使用仓库快照，加入 `--refresh` 会联网更新本地 `blog/data/activity.json`。
+
+## 比赛模板
+
+[搜索模板](https://code92007.github.io/cpc/#/templates) · [双栏手册](https://code92007.github.io/cpc/xcpc-templates.pdf) · [全部 C++17 源码](https://code92007.github.io/cpc/xcpc-templates.hpp)
+
+代码片段共用三行公共头，首次复制时可勾选「附公共头文件」。模板元数据放在 `blog/templates/index.json`。用 `python3 blog/tools/test_templates.py` 检查合并编译和算法。更新模板时用安装了 reportlab 4.2.5 的 Python 运行 `blog/tools/handbook.py`，同时提交手册和校验文件。默认字体在 macOS 上，其他系统可用 HANDBOOK_CN、HANDBOOK_BOLD、HANDBOOK_MONO 指定 TrueType 字体。发布前运行 `python3 blog/tools/handbook.py --check` 验证手册与源码一致。
+
+## 历史文章
+
+用 `python3 blog/tools/import_history.py records.json --dry-run` 检查经作者核实的公开文章列表。去掉 `--dry-run` 可批量合并，不覆盖已有全文。记录保留题号、题名、作者和原文地址。只拿到目录的文章提供外站原链，已还原的正文单独存为 Markdown。未能确认唯一题号的多题合集按原平台文章号保留。

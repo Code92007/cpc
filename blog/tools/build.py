@@ -8,13 +8,8 @@ OUT=ROOT.parent/'_site'
 CODE=ROOT.parent/'code'
 SKILL=ROOT/'csp-cpp-style'
 OJ={'codeforces':'Codeforces','atcoder':'AtCoder','icpc':'ICPC','ccpc':'CCPC','nowcoder':'牛客','luogu':'洛谷','usaco':'USACO','xiaosai':'校赛','hdu':'HDU','qoj':'QOJ','bytecamp2026':'ByteCamp'}
-TEMPLATES=[
- ('bit','树状数组 BIT','数据结构','单点修改、前缀和与第 k 小。下标从 1 开始，查询排名时要求各点权值非负。'),
- ('dsu','并查集','数据结构','按大小合并与路径压缩。每组数据先调用 init(n)，merge 返回本次是否合并。'),
- ('dinic','Dinic 最大流','图论','链式前向星与当前弧优化。调用 add2 加有向边，M 需要容纳所有反向弧。'),
- ('mcmf','最小费用最大流','图论','SPFA 求增广路，适用于没有可达负费用环的网络。节点数须小于 N。'),
- ('ntt','NTT 多项式卷积','数学','模数 998244353，内置正逆变换。卷积补齐后的长度不能超过 2¹⁹。'),
- ('modpow','模快速幂','数学','使用 64 位乘法中间值。适用于 0 ≤ x < mod、指数非负且 mod > 1 的 int 参数。')]
+TPL=ROOT/'templates'
+HEADER='#include<bits/stdc++.h>\nusing namespace std;\ntypedef long long ll;\n'
 def read(name):
     return json.loads((DATA/name).read_text())
 
@@ -79,6 +74,8 @@ def main():
         x['id']=k
         x.setdefault('ids',[k])
         for key in x['ids']:
+            if key not in catalog and x.get('standalone'):
+                catalog[key]=dict(id=key,title=x['title'],oj=x.get('oj','其他'),files=[])
             if key not in catalog:raise ValueError(f'题解 {k} 缺少对应源码 {key}')
             entry=catalog[key]
             if 'article' in entry:raise ValueError(f'{key} 已关联其他文章')
@@ -88,9 +85,10 @@ def main():
                 entry['files'].insert(0,x['file'])
             if x.get('url'):entry['url']=x['url']
             if not entry['title']:entry['title']=x['title']
+            if x.get('oj'):entry['oj']=x['oj']
             x['oj']=entry['oj']
         md=(ROOT/'content'/(k+'.md')).read_text()
-        if not re.search(r'^```(?:cpp|c\+\+|python|py)\s*$',md,re.I|re.M):
+        if not x.get('standalone') and not re.search(r'^```(?:cpp|c\+\+|python|py)\s*$',md,re.I|re.M):
             name=catalog[x['ids'][0]]['files'][0]
             lang='python' if name.endswith('.py') else 'cpp'
             md+='\n\n## 代码\n\n```'+lang+'\n'+sources[name].strip()+'\n```\n'
@@ -110,11 +108,12 @@ def main():
         external.append(x)
     for x in catalog.values():
         if not x['title']:x['title']=x['files'][0].split('/')[-2]+' · '+x['files'][0].split('/')[-1]
-    templates=[]
-    for key,title,group,desc in TEMPLATES:
-        path=ROOT/'templates'/(key+'.cpp')
-        if not path.exists():path=SKILL/'references'/path.name
-        templates.append(dict(id=key,title=title,group=group,desc=desc,code=path.read_text()))
+    templates=json.loads((TPL/'index.json').read_text())
+    assert len({x['id'] for x in templates})==len(templates)
+    for t in templates:
+        assert re.fullmatch('[a-z0-9-]+',t['id'])
+        t['code']=(TPL/(t['id']+'.cpp')).read_text()
+    (OUT/'xcpc-templates.hpp').write_text(HEADER+'\n'+'\n'.join(x['code'] for x in templates))
     with zipfile.ZipFile(OUT/'csp-cpp-style.zip','w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(SKILL.rglob('*')):
             if p.is_file() and p.suffix in ('.md','.cpp'):z.write(p,p.relative_to(ROOT))

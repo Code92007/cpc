@@ -15,6 +15,7 @@ for a in catalog['articles']:
     content=(OUT/'content'/(a['id']+'.md')).read_text()
     for k in a['ids']:
         assert problems[k]['article']==a['id']
+        if a.get('standalone'):continue
         assert any(code[f].strip() in content for f in problems[k]['files']), k
 for key in ('at','cf'):
     rows=act[key]

@@ -83,5 +83,142 @@
     "summary": "从 Kruskal 选边的顺序出发，确定每条树边的权值上界，再按目标权值和构造图。",
     "format": "richtext",
     "source": "https://blog.csdn.net/Code92007/article/details/157882392"
+  },
+  "CF958E3": {
+    "title": "Guard Duty (hard)",
+    "source": "https://blog.csdn.net/Code92007/article/details/142625064",
+    "author": "小衣同学",
+    "date": "2024-09-29",
+    "oj": "Codeforces",
+    "tags": [
+      "凸包构造"
+    ],
+    "url": "https://codeforces.com/contest/958/problem/E3",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "7257ede201d9c96be910240921411518a28f93d6de288c638b4a95e676bc3384",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF958E3__post.cpp",
+    "codeHash": "9595c1aada9aa3db01138c2a74fbb51b4460f21fa785b2bc02c0ed9c52c50752"
+  },
+  "AGC066B": {
+    "title": "Decreasing Digit Sums",
+    "source": "https://blog.csdn.net/Code92007/article/details/137250903",
+    "author": "小衣同学",
+    "date": "2024-04-01",
+    "oj": "AtCoder",
+    "tags": [
+      "逆向与拼接"
+    ],
+    "url": "https://atcoder.jp/contests/agc066/tasks/agc066_b",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "c0df7e70431111e85ad528e3460f594fc68e653c166116f2cfe4877bff1acbfd",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/AGC066B__post.py",
+    "codeHash": "94d5693f9310232308ba51e46db3cfbdf51e65e1d578550ea6655d120e533af7"
+  },
+  "AGC066A": {
+    "title": "Adjacent Difference",
+    "source": "https://blog.csdn.net/Code92007/article/details/137250788",
+    "author": "小衣同学",
+    "date": "2024-04-01",
+    "oj": "AtCoder",
+    "tags": [
+      "互补构造"
+    ],
+    "url": "https://atcoder.jp/contests/agc066/tasks/agc066_a",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d482fa17a89656778e367d5a099181ca833fc72751a68a6fffcf1be3d8208850",
+    "summary": "原文存档",
+    "file": "atcoder/solutions/AGC066A__post.cpp",
+    "codeHash": "8c032d659bb611d0b2dbd309f57d132b31b255c52da0c011dcc3a49a6140732d"
+  },
+  "CF618F": {
+    "title": "Double Knapsack",
+    "source": "https://blog.csdn.net/Code92007/article/details/113486909",
+    "author": "小衣同学",
+    "date": "2021-01-31",
+    "oj": "Codeforces",
+    "tags": [
+      "前缀和构造"
+    ],
+    "url": "https://codeforces.com/contest/618/problem/F",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "ad94747aec22627b24a6ba096d35654ee4eab5bb9ab1d33c3f8f8e70ba50a7df",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF618F__post.cpp",
+    "codeHash": "c5c64628ffda39f830259e2244f78ccb4785f8004e8bc386bd62630967b34023"
+  },
+  "NC7501G": {
+    "title": "Tree Projection",
+    "source": "https://blog.csdn.net/Code92007/article/details/109383774",
+    "author": "小衣同学",
+    "date": "2020-10-30",
+    "oj": "牛客",
+    "tags": [
+      "逆序构树"
+    ],
+    "url": "https://ac.nowcoder.com/acm/contest/7501/G",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "87ee18c42f1fb65180d89a8f01ac72b3444ebc6fafdfd693c9067be9993b72ff",
+    "summary": "原文存档",
+    "file": "nowcoder/solutions/NC7501G__post.cpp",
+    "codeHash": "86f8af6bf0012f87656197058c743a8f6c35e96089b920e93eb3b2bfad42ee5b"
+  },
+  "CF1406E": {
+    "title": "Deleting Numbers",
+    "source": "https://blog.csdn.net/Code92007/article/details/108671112",
+    "author": "小衣同学",
+    "date": "2020-09-18",
+    "oj": "Codeforces",
+    "tags": [
+      "交互、分块与素数分布"
+    ],
+    "url": "https://codeforces.com/contest/1406/problem/E",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "6f89749f7c2c1a65600c3bba0b4f45ce0109ad402a260c2391f0b9478c046254",
+    "summary": "原文存档",
+    "file": "codeforces/solutions/CF1406E__post.cpp",
+    "codeHash": "27837733884ae0be4831c33176eb33d74391e20960bdf8f8afe7916dc4a70aee"
+  },
+  "UVA11129": {
+    "title": "An antiarithmetic permutation",
+    "source": "https://blog.csdn.net/Code92007/article/details/104402991",
+    "author": "小衣同学",
+    "date": "2020-02-19",
+    "oj": "UVa",
+    "tags": [
+      "奇偶分治"
+    ],
+    "url": "https://vjudge.net/problem/UVA-11129",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "d7c9772b02130e59f70e3c1bfcbc499ae3a4d158b39f9b5dde42c6bfc5635bb8",
+    "summary": "原文存档",
+    "file": "uva/solutions/UVA11129__post.cpp",
+    "codeHash": "e196a358753f89fcf7d2a926abd3d29aabb30f7f152b8dc9620eabcbb3c809b6"
+  },
+  "HDU6440": {
+    "title": "hdu6440 Dream(数论构造/费马小定理)",
+    "source": "https://blog.csdn.net/Code92007/article/details/87886598",
+    "author": "小衣同学",
+    "date": "2019-02-22",
+    "oj": "HDU",
+    "tags": [
+      "数学",
+      "构造"
+    ],
+    "url": "https://vjudge.net/problem/HDU-6440",
+    "format": "richtext",
+    "imported": "richtext",
+    "mdHash": "108faff6d1a3485ae7632ad83d86d5e86a517fcf9eb779556341571660450dcd",
+    "summary": "原文存档",
+    "file": "hdu/solutions/HDU6440__post.cpp",
+    "codeHash": "24b7774f78f2a825c1ff5b333e251d0127d94d9b7217ae4743ea7b4d5090dfad"
   }
 }
