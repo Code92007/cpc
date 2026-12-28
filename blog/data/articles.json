@@ -237,10 +237,10 @@
     "url": "https://atcoder.jp/contests/arc173/tasks/arc173_c",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "942a2ceb2b3726646bfb638c1a3d7ccbdb48bf04f6971b3f353ef4ffa1254cad",
+    "mdHash": "38929b70568198345235952d498bcff5ba384b3e38639fcf30cd544639b11d3f",
     "summary": "原文存档",
     "file": "atcoder/solutions/ARC173C__post.cpp",
-    "codeHash": "a3bd65299fe70b4f8895e1e5130fc3b7b6a8763a1b948c6494e7959cf932ee07"
+    "codeHash": "81a4e215fa8b5fce9b3c01cec2640529b7458593f739651de134af0d186ed85a"
   },
   "CF2300F": {
     "title": "Codeforces Round 1144 (Div. 2) F. Dead Explosion Permutation（思维题 排列 单调队列）",
@@ -330,28 +330,30 @@
     "url": "https://atcoder.jp/contests/abc490/tasks/abc490_f",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "0ca362dc179aa7133d3aecc8b82a28db8e97d79aa0b5abed503cce04d3eb190f",
+    "mdHash": "46ccb25679498ca7e1d5d62ea09e8352c6f60996d9beef2fcb4458cdd0ed062a",
     "summary": "原文存档",
     "file": "atcoder/solutions/ABC490F__post.cpp",
     "codeHash": "b28f63eb4c13748b1c063f4175d65cbaaf9cabde8a62a0c8744743e9c91dae1b"
   },
   "CF1903F": {
-    "title": "Codeforces Round 912 (Div. 2) F. Babysitting（二分+2-sat）",
+    "title": "Codeforces Round 912 (Div. 2) F. Babysitting（二分+2-sat 分块前缀优化建图）",
     "source": "https://zhuanlan.zhihu.com/p/2120305546737751618",
     "author": "孤注一智",
     "date": "2026-12-27",
     "oj": "Codeforces",
     "tags": [
       "二分",
-      "2-sat"
+      "2-sat",
+      "分块",
+      "前缀优化建图"
     ],
     "url": "https://codeforces.com/contest/1903/problem/F",
     "format": "richtext",
     "imported": "richtext",
-    "mdHash": "aea2e28f738a6815288deb6d54d53209dd684865521fa5679e4cb197f822bc20",
+    "mdHash": "3b0213f36e149414e117e78a34fd423a9e64a7c0ce69b141f6e275cebab2b343",
     "summary": "原文存档",
     "file": "codeforces/solutions/CF1903F__post.cpp",
-    "codeHash": "370a01a51e3c9d981381e9db9e8fa56759ea735c0278831d95047afe8335426c"
+    "codeHash": "401616b25fc1afec4fbe405c956d62a12dea2e5d43e2d788376f0bbda9cbf91d"
   },
   "CF1720E": {
     "title": "Codeforces Round 815 (Div. 2) E. Misha and Paintings（思维题 构造）",
@@ -19429,5 +19431,43 @@
     "summary": "原文存档",
     "file": "codeforces/solutions/CF630C__post.cpp",
     "codeHash": "60218142d1470a1193fd093f373308382facead53ba238073761c6ca1710b82a"
+  },
+  "AGC081A": {
+    "source": "https://zhuanlan.zhihu.com/p/2120624544625051579",
+    "title": "AtCoder Grand Contest 081 A. Periodic Canopy（组合数学隔板法）",
+    "date": "2026-12-28",
+    "imported": "richtext",
+    "mdHash": "e1896185e99fcf30ec2552d5f33d895fa3bda1ea5ded141449b73d2c7ebf4868",
+    "tags": [
+      "组合数学",
+      "隔板法"
+    ],
+    "summary": "原文存档",
+    "url": "https://atcoder.jp/contests/agc081/tasks/agc081_a",
+    "file": "atcoder/solutions/AGC081A__post.cpp",
+    "codeHash": "36dcfb3f0ff00ca151919d9084069c6893a35e01dd22665564644dd405e6b394",
+    "author": "孤注一智",
+    "oj": "AtCoder",
+    "format": "richtext"
+  },
+  "AGC081B": {
+    "source": "https://zhuanlan.zhihu.com/p/2120718966167552002",
+    "title": "AtCoder Grand Contest 081 B. Simultaneous Reflection（思维题 反射 平移 二进制）",
+    "date": "2026-12-28",
+    "imported": "richtext",
+    "mdHash": "4685f0110b0dd8a1aa431126ddea163c01139a1f3625a72ef4cc35b0c85a24a2",
+    "tags": [
+      "思维题",
+      "反射",
+      "平移",
+      "二进制"
+    ],
+    "summary": "原文存档",
+    "url": "https://atcoder.jp/contests/agc081/tasks/agc081_b",
+    "file": "atcoder/solutions/AGC081B__post.cpp",
+    "codeHash": "5c78d88c94ca981cc8c4cc0efe2f7739f34c33a504f563af655a3d7f77e4991d",
+    "author": "孤注一智",
+    "oj": "AtCoder",
+    "format": "richtext"
   }
 }
